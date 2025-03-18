@@ -46,7 +46,7 @@ Voor het plannen volgen we de [Trello scrum conventies]().
 Voordat we beginnen met het maken van een feature maken we een [functioneel ontwerp](). Hierin leggen we uit wat onze feature doet vanaf het perspectief van de speler. Dit doen we voor **elke** feature.
 
 ### Technisch Ontwerpen
-Na het maken van een [functioneel ontwerp]() maken we een [technisch ontwerp](). Hierin laten we zien hoe onze feature gaat werken vanaf een developers perspectief. Dit doen we alleen voor features die veel functionaliteit bieden.
+Na het maken van een [functioneel ontwerp]() maken we een [technisch ontwerp](). Hierin laten we zien hoe onze feature gaat werken vanaf een developers perspectief. Dit doen we alleen voor features die veel functionaliteit toevoegen.
 
 ### Code Conventies
 Tijdens het programmeren volgen we de [code conventies](). Als we ergens tegenaan lopen tijdens het programmeren wat niet goed uitgelegd is. Bedenken we samen een goede conventie en voegen we het toe aan de [code conventies]().
