@@ -26,7 +26,7 @@ Audio:
 
 Scrum:
 * [Trello](https://trello.com/b/JuEv1hpb/slagschip)
-* [Miro](https://miro.com/welcomeonboard/WVA4N1RtNU54aG9tWFRuMUJhY1Y1SHd0NytQNmRlWkxlbkgrdXZzRTZvYmtxSU9VbGwyS1VldkU3RWNydHIzNlNkYzlRNE44UVhvVXE2dElpZjlpeTlhTFJoRG91ckJFTmhLQ0FkTzVJcXh5QkV5QWZQSGpNczJRZEZWMTQ1NWtyVmtkMG5hNDA3dVlncnBvRVB2ZXBnPT0hdjE=?share_link_id=708411544085)
+* [Miro](https://miro.com/welcomeonboard/WVA4N1RtNU54aG9tWFRuMUJhY1Y1SHd0NytQNmRlWkxlbkgrdXZzRTZvYmtxSU9VbGwyS1VldkU3RWNydHIzNlNkYzlRNE44UVhvVXE2dElpZjlpeTlhTFJoRG91ckJFTmhLQ0FkTzVJcXhWV0dWQTdBaldVSWQ0TjNLUnNYU0tzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=254337507926)
 * Microsoft Word
 * Google Docs
 
@@ -36,19 +36,28 @@ Scrum:
 Elke ochtend houden wij een stand-up, waarin we per persoon vertellen waar we de dag ervoor aan gewerkt hebben en waar we deze dag aan gaan werken.
 
 #### Planning
-We beginnen met plannen door alle onderwerpen van userstories om te zetten naar userstories in de [trello](https://trello.com/b/JuEv1hpb/slagschip). 
+Voor het plannen volgen we de [Trello scrum conventies]().
 
 ---
 
 ## Development
 
-### Code Conventies
-
 ### Functioneel Ontwerpen
+Voordat we beginnen met het maken van een feature maken we een [functioneel ontwerp](). Hierin leggen we uit wat onze feature doet vanaf het perspectief van de speler. Dit doen we voor **elke** feature.
 
 ### Technisch Ontwerpen
+Na het maken van een [functioneel ontwerp]() maken we een [technisch ontwerp](). Hierin laten we zien hoe onze feature gaat werken vanaf een developers perspectief. Dit doen we alleen voor features die veel functionaliteit bieden.
+
+### Code Conventies
+Tijdens het programmeren volgen we de [code conventies](). Als we ergens tegenaan lopen tijdens het programmeren wat niet goed uitgelegd is. Bedenken we samen een goede conventie en voegen we het toe aan de [code conventies]().
 
 ### Documentatie
+Als de feature af is documenteren we hoe deze feature werkt. Per systeem documenteren we elke class, waarvan we elke field, property en method met een omschrijving neerzetten. Daarna geven we voorbeelden van hoe je de methods kan gebruiken.
+
+```cs
+ private static type naam
+```
+_Omschrijving_
 
 ---
 
