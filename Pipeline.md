@@ -35,7 +35,7 @@ Scrum:
 #### Stand-Ups
 Elke ochtend houden wij een stand-up, waarin we per persoon vertellen waar we de dag ervoor aan gewerkt hebben en waar we deze dag aan gaan werken.
 
-### Sprints
+#### Sprints
 We werken in sprints van 3 weken, aan het eind van een sprint hebben we een sprint review met een presentatie. Na de presentatie houden we een retrospective waarin we reflecteren op de sprint/het project en maken we afspraken. Na de retrospective doen we een [sprint refinement]().
 
 #### Planning
