@@ -41,6 +41,10 @@ We werken in sprints van 3 weken, aan het eind van een sprint hebben we een spri
 #### Planning
 Voor het plannen volgen we de [Trello scrum conventies]().
 
+### Taal
+Alles op de wiki, trello en in issues en pull requests word geschreven in het Nederlands.
+Alle Git commits zijn geschreven in het Engels.
+
 ---
 
 ## Development
