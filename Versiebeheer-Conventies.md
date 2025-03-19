@@ -62,9 +62,9 @@ Nadat er feedback is gegeven en alle feedback is geïmplementeerd mag de branch 
 ### Feedback
 
 #### Art
-* Assets volgen de [assets naamgeving]().
+* Assets volgen de [assets naamgeving](https://github.com/Mitchel2004/Slagschip/wiki/Code-Conventies#asset-naamgeving).
 
 #### Dev
 * Code is non-repetetive en decoupled.
-* Code volgt de [code conventies]().
-* Assets volgen de [assets naamgeving]().
+* Code volgt de [code conventies](https://github.com/Mitchel2004/Slagschip/wiki/Code-Conventies).
+* Assets volgen de [assets naamgeving](https://github.com/Mitchel2004/Slagschip/wiki/Code-Conventies#asset-naamgeving).
