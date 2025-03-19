@@ -16,12 +16,12 @@ De `develop` branch is de branch waar alle complete features/veranderingen op wo
 ### Folders
 
 #### Feature
-In de `feature` folder staan alle branches waarin gewerkt word aan een feature. Na het maken van een feature wordt er een [pull request]() naar `develop` aangemaakt.
+In de `feature` folder staan alle branches waarin gewerkt word aan een feature. Na het maken van een feature wordt er een [pull request](https://github.com/Mitchel2004/Slagschip/wiki/Versiebeheer-Conventies#pull-requests) naar `develop` aangemaakt.
 
 Voorbeelden: `feature/PlayerMovement`, `feature/EnemyAI`
 
 #### Art
-In de `art` folder staan alle branches waarin gewerkt word aan een art onderdeel (models, textures, etc). Na het maken van een feature wordt er een [pull request]() naar `develop` aangemaakt.
+In de `art` folder staan alle branches waarin gewerkt word aan een art onderdeel (models, textures, etc). Na het maken van een feature wordt er een [pull request](https://github.com/Mitchel2004/Slagschip/wiki/Versiebeheer-Conventies#pull-requests) naar `develop` aangemaakt.
 
 Voorbeelden: `art/Enemy`, `Art/MainMenu`
 
