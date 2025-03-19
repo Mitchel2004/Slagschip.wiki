@@ -27,3 +27,44 @@ Voorbeelden: `art/Enemy`, `Art/MainMenu`
 
 #### Demo
 In de `demo` folder komen alle demo builds. Er word in deze branch **niet** gewerkt. Met een demo branch komt ook een beta release in [releases](https://github.com/Mitchel2004/Slagschip/releases).
+
+## Commit Messages
+Elke commit message is in het Engels en moeten goed beschrijven wat er veranderd is. We gebruiken het format `<Type> [Scope]: Beschrijving`.
+
+Het type beschrijft wat het punt van de commit is.
+
+|Type|Betekenis|
+|----|---------|
+|Art|Veranderingen aan assets, textures, materials, etc.|
+|Feat|Veranderingen aan een feature|
+|Fix|Bug fixes en andere probleem oplossingen|
+|Project|Veranderingen aan het project settings/plugins|
+|Refactor|Optimalisatie en herstructureren|
+|Rendering|Veranderingen die rendering, shaders, lighting aanpassen|
+|Scene|Veranderingen aan scenes/levels|
+
+De scope geeft aan wat er wordt veranderd door de commit.
+Bijvoorbeeld: `<Art> [Player]` betekent dat de art van de speler is aangepast.
+
+De beschrijving is een korte samenvatting van wat er veranderd is.
+Bijvoorbeeld: `<Art> [Player]: Added eyes to character material` maakt duidelijk wat er in de commit is gebeurd.
+
+## Pull Requests
+Wanneer een taak af is kan er van de branch een [pull request](https://github.com/Mitchel2004/Slagschip/pulls) gemaakt worden. Dit doen we zodat andere teamleden de veranderingen kunnen testen en reviewen voordat het in een andere branch terecht komt.
+
+![](https://private-user-images.githubusercontent.com/90894914/421280277-0c942f02-3196-4b53-b3e1-a3be50eabc75.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDIzODQ0NjYsIm5iZiI6MTc0MjM4NDE2NiwicGF0aCI6Ii85MDg5NDkxNC80MjEyODAyNzctMGM5NDJmMDItMzE5Ni00YjUzLWIzZTEtYTNiZTUwZWFiYzc1LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTAzMTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwMzE5VDExMzYwNlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTMyY2M3NWIxOTAwZTJjYjkyOTI0NjhjOWE4MmEyYTMwZmYxMjU1OTIxMDkxMzA2ZDA5MmY1MjRhMjRlNmVjYWQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.XBitHdC6YPdGoMomUDxu_aRbWIneSH3BemGppObYMqo)
+
+De titel van de pull request is de naam van de branch bijvoorbeeld: `feature/PlayerMovement`.
+De beschrijving moet **in het Nederlands** beschrijven wat er getest moet worden en wat er waar veranderd/toegevoegd is.
+
+Nadat er feedback is gegeven en alle feedback is geïmplementeerd mag de branch gemerged worden met de target branch.
+
+### Feedback
+
+#### Art
+* Assets volgen de [assets naamgeving]().
+
+#### Dev
+* Code is non-repetetive en decoupled.
+* Code volgt de [code conventies]().
+* Assets volgen de [assets naamgeving]().
