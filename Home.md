@@ -6,7 +6,7 @@
 * [Styleguide]()
 * [Code Conventies]()
 * [Scrum Conventies](https://github.com/Mitchel2004/Slagschip/wiki/Scrum-Conventies)
-* [Versiebeheer Conventies]()
+* [Versiebeheer Conventies](https://github.com/Mitchel2004/Slagschip/wiki/Versiebeheer-Conventies)
    * [GitHub Desktop]()
    * [Sourcetree]()
 * [Documentatie]()
