@@ -36,10 +36,10 @@ Scrum:
 Wij maken gebruik van een gecombineerde SCRUM methode. Aan het begin van de dag vertellen we omstebeurt wat we de vorige dag/keer hebben gedaan (i.p.v. stand-down) en daarna meteen wat de vandaag gaan doen. In onze ervaring van onze stageperiodes bleek dit veel efficiënter te zijn, aangezien iedereen aan het einde van de dag een beetje op is.
 
 #### Sprints
-We werken in sprints van 3 weken, aan het eind van een sprint hebben we een sprint review met een presentatie. Na de presentatie houden we een retrospective waarin we reflecteren op de sprint/het project en maken we afspraken. Na de retrospective doen we een [sprint refinement]().
+We werken in sprints van 3 weken, aan het eind van een sprint hebben we een sprint review met een presentatie. Na de presentatie houden we een retrospective waarin we reflecteren op de sprint/het project en maken we afspraken. Na de retrospective doen we een [sprint refinement](https://github.com/Mitchel2004/Slagschip/wiki/Scrum-Conventies#sprint-refinement).
 
 #### Planning
-Voor het plannen volgen we de [Trello scrum conventies]().
+Voor het plannen volgen we de [Trello scrum conventies](https://github.com/Mitchel2004/Slagschip/wiki/Scrum-Conventies).
 
 ### Taal
 Alles op de wiki, trello en in issues en pull requests word geschreven in het Nederlands.
