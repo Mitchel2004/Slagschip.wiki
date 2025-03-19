@@ -20,10 +20,10 @@ Alle taak kaarten worden eerst hierin aangemaakt.
 Als je begint met een taak, word de bijbehorende taak kaart hierin gesleept.
 
 ### In Review
-Als je klaar ben met een taak en een [pull request]() hebt aangemaakt. Word de bijbehorende taak kaart hierin gesleept.
+Als je klaar ben met een taak en een [pull request](https://github.com/Mitchel2004/Slagschip/wiki/Versiebeheer-Conventies#pull-requests) hebt aangemaakt. Word de bijbehorende taak kaart hierin gesleept.
 
 ### Done
-Als de [pull request]() goedgekeurd is, word de taak kaart hierin gesleept.
+Als de [pull request](https://github.com/Mitchel2004/Slagschip/wiki/Versiebeheer-Conventies#pull-requests) goedgekeurd is, word de taak kaart hierin gesleept.
 
 ## Taak Kaarten
 Wanneer een [user story](https://github.com/Mitchel2004/Slagschip/wiki/Scrum-Conventies#user-stories) in de sprint backlog word geplaatst, maken we taak kaarten aan voor elke checklist item. De naam van deze kaarten beginnen met `#001 - 1 | ` waar het eerste deel het nummer van de user story is en het tweede getal het nummer van de checklist item is. Als een taak kaart in `Done` wordt gezet krijgt hij de label van de huidige sprint. Dit doen we om bij te houden wanneer een taak is afgemaakt.
