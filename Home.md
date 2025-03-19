@@ -5,7 +5,7 @@
 * [Pipeline](https://github.com/Mitchel2004/Slagschip/wiki/Pipeline)
 * [Styleguide]()
 * [Code Conventies]()
-* [Scrum Conventies]()
+* [Scrum Conventies](https://github.com/Mitchel2004/Slagschip/wiki/Scrum-Conventies)
 * [Versiebeheer Conventies]()
    * [GitHub Desktop]()
    * [Sourcetree]()
