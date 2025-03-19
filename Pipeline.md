@@ -33,7 +33,7 @@ Scrum:
 ### Scrum
 
 #### Stand-Ups
-Elke ochtend houden wij een stand-up, waarin we per persoon vertellen waar we de dag ervoor aan gewerkt hebben en waar we deze dag aan gaan werken.
+Wij maken gebruik van een gecombineerde SCRUM methode. Aan het begin van de dag vertellen we omstebeurt wat we de vorige dag/keer hebben gedaan (i.p.v. stand-down) en daarna meteen wat de vandaag gaan doen. In onze ervaring van onze stageperiodes bleek dit veel efficiënter te zijn, aangezien iedereen aan het einde van de dag een beetje op is.
 
 #### Sprints
 We werken in sprints van 3 weken, aan het eind van een sprint hebben we een sprint review met een presentatie. Na de presentatie houden we een retrospective waarin we reflecteren op de sprint/het project en maken we afspraken. Na de retrospective doen we een [sprint refinement]().
