@@ -72,6 +72,9 @@ title: Mappenstructuur in Unity
 ---
 flowchart TB
     assets{{Assets}}-->art[Art]
+    art-->audio[Audio]
+    audio-->audioonderdeel@{shape: procs, label: "Onderdeel Namen"}
+    audioonderdeel-->audiofiles@{shape: docs, label: "Audio Files"}
     art-->shaders[Shaders]
     shaders-->shaderonderdeel@{shape: procs, label: "Onderdeel Namen"}
     shaderonderdeel-->Shaders@{shape: docs}
