@@ -45,21 +45,27 @@ Voor het plannen volgen we de [Trello scrum conventies](https://github.com/Mitch
 Alles op de wiki, trello en in issues en pull requests word geschreven in het Nederlands.
 Alle Git commits zijn geschreven in het Engels.
 
-### Folderstructuur
+### Mappenstructuur
+In Unity splitsen we alle bestanden op in mappen. Dit behoudt de overzichtelijkheid en maakt het zoeken van bestanden makkelijker.
 
 <details open>
-<summary>Folderstructuur</summary>
+<summary>Mappenstructuur</summary>
 
 ```mermaid
 ---
-title: Folderstructuur in Unity
+title: Mappenstructuur in Unity
 ---
 flowchart TB
     assets{{Assets}}-->art[Art]
     art-->shaders[Shaders]
+    shaders-->shaderonderdeel@{shape: procs, label: "Onderdeel Namen"}
+    shaderonderdeel-->Shaders@{shape: docs}
     art-->ui[UI]
+    ui-->uionderdeel@{shape: procs, label: "Onderdeel Namen"}
+    uionderdeel-->Sprites@{shape: docs}
+    uionderdeel-->Textures@{shape: docs}
     art-->artonderdeel@{shape: procs, label: "Onderdeel Naam"}
-    artonderdeel-->subartonderdeel@{shape: procs, label: "Subonderdeel Naam"}
+    artonderdeel-->subartonderdeel@{shape: procs, label: "Subonderdeel Namen"}
     subartonderdeel-->animations[Animations]
     animations-->Animaties@{shape: docs}
     subartonderdeel-->materials[Materials]
@@ -68,15 +74,17 @@ flowchart TB
     model-->Modellen@{shape: docs}
     subartonderdeel-->textures[Textures]
     textures-->Texturen@{shape: docs}
+    assets{{Assets}}-->plugins[Plugins]
+    plugins-->Plugins@{shape: procs}
     assets{{Assets}}-->prefabs[Prefabs]
-    prefabs-->prefabsonderdeel@{shape: procs, label: "Onderdeel Naam"}
+    prefabs-->prefabsonderdeel@{shape: procs, label: "Onderdeel Namen"}
     prefabsonderdeel-->Prefabs@{shape: docs}
     assets{{Assets}}-->scenes[Scenes]
     scenes-->testing[Testing]
     testing-->testscenes@{shape: docs, label: "Test Scenes"}
     scenes-->Main@{shape: doc}
     assets{{Assets}}-->scripts[Scripts]
-    scripts-->scriptsonderdeel@{shape: procs, label: "Onderdeel Naam"}
+    scripts-->scriptsonderdeel@{shape: procs, label: "Onderdeel Namen"}
     scriptsonderdeel-->data[Data]
     data-->ScriptableObjects@{shape: docs}
     scriptsonderdeel-->MonoBehaviours@{shape: docs}
