@@ -48,6 +48,21 @@ Alle Git commits zijn geschreven in het Engels.
 ### Mappenstructuur
 In Unity splitsen we alle bestanden op in mappen. Dit behoudt de overzichtelijkheid en maakt het zoeken van bestanden makkelijker.
 
+<details>
+<summary>Legenda</summary>
+
+```mermaid
+---
+title: Legenda Mappenstructuur
+---
+flowchart TB
+    basis{{Basis Map}}
+    map[Map]
+    mappen@{shape: procs, label: "Meerdere Mappen"}
+    Bestanden@{shape: docs}
+```
+</details>
+
 <details open>
 <summary>Mappenstructuur</summary>
 
