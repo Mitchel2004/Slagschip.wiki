@@ -45,6 +45,44 @@ Voor het plannen volgen we de [Trello scrum conventies](https://github.com/Mitch
 Alles op de wiki, trello en in issues en pull requests word geschreven in het Nederlands.
 Alle Git commits zijn geschreven in het Engels.
 
+### Folderstructuur
+
+<details open>
+<summary>Folderstructuur</summary>
+
+```mermaid
+---
+title: Folderstructuur in Unity
+---
+flowchart TB
+    assets{{Assets}}-->art[Art]
+    art-->shaders[Shaders]
+    art-->ui[UI]
+    art-->artonderdeel@{shape: procs, label: "Onderdeel Naam"}
+    artonderdeel-->subartonderdeel@{shape: procs, label: "Subonderdeel Naam"}
+    subartonderdeel-->animations[Animations]
+    animations-->Animaties@{shape: docs}
+    subartonderdeel-->materials[Materials]
+    materials-->Materialen@{shape: docs}
+    subartonderdeel-->model[Model]
+    model-->Modellen@{shape: docs}
+    subartonderdeel-->textures[Textures]
+    textures-->Texturen@{shape: docs}
+    assets{{Assets}}-->prefabs[Prefabs]
+    prefabs-->prefabsonderdeel@{shape: procs, label: "Onderdeel Naam"}
+    prefabsonderdeel-->Prefabs@{shape: docs}
+    assets{{Assets}}-->scenes[Scenes]
+    scenes-->testing[Testing]
+    testing-->testscenes@{shape: docs, label: "Test Scenes"}
+    scenes-->Main@{shape: doc}
+    assets{{Assets}}-->scripts[Scripts]
+    scripts-->scriptsonderdeel@{shape: procs, label: "Onderdeel Naam"}
+    scriptsonderdeel-->data[Data]
+    data-->ScriptableObjects@{shape: docs}
+    scriptsonderdeel-->MonoBehaviours@{shape: docs}
+```
+</details>
+
 ---
 
 ## Development
