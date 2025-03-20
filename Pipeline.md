@@ -78,17 +78,17 @@ flowchart TB
     art-->ui[UI]
     ui-->uionderdeel@{shape: procs, label: "Onderdeel Namen"}
     uionderdeel-->Sprites@{shape: docs}
-    uionderdeel-->Textures@{shape: docs}
-    art-->artonderdeel@{shape: procs, label: "Onderdeel Naam"}
+    uionderdeel-->uitextures@{shape: docs, label: "Textures"}
+    art-->artonderdeel@{shape: procs, label: "Onderdeel Namen"}
     artonderdeel-->subartonderdeel@{shape: procs, label: "Subonderdeel Namen"}
     subartonderdeel-->animations[Animations]
-    animations-->Animaties@{shape: docs}
+    animations-->Animations@{shape: docs}
     subartonderdeel-->materials[Materials]
-    materials-->Materialen@{shape: docs}
-    subartonderdeel-->model[Model]
-    model-->Modellen@{shape: docs}
+    materials-->Materials@{shape: docs}
+    subartonderdeel-->models[Models]
+    models-->Models@{shape: docs}
     subartonderdeel-->textures[Textures]
-    textures-->Texturen@{shape: docs}
+    textures-->Textures@{shape: docs}
     assets{{Assets}}-->plugins[Plugins]
     plugins-->Plugins@{shape: procs}
     assets{{Assets}}-->prefabs[Prefabs]
@@ -99,6 +99,10 @@ flowchart TB
     testing-->testscenes@{shape: docs, label: "Test Scenes"}
     scenes-->Main@{shape: doc}
     assets{{Assets}}-->scripts[Scripts]
+    scripts-->scriptsui[UI]
+    scriptsui-->stylesheet[StyleSheets]
+    stylesheet-->StyleSheets@{shape: docs}
+    scriptsui-->uxml@{shape: docs, label: "UXML Files"}
     scripts-->scriptsonderdeel@{shape: procs, label: "Onderdeel Namen"}
     scriptsonderdeel-->data[Data]
     data-->ScriptableObjects@{shape: docs}
