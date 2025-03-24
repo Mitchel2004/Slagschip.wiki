@@ -8,7 +8,7 @@
 
 ### Pascal Casing
 
-Alle assets gebruiken `PascalCasing` in de naam dit betekent dat elke eerste letter van **Elk** woord een hoofdletter is. Voor spaties vermijden we `_` en worden woorden dus aan elkaar gezet.
+Alle assets gebruiken `PascalCasing` in de naam dit betekent dat elke eerste letter van **Elk** woord een hoofdletter is. Voor spaties vermijden we `_` en worden worden dus aan elkaar gezet.
 Bijvoorbeeld: `PlayerMaterial`
 
 ### Nummering
