@@ -37,8 +37,7 @@ Verschillende soorten textures (BaseColor, Normal, ORM, Alpha, etc.) krijgen ver
 ## Code Conventies
 
 <details>
-
-<summary>Code stijl en naamgeving</summary>
+<summary>Code Stijl & Naamgeving</summary>
 
 ### Scopes
 Scopes worden met de [Allman brace style](https://en.wikipedia.org/wiki/Indentation_style#Allman_style) gedefinieerd.
@@ -184,4 +183,16 @@ public interface IDamageable
 
 </details>
 
+<details>
+<summary>Unity UI Toolkit</summary>
 
+### UI Toolkit
+Voor UI gebruiken we Unity's nieuwe UI systeem de [UI Toolkit](https://docs.unity3d.com/Manual/UIElements.html). Dit nieuwe systeem werkt als een soort website layout met HTML en CSS. Je kan de UI builder tool gebruiken maar ook zelf de UXML en USS schrijven.
+
+#### UXML
+[UXML](https://docs.unity3d.com/Manual/UIE-UXML.html) is als een soort HTML en geeft de layout aan van alle elementen. Elk [UXML element](https://docs.unity3d.com/Manual/UIE-ElementRef.html) heeft zijn eigen C# class, je kan dus ook zelf je eigen UXML elementen maken.
+
+#### USS
+[USS](https://docs.unity3d.com/Manual/UIE-USS.html) is als een soort CSS en geeft de stijl van de UXML aan.
+
+</details>
