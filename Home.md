@@ -9,7 +9,7 @@
 * [Code Conventies](https://github.com/Mitchel2004/Slagschip/wiki/Code-Conventies)
 * [Scrum Conventies](https://github.com/Mitchel2004/Slagschip/wiki/Scrum-Conventies)
 * [Versiebeheer Conventies](https://github.com/Mitchel2004/Slagschip/wiki/Versiebeheer-Conventies)
-   * [GitHub Desktop]()
+   * [GitHub Desktop](https://github.com/Mitchel2004/Slagschip/wiki/GitHub-Desktop)
    * [Sourcetree]()
 * [Documentatie]()
    * [Functioneel Ontwerpen]()
