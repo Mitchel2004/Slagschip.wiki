@@ -15,6 +15,19 @@ In eerste instantie kwamen we uit op [Mirror Networking](https://mirror-networki
 Daarna vonden we [Fish-Net](https://fish-networking.gitbook.io/docs). Deze plugin heeft veel goede reviews en zag er op het eerste gezicht veel belovend uit. Echter kwamen we er snel achter dat de manier die ze gebruiken best ingewikkeld is en de documentatie niet heel duidelijk was voor ons.
 
 #### Netcode for GameObjects
-Uiteindelijk zijn we gekomen op [Netcode for GameObjects](https://docs-multiplayer.unity3d.com/netcode/current/about/). Dit is de standaard aangeraden multiplayer plugin in de Unity Multiplayer Center. Dit betekend dat er veel meer duidelijke documentatie te vinden was en het simpeler gebruikt kan worden. Dit is de plugin waar de rest van de multiplayer documentatie op gebaseerd is.
+Uiteindelijk zijn we gekomen op [Netcode for GameObjects](https://docs-multiplayer.unity3d.com/netcode/current/about/). Dit is de standaard aangeraden multiplayer plugin in de Unity Multiplayer Center. Dit betekend dat er veel meer duidelijke documentatie te vinden was en het simpeler gebruikt kan worden. Dit is de plugin waar de multiplayer documentatie op gebaseerd is.
 
-### NetworkObjects
+### NetworkManager
+In de game hierarchy komt een leeg GameObject te staan met een `NetworkManager` component waarin alle instellingen voor het netwerk aangepast kunnen worden. Dit is een built-in script van de plugin. Dit object zorgt uiteindelijk voor de connecties tussen clients.
+
+![NetworkManager](https://github.com/user-attachments/assets/7d1ff5a9-4ec1-4e83-8bc0-12b3ba28b24d)
+
+
+
+### DataHandler
+Er komt ook een DataHandler, wat een leeg GameObject is met een `NetworkObject` component van de plugin wat er voor zorgt dat het genetwerkt wordt voor alle clients. Ook komt er een `NetworkBehaviour` script op te staan waarin alle variabelen met spelerdata bijgehouden worden over het netwerk.
+
+#### NetworkVariables
+De variabelen in dat script zijn een speciaal type genaamt `NetworkVariables`. Dit type komt van de plugin en heeft de extra functionaliteit om data te synchroniseren over alle clients en de server. Ook wanneer er een nieuwe speler joint, worden alle variabelen in dat script gesynchroniseerd op de lokale client.
+
+Andere scripts kunnen functies aanroepen bij een verandering als ze geabonneerd zijn op de `OnValueChanged` van de variabelen. Zo kan data gemakkelijk gestuurd worden naar alle clients en kan de server alles beheren.
