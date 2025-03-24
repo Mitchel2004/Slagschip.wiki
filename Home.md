@@ -13,4 +13,4 @@
    * [Sourcetree]()
 * [Documentatie]()
    * [Functioneel Ontwerpen]()
-   * [Technisch Ontwerpen]()
+   * [Technisch Ontwerpen](https://github.com/Mitchel2004/Slagschip/wiki/Technisch-Ontwerpen)
