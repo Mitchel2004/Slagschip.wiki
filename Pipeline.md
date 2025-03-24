@@ -26,7 +26,7 @@ Audio:
 
 Scrum:
 * [Trello](https://trello.com/b/JuEv1hpb/slagschip)
-* [Miro](https://miro.com/welcomeonboard/WVA4N1RtNU54aG9tWFRuMUJhY1Y1SHd0NytQNmRlWkxlbkgrdXZzRTZvYmtxSU9VbGwyS1VldkU3RWNydHIzNlNkYzlRNE44UVhvVXE2dElpZjlpeTlhTFJoRG91ckJFTmhLQ0FkTzVJcXhWV0dWQTdBaldVSWQ0TjNLUnNYU0tzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=254337507926)
+* [Miro](https://miro.com/app/board/uXjVIPck4JA=/?share_link_id=501939666959)
 * Microsoft Word
 * Google Docs
 
