@@ -36,6 +36,10 @@ Verschillende soorten textures (BaseColor, Normal, ORM, Alpha, etc.) krijgen ver
 
 ## Code Conventies
 
+<details>
+
+<summary>Code stijl en naamgeving</summary>
+
 ### Scopes
 Scopes worden met de [Allman brace style](https://en.wikipedia.org/wiki/Indentation_style#Allman_style) gedefinieerd.
 Bij if met 1 lijn hebben geen scope als er geen ander else of if else statements bij staan.
@@ -65,9 +69,43 @@ namespace Player.PlayerMovement
 ```
 
 ### Classes
-Classes worden in losse bestanden aan
-```cs
+Classes worden in losse bestanden aangemaakt.
 
+#### Singletons
+Singletons zijn classes waar maar 1 instantie van kan zijn. Dit wordt gedaan door een static field/property.
+```cs
+public class Player
+{
+   public static Player instance;
+   
+   // constructor om een instance te maken als er nog geen is (Start() of Awake() voor MonoBehaviours)
+   public Player()
+   {
+      if (instance != null)
+      {
+         return;
+      }
+      instance = this;
+   }
+}
+```
+
+#### Managers
+Managers zijn classes die meerdere objecten bij moeten houden. En wordt zo aangegeven:
+```cs
+public class GridManager
+{
+
+}
+```
+
+#### Handlers
+Handlers zijn classes die 1 specifiek ding regelen. En wordt zo aangegeven.
+```cs
+public class GridHandler
+{
+
+}
 ```
 
 ### Variabelen
@@ -91,7 +129,7 @@ protected string name;
 ```
 
 #### Properties
-Als je een public field aanmaakt die **niet** in door de inspector gezien te hoeven worden gebruiken **niet** de `[HideInInspector]` attribute. In plaats daarvan gebruiken we properties. Met properties kunnen we namelijk nog beter aangeven hoe het variabel geaccessed kan worden en meer functionaliteit toevoegen wanneer de property geset of geget wordt. Een property word zo gedefinieerd:
+Als je een public field aanmaakt die **niet** door de inspector gezien te hoeven worden gebruiken we **niet** de `[HideInInspector]` attribute. In plaats daarvan gebruiken we properties. Met properties kunnen we namelijk nog beter aangeven hoe het variabel geaccessed kan worden en meer functionaliteit toevoegen wanneer de property geset of geget wordt. Een property word zo gedefinieerd:
 ```cs
 public int Number
 {
@@ -99,6 +137,51 @@ public int Number
    set;
 }
 ```
-Properties zijn alltijd `PascalCased`. 
+Properties zijn altijd `PascalCased`. 
 
 ### Methods
+Method namen zijn altijd `PascalCased`.
+```cs
+public void DoThis()
+{
+
+}
+```
+Method parameters namen zijn `camelCased` met een `_` prefix.
+```cs
+public void DoThat(int _number)
+{
+
+}
+```
+
+### Structs
+Structs staan altijd in een los C# bestand. De naam van een struct is altijd `PascalCased`. Structs gebruiken we als een soort data object die door meerdere classes gebruikt moet worden, als er voor de data inheritence nodig is gebruiken we een class.
+```cs
+public struct MoveData
+{
+
+}
+```
+
+### Enums
+Enums staan in een los C# bestand als het door meer objecten gebruikt moet worden en nested in een class als alleen die class de enum gebruikt. De naam van een enum is altijd `PascalCased` met een `E` prefix.
+```cs
+public enum EBoatType
+{
+
+}
+```
+
+### Interfaces
+Interfaces staan atijd in een los C# bestand. De naam van een Interface is altijd `PascalCased` met een `I` prefix.
+```cs
+public interface IDamageable
+{
+
+}
+```
+
+</details>
+
+
