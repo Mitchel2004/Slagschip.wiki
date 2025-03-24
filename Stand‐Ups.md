@@ -32,3 +32,28 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 * Romy – Playgrounds
 * Fiona – Playgrounds
 
+**Levy:** Gisteren de styleguide uitgewerkt. documentatie en moodboard voor VFX. vandaag, beginnen aan de boten.
+
+**Mitchel:** Gisteren unity project opgezet in github. reseach multiplayer  en oefen CGi's vandaag verder met onderzoek multiplayer.
+
+**Daan:** Gisteren  verder met wiki en ondezoek naar multiplayer en oefen CGI's vandaag feedback verwerken van CGI en wiki verbeteren.
+
+**Lino:** Gisteren styleguide afgemaakt UI Ideeën bedacht. vandaag begin met de enemy grid UI.
+
+---
+
+### 24-03-2025
+
+**Levy:** Donderdag de schetsen gemaakt blockout van Johan de Witt, vandaag verder met compleet model.
+
+**Mitchel:** Donderdag verder onderzoek gedaan naar multiplayer, vandaag verder met prototype multiplayer.
+
+**Daan:** Donderdag gewerkt aan de wiki en UI onderzoek, vandaag verder aan de wiki en een begin aan functioneel ontwerp.
+
+**Romy:** Inlezen van wat er vorige week gedaan is en taken kiezen.
+
+**Fiona:** Woensdag gewerkt aan persoonlijke documentatie, vandaag beginnen aan het schetsen en blockout van de Schiedam (Mijnenjager) en beginnen aan artist pipeline agreements.
+
+**Lino:** Donderdag begonnen aan ui van de enemy grid, vandaag verder aan enemy grid en Nederlands examen en verder onderzoek naar ui.
+
+
