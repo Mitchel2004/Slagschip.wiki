@@ -15,7 +15,10 @@ In eerste instantie kwamen we uit op [Mirror Networking](https://mirror-networki
 Daarna vonden we [Fish-Net](https://fish-networking.gitbook.io/docs). Deze plugin heeft veel goede reviews en zag er op het eerste gezicht veel belovend uit. Echter kwamen we er snel achter dat de manier die ze gebruiken best ingewikkeld is en de documentatie niet heel duidelijk was voor ons.
 
 #### Netcode for GameObjects
-Uiteindelijk zijn we gekomen op [Netcode for GameObjects](https://docs-multiplayer.unity3d.com/netcode/current/about/). Dit is de standaard aangeraden multiplayer plugin in de Unity Multiplayer Center. Dit betekend dat er veel meer duidelijke documentatie te vinden was en het simpeler gebruikt kan worden. Dit is de plugin waar de multiplayer documentatie op gebaseerd is.
+Uiteindelijk zijn we gekomen op [Netcode for GameObjects](https://docs-multiplayer.unity3d.com/netcode/current/about/). Dit is de standaard aangeraden multiplayer plugin in de Unity Multiplayer Center. Dit betekend dat er veel meer duidelijke documentatie te vinden was en het simpeler gebruikt kan worden. Dit is de plugin die we gebruiken om GameObjects te netwerken.
+
+#### Multiplayer Widgets, Services, Play Mode & Tools
+Er waren ook nog extra plugins die Unity aanraadde, 
 
 ### NetworkManager
 In de game hierarchy komt een leeg GameObject te staan met een `NetworkManager` component waarin alle instellingen voor het netwerk aangepast kunnen worden. Dit is een built-in script van de plugin. Dit object zorgt uiteindelijk voor de connecties tussen clients.
