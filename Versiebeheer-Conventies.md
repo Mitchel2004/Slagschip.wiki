@@ -28,8 +28,8 @@ Voorbeelden: `art/Enemy`, `Art/MainMenu`
 #### Demo
 In de `demo` folder komen alle demo builds. Er word in deze branch **niet** gewerkt. Met een demo branch komt ook een beta release in [releases](https://github.com/Mitchel2004/Slagschip/releases).
 
-## Commit Messages
-Elke commit message is in het Engels en moeten goed beschrijven wat er veranderd is. We gebruiken het format `<Type> [Scope]: Beschrijving`.
+## Commit Berichten
+Elk commit bericht is in het Engels en moeten goed beschrijven wat er veranderd is. We gebruiken het format `<Type> [Scope]: Beschrijving`.
 
 Het type beschrijft wat het punt van de commit is.
 
