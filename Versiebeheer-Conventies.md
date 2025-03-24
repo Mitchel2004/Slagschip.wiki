@@ -2,7 +2,7 @@
 
 ## Git: How To
 Git kan via de console aangestuurd worden, of via wrapper applicaties zoals:
-* [GitHub Desktop]()
+* [GitHub Desktop](https://github.com/Mitchel2004/Slagschip/wiki/GitHub-Desktop)
 * [Sourcetree]()
 
 ## Branches
