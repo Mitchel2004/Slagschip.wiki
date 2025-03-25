@@ -44,3 +44,12 @@ Er komt ook een DataHandler, wat een leeg GameObject is met een `NetworkObject` 
 De variabelen in dat script zijn een speciaal type genaamt `NetworkVariable`. Dit type komt van de plugin en heeft de extra functionaliteit om data te synchroniseren over alle clients en de server. Ook wanneer er een nieuwe speler joint, worden alle variabelen in dat script gesynchroniseerd op de lokale client.
 
 Andere scripts kunnen functies aanroepen bij een verandering als ze geabonneerd zijn op de `OnValueChanged` van de variabelen. Zo kan data gemakkelijk gestuurd worden naar alle clients en kan de server alles beheren.
+
+---
+
+## Speler Grid
+
+### Inleiding
+Voor het neerzetten van je eigen schepen en het doorgeven van de positie van je schepen aan de server hebben we een grid nodig die dit regelt. Het moet een 10x10 veld zijn waar je schepen met verschillende maten op kan zetten en kijken of ze op het grid gezet mogen worden, als een soort Tetris veld.
+
+### Onderzoek
