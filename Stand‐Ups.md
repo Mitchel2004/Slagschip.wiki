@@ -56,4 +56,21 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 **Lino:** Donderdag begonnen aan ui van de enemy grid, vandaag verder aan enemy grid en Nederlands examen en verder onderzoek naar ui.
 
+---
+
+### 25-03-2025
+
+#### Afwezigheid:
+* Levy: OV storing
+
+**Daan:** Gisteren gewerkt aan wiki en code conventies. Vandaag aan functioneel ontwerp van multiplayer en verder met code conventies.
+
+**Romy:** Gisteren ingelezen in opdracht en documentatie. Vandaag verder met schetsen.
+
+**Fiona:** Gisteren pipeline afgemaakt, schetsen Schiedam gemaakt. Vandaag blockout daarvan maken.
+
+**Lino:** Gisteren documentatie gedaan en UI onderzoek. Vandaag de enemy grid maken.
+
+**Mitchel:** Gisteren multiplayer prototype afgemaakt en begonnen aan technisch ontwerp. Vandaag technisch ontwerp afmaken en begin maken aan functioneel ontwerp.
+
 
