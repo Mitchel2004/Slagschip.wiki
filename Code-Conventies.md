@@ -16,9 +16,9 @@ Voor assets met verschillende iteraties (bijv high poly en low poly modellen) ge
 **Let op**: zorg ervoor dat modellen ook de juiste naam hebben in de 3D software.
 
 ### Textures
-Verschillende soorten textures (BaseColor, Normal, ORM, Alpha, etc.) krijgen verschillende suffixes. Als ze [genummerd](https://github.com/Mitchel2004/Slagschip/wiki/Code-Conventies#nummering) zijn komt de suffix hierna.
+Verschillende soorten textures (BaseColor, Normal, ORM, Alpha, etc.) krijgen verschillende navoegsels. Als ze [genummerd](https://github.com/Mitchel2004/Slagschip/wiki/Code-Conventies#nummering) zijn komt de navoegsel hierna.
 
-|Suffix|Type|
+|Navoegsel|Type|
 |---|---|
 |_BC|Base Color|
 |_N|Normal|
@@ -146,7 +146,7 @@ public void DoThis()
 
 }
 ```
-Method parameters namen zijn `camelCased` met een `_` prefix.
+Method parameters namen zijn `camelCased` met een `_` voorvoegsel.
 ```cs
 public void DoThat(int _number)
 {
@@ -164,7 +164,7 @@ public struct MoveData
 ```
 
 ### Enums
-Enums staan in een los C# bestand als het door meer objecten gebruikt moet worden en nested in een class als alleen die class de enum gebruikt. De naam van een enum is altijd `PascalCased` met een `E` prefix.
+Enums staan in een los C# bestand als het door meer objecten gebruikt moet worden en nested in een class als alleen die class de enum gebruikt. De naam van een enum is altijd `PascalCased` met een `E` voorvoegsel.
 ```cs
 public enum EBoatType
 {
@@ -173,7 +173,7 @@ public enum EBoatType
 ```
 
 ### Interfaces
-Interfaces staan atijd in een los C# bestand. De naam van een Interface is altijd `PascalCased` met een `I` prefix.
+Interfaces staan atijd in een los C# bestand. De naam van een Interface is altijd `PascalCased` met een `I` voorvoegsel.
 ```cs
 public interface IDamageable
 {
@@ -191,8 +191,30 @@ Voor UI gebruiken we Unity's nieuwe UI systeem de [UI Toolkit](https://docs.unit
 
 #### UXML
 [UXML](https://docs.unity3d.com/Manual/UIE-UXML.html) is als een soort HTML en geeft de layout aan van alle elementen. Elk [UXML element](https://docs.unity3d.com/Manual/UIE-ElementRef.html) heeft zijn eigen C# class, je kan dus ook zelf je eigen UXML elementen maken.
+Elk UXML document begint met een root uxml element:
+```xml
+<ui:UXML xmlns:ui="Unity.UIElements">
+</ui:UXML>
+```
+Sommige elementen hebben een `text` attribuut. Dit is de text die in het element komt te staan.
+```xml
+<ui:Button text="Press Me" />
+```
+Elk soor `VisualElement` heeft een `name` en een `class` attribuut. De `name` is als een soort HTML `id` dus is het anders voor elk element. De `class` is net als de HTML `class` en kan dus door meerdere elementen gebruikt worden.
+```xml
+<ui:VisualElement name="panel" class="menu">
+</ui:VisualElement>
+```
+In een element definiëren we eerst de `name` dan de `class` en dan de `text`. Alle `name` en `class` attributen zijn `kebab-cased`.
+```xml
+<ui:Label name="title" class="title-element" text="Slagschip" />
+```
+
 
 #### USS
-[USS](https://docs.unity3d.com/Manual/UIE-USS.html) is als een soort CSS en geeft de stijl van de UXML aan.
+[USS](https://docs.unity3d.com/Manual/UIE-USS.html) is als een soort CSS en geeft de stijl van de UXML aan. classes worden aangegeven met een `.` voorvoegsel en names worden aangegeven met een `#` voorvoegsel
+```css
+
+```
 
 </details>
