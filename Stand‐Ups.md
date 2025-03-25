@@ -61,7 +61,7 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 ### 25-03-2025
 
 #### Afwezigheid:
-* Levy: OV storing
+* Levyv – OV storing
 
 **Daan:** Gisteren gewerkt aan wiki en code conventies. Vandaag aan functioneel ontwerp van multiplayer en verder met code conventies.
 
