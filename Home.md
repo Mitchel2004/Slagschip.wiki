@@ -12,5 +12,5 @@
    * [GitHub Desktop](https://github.com/Mitchel2004/Slagschip/wiki/GitHub-Desktop)
    * [Sourcetree]()
 * [Documentatie]()
-   * [Functioneel Ontwerp](https://github.com/Mitchel2004/Slagschip/wiki/Functioneel-Ontwerp)
+   * [Functioneel Ontwerpen](https://github.com/Mitchel2004/Slagschip/wiki/Functioneel-Ontwerpen)
    * [Technisch Ontwerpen](https://github.com/Mitchel2004/Slagschip/wiki/Technisch-Ontwerpen)
