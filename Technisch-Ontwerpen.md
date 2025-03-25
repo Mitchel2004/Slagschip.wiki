@@ -18,7 +18,19 @@ Daarna vonden we [Fish-Net](https://fish-networking.gitbook.io/docs). Deze plugi
 Uiteindelijk zijn we gekomen op [Netcode for GameObjects](https://docs-multiplayer.unity3d.com/netcode/current/about/). Dit is de standaard aangeraden multiplayer plugin in de Unity Multiplayer Center. Dit betekend dat er veel meer duidelijke documentatie te vinden was en het simpeler gebruikt kan worden. Dit is de plugin die we gebruiken om GameObjects te netwerken.
 
 #### Multiplayer Widgets, Services, Play Mode & Tools
-Er waren ook nog extra plugins die Unity aanraadde, 
+Er waren ook nog extra plugins die Unity aanraadde om het testen, debuggen en het maken van lobby's makkelijker te maken.
+
+##### Widgets
+[Multiplayer Widgets](https://docs.unity3d.com/Packages/com.unity.multiplayer.widgets@1.0/manual/index.html) maakt het ons makkelijker om sessies aan te maken met UI en om een lijst te krijgen met gevonden sessies op andere apparaten.
+
+##### Services
+Multiplayer Widgets maakt gebruik van [Multiplayer Services](https://docs.unity3d.com/Packages/com.unity.services.multiplayer@1.2/manual/index.html) om ook daadwerkelijk sessies op de achtergrond te maken en te beheren.
+
+##### Play Mode
+[Multiplayer Play Mode](https://docs.unity3d.com/Packages/com.unity.multiplayer.playmode@1.5/manual/index.html) geeft in de editor de mogelijkheid om virtuele spelers op te starten, zodat we multiplayer kunnen simuleren op één apparaat en het netwerken kunnen testen.
+
+##### Tools
+[Multiplayer Tools](https://docs.unity3d.com/Packages/com.unity.multiplayer.tools@2.2/manual/index.html) geeft ons functies om het netwerk te profilen en te debuggen. Het laat ons ook zien wat de status van het netwerk is.
 
 ### NetworkManager
 In de game hierarchy komt een leeg GameObject te staan met een `NetworkManager` component waarin alle instellingen voor het netwerk aangepast kunnen worden. Dit is een built-in script van de plugin. Dit object zorgt uiteindelijk voor de connecties tussen clients.
