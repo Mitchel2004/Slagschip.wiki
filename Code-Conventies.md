@@ -11,10 +11,6 @@
 Alle assets gebruiken `PascalCasing` in de naam dit betekent dat elke eerste letter van **Elk** woord een hoofdletter is. Voor spaties vermijden we `_` en worden worden dus aan elkaar gezet.
 Bijvoorbeeld: `PlayerMaterial`
 
-### Nummering
-Voor assets met meerdere varianten gebruiken we een `_01` waar het getal de index van de asset is. 
-**Let op**: Assets die geen nummering nodig hebben, hebben ook geen getallen in de naam.
-
 ### Iteraties
 Voor assets met verschillende iteraties (bijv high poly en low poly modellen) gebruiken we `_Low` waar "Low" het type van de iteratie is.
 **Let op**: zorg ervoor dat modellen ook de juiste naam hebben in de 3D software.
@@ -29,6 +25,10 @@ Verschillende soorten textures (BaseColor, Normal, ORM, Alpha, etc.) krijgen ver
 |_ORM|Oclussion Rougness Metallic|
 |_A|Alpha|
 |_H|Height|
+
+### Nummering
+Voor assets met meerdere varianten gebruiken we een `_01` waar het getal de index van de asset is. 
+**Let op**: Assets die geen nummering nodig hebben, hebben ook geen getallen in de naam.
 
 </details>
 
