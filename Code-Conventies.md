@@ -212,9 +212,44 @@ In een element definiëren we eerst de `name` dan de `class` en dan de `text`. A
 
 
 #### USS
-[USS](https://docs.unity3d.com/Manual/UIE-USS.html) is als een soort CSS en geeft de stijl van de UXML aan. classes worden aangegeven met een `.` voorvoegsel en names worden aangegeven met een `#` voorvoegsel
+[USS](https://docs.unity3d.com/Manual/UIE-USS.html) is als een soort CSS en geeft de stijl van de UXML aan. `class` worden aangegeven met een `.` voorvoegsel en `name` worden aangegeven met een `#` voorvoegsel.
 ```css
+#title {
 
+}
+
+.title-element{
+
+}
+```
+Porperties worden aangepast van hoe ze in de UI builder staan van boven naar beneden.
+```css
+root {
+   display
+   position
+   flex
+   align
+   width
+   height
+   margin
+   padding
+   text
+   background
+   border
+   transform
+   cursor
+   transition
+}
+```
+
+#### C# Functionaliteit
+Een van de nadelen van de ui toolkit is dat het geven van functionaliteit aan dingen zoals knoppen erg lastig is omdat we geen `UnityEvent` voor de knoppen meer hebben. Hier hebben wij een oplossing voor bedacht. Elk `GameObject` wat de `UIDocument` heeft geven we losse `MonoBehaviour`s die de `UIDocument`'s functionaliteit beheren.
+```cs
+[RequireComponent(typeof(UIDocument))]
+public class MainMenuHandler : MonoBehaviour
+{
+
+}
 ```
 
 </details>
