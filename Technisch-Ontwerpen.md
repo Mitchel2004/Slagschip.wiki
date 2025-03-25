@@ -41,6 +41,6 @@ In de game hierarchy komt een leeg GameObject te staan met een `NetworkManager` 
 Er komt ook een DataHandler, wat een leeg GameObject is met een `NetworkObject` component van de plugin wat er voor zorgt dat het genetwerkt wordt voor alle clients. Ook komt er een `NetworkBehaviour` script op te staan waarin alle variabelen met spelerdata bijgehouden worden over het netwerk.
 
 #### NetworkVariables
-De variabelen in dat script zijn een speciaal type genaamt `NetworkVariables`. Dit type komt van de plugin en heeft de extra functionaliteit om data te synchroniseren over alle clients en de server. Ook wanneer er een nieuwe speler joint, worden alle variabelen in dat script gesynchroniseerd op de lokale client.
+De variabelen in dat script zijn een speciaal type genaamt `NetworkVariable`. Dit type komt van de plugin en heeft de extra functionaliteit om data te synchroniseren over alle clients en de server. Ook wanneer er een nieuwe speler joint, worden alle variabelen in dat script gesynchroniseerd op de lokale client.
 
 Andere scripts kunnen functies aanroepen bij een verandering als ze geabonneerd zijn op de `OnValueChanged` van de variabelen. Zo kan data gemakkelijk gestuurd worden naar alle clients en kan de server alles beheren.
