@@ -37,8 +37,6 @@ In de game hierarchy komt een leeg GameObject te staan met een `NetworkManager` 
 
 ![NetworkManager](https://github.com/user-attachments/assets/7d1ff5a9-4ec1-4e83-8bc0-12b3ba28b24d)
 
-
-
 ### DataHandler
 Er komt ook een DataHandler, wat een leeg GameObject is met een `NetworkObject` component van de plugin wat er voor zorgt dat het genetwerkt wordt voor alle clients. Ook komt er een `NetworkBehaviour` script op te staan waarin alle variabelen met spelerdata bijgehouden worden over het netwerk.
 
