@@ -113,3 +113,32 @@ De `GridShape` struct is het object wat de boot zijn grootte, vorm en rotatie de
 
 ### GridCell 
 De `GridCell` struct is het object dat de `GridHandler` gebruikt voor het berekenen van alles op het grid.
+
+````mermaid
+---
+title: Speler Grid Systeem
+---
+classDiagram
+    class MonoBehaviour
+    MonoBehaviour <|-- GridHandler
+    MonoBehaviour <|-- GridVisualizer
+    GridHandler <--> GridVisualizer
+    class GridHandler {
+        +GridCell[,] grid
+        +IsValid(GridCell)
+    }
+    class GridVisualizer {
+        +GridShape currentShape
+        +OnAttack()
+    }
+    class GridCell {
+        +bool hasBoat
+        +Vector2Int position
+    }
+    class GridShape {
+        +Vector2Int[] offsets
+        +GridCell GetCenter()
+        +RotateClockWise()
+        +RotateCounterClockWise()
+    }
+```
