@@ -53,7 +53,7 @@ Andere scripts kunnen functies aanroepen bij een verandering als ze geabonneerd 
 Voor het neerzetten van je eigen schepen en het doorgeven van de positie van je schepen aan de server hebben we een grid nodig die dit regelt. Het moet een 10x10 veld zijn waar je schepen met verschillende maten op kan zetten en kijken of ze op het grid gezet mogen worden, als een soort Tetris veld.
 
 ### Onderzoek
-Ik wou graag uitzoeken hoe ik het beste de verschillende boten hun "cells" kan rond draaien op het grid. Mijn eerste idee was om per boot een eigen matrix te geven en die te draaien in de berkeningen:
+Ik wou graag uitzoeken hoe ik het beste de verschillende boten hun "cells" kan rond draaien op het grid. Mijn eerste idee was om per boot een eigen `n x n` matrix te geven en die te draaien in de berkeningen:
 
 Met de klok mee:
 ```math
@@ -79,7 +79,7 @@ Function CounterClockWise(matrix):
 ```
 Het probleem met deze oplossing is dat elke vorm een vierkante matrix moet zijn om te kunnen draaien. Dit zorgt voor teveel ongebruikte vakjes in de berekening vooral voor de grotere schepen waar we uiteindelijk maar 1/5 van de matrix gebruiken.
 
-### Oplossing
+#### Oplossing
 De oplossing waar ik uiteindelijk op ben gekomen gebruikt in plaats van matrixen een lijst met offsets en een middelpunt. Deze posities noem ik `cells` en de lijst de `shape`. om de gehele `shape` te draaien gebruik ik deze berekeningen:
 
 Met de klok mee:
@@ -100,3 +100,16 @@ Function CounterClockWise(shape):
    For i = 0 to size
        shape[i] = (-y, x)
 ```
+Deze manier van rotatie is veel meer data efficiënt voor wat wij proberen te bereiken en maakt het ook makkelijker voor het checken van de grid wanneer je een boot plaatst. Omdat we vanaf het middelpunt elke offset toevoegen en dan controleren of het past.
+
+### GridHandler
+De `GridHandler` class is een `MonoBehaviour` class, dit script regelt welke cellen van de grid een boot bevatten en berekend of boten op een "legale" plek worden gezet. 
+
+### GridVisualizer
+De `GridVisualizer` class is een `MonoBehaviour` class, dit script visualiseert wat er op de grid gebeurt zoals de cellen aangeven waar een boot geplaatst kan worden en of een van jouw boten is aangevallen/gezonken.
+
+### GridShape
+De `GridShape` struct is het object wat de boot zijn grootte, vorm en rotatie definieert.
+
+### GridCell 
+De `GridCell` struct is het object dat de `GridHandler` gebruikt voor het berekenen van alles op het grid.
