@@ -53,3 +53,50 @@ Andere scripts kunnen functies aanroepen bij een verandering als ze geabonneerd 
 Voor het neerzetten van je eigen schepen en het doorgeven van de positie van je schepen aan de server hebben we een grid nodig die dit regelt. Het moet een 10x10 veld zijn waar je schepen met verschillende maten op kan zetten en kijken of ze op het grid gezet mogen worden, als een soort Tetris veld.
 
 ### Onderzoek
+Ik wou graag uitzoeken hoe ik het beste de verschillende boten hun "cells" kan rond draaien op het grid. Mijn eerste idee was om per boot een eigen matrix te geven en die te draaien in de berkeningen:
+
+Met de klok mee:
+```math
+f(M) \Rightarrow M, \quad \text{where} \quad M_{ij} \mapsto M_{(n- j + 1), i}, \quad \forall i, j \in \{1, \dots, n\}
+```
+En tegen de klok in:
+```math
+f(M) \Rightarrow M, \quad \text{where} \quad M_{ij} \mapsto M_{j, (n - i + 1)}, \quad \forall i, j \in \{1, \dots, n\}
+```
+Dit zou er in code ongeveer zo uit zien:
+```
+Function ClockWise(matrix):
+   For i = 0 to size
+       For j = 0 to size
+          rotation[j, size - 1 - i] = matrix[i,j]
+   Return rotation
+
+Function CounterClockWise(matrix):
+   For i = 0 to size
+       For j = 0 to size
+          rotation[size - 1 - j, i] = matrix[i,j]
+   Return rotation
+```
+Het probleem met deze oplossing is dat elke vorm een vierkante matrix moet zijn om te kunnen draaien. Dit zorgt voor teveel ongebruikte vakjes in de berekening vooral voor de grotere schepen waar we uiteindelijk maar 1/5 van de matrix gebruiken.
+
+### Oplossing
+De oplossing waar ik uiteindelijk op ben gekomen gebruikt in plaats van matrixen een lijst met offsets en een middelpunt. Deze posities noem ik `cells` en de lijst de `shape`. om de gehele `shape` te draaien gebruik ik deze berekeningen:
+
+Met de klok mee:
+```math
+f(S): S_i = (x_i, y_i) \mapsto S'_i = (y_i, -x_i), \quad \forall i \in \{1, \dots, n\}
+```
+Tegen de klok in:
+```math
+f(S): S_i = (x_i, y_i) \mapsto S'_i = (-y_i, x_i), \quad \forall i \in \{1, \dots, n\}
+```
+Dit zou er dan in code ongeveer zo uit zien:
+```
+Function ClockWise(shape):
+   For i = 0 to size
+       shape[i] = (y, -x)
+
+Function CounterClockWise(shape):
+   For i = 0 to size
+       shape[i] = (-y, x)
+```
