@@ -3,6 +3,8 @@ Onze game wordt een digitale versie van het bordspel zeeslag. 2 spelers spelen t
 
 Ook hebben we 2 nieuwe features verzonnen zeemijnen en torpedo's. Iedere speler krijgt 2 zeemijnen die ze voordat het spel begint op hun aanval scherm kunenen plaatsen, als een van de spelers een boot op een mijn cel zet word die cel meteen beschadigd. Als een boot zinkt krijgt de eigenaar van de boot een torpedo, deze kan gebruikt worden om een hele rij van het grid te zoeken tot de eerste boot cel die dan beschadigt wordt.
 
+---
+
 ## Multiplayer
 
 ### Inleiding
@@ -44,3 +46,13 @@ Wanneer je een sessie gestart hebt, moet er gewacht worden op een andere speler.
 Ook tijdens het spelen kan je het spel pauzeren, waarna je de opties krijgt om het spel te hervatten of de sessie alsnog te verlaten. 
 
 Wanneer het spel is afgelopen, krijg je in beeld of je hebt gewonnen of niet met een knop om terug naar het menu te gaan. Wanneer de uitslag bekend is, wordt de sessie automatisch afgesloten zodat er niet onnodig een netwerk blijft bestaan.
+
+---
+
+## Speler Grid
+
+### Inleiding
+Om de speler de mogelijkheid te geven zijn boten te plaatsen op een grid hebben we een grid systeem nodig.
+
+### Boten Plaatsen
+Voordat het spel begint staan er nog geen boten op het grid. De speler kan kiezen welke boot hij wilt plaatsen via UI icoontjes naast het grid. Als de speler een boot heeft gekozen verschijnt die boots "geest" waar de muis staat vanaf het middelpunt van de boot. De speler kan de boot draaien door `Q` en `E` in te drukken de boot zal dan 90 graden draaien. Als de speler een plek op het veld heeft gekozen en de boot compleet op het grid staat kan hij de rechtermuisknop indrukken om de boot daar te plaatsen. De speler kan altijd **voordat** het spel begint een van de al geplaatste boten drukken met rechtermuisknop om de boot van positie of rotatie te veranderen.
