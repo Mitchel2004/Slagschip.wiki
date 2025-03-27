@@ -32,13 +32,13 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 * Romy – Playgrounds
 * Fiona – Playgrounds
 
-**Levy:** Gisteren de styleguide uitgewerkt. documentatie en moodboard voor VFX. vandaag, beginnen aan de boten.
+**Levy:** Gisteren de styleguide uitgewerkt en documentatie en moodboard voor VFX gemaakt. Vandaag beginnen aan de boten.
 
-**Mitchel:** Gisteren unity project opgezet in github. reseach multiplayer  en oefen CGi's vandaag verder met onderzoek multiplayer.
+**Mitchel:** Gisteren Unity project opgezet in GitHub, onderzoek gedaan naar multiplayer en oefen CGI's gehad. Vandaag verder met onderzoek multiplayer.
 
-**Daan:** Gisteren  verder met wiki en ondezoek naar multiplayer en oefen CGI's vandaag feedback verwerken van CGI en wiki verbeteren.
+**Daan:** Gisteren verder met wiki gegaan, onderzoek naar multiplayer en oefen CGI's gehad. Vandaag feedback verwerken van CGI en wiki verbeteren.
 
-**Lino:** Gisteren styleguide afgemaakt UI Ideeën bedacht. vandaag begin met de enemy grid UI.
+**Lino:** Gisteren styleguide afgemaakt en UI ideeën bedacht. Vandaag begin met de enemy grid UI.
 
 ---
 
@@ -54,7 +54,7 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 **Fiona:** Woensdag gewerkt aan persoonlijke documentatie, vandaag beginnen aan het schetsen en blockout van de Schiedam (Mijnenjager) en beginnen aan artist pipeline agreements.
 
-**Lino:** Donderdag begonnen aan ui van de enemy grid, vandaag verder aan enemy grid en Nederlands examen en verder onderzoek naar ui.
+**Lino:** Donderdag begonnen aan UI van de enemy grid, vandaag verder aan enemy grid en Nederlands examen en verder onderzoek naar UI.
 
 ---
 
@@ -73,4 +73,28 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 **Mitchel:** Gisteren multiplayer prototype afgemaakt en begonnen aan technisch ontwerp. Vandaag technisch ontwerp afmaken en begin maken aan functioneel ontwerp.
 
+---
+
+### 26-03-2025
+
+#### Afwezigheid:
+* Fiona – Geblesseerd
+
+**Levy:** Gisteren feedback model verwerkt en documentatie. Vandaag opnieuw schetsen en verder met model.
+
+**Mitchel:** Gisteren technisch ontwerp van de multiplayer afgemaakt, functioneel ontwerp gemaakt en begonnen met multiplayer in het project zetten. Vandaag multiplayer netwerken afmaken.
+
+**Daan:** Gisteren gewerkt aan de wiki en code conventies. Vandaag speler grid systeem technisch en functioneel ontwerp maken.
+
+**Romy:**  Gisteren bezig met de schetsen voor de Amstel en color scheme bekijken. Vandaag verder met schetsen en verder met blockout.
+
+**Lino:** Gisteren verder met research voor de UI en de enemy grid afgemaakt. Vandaag verder met icoontjes en concepten.
+
+---
+
+### 27-03-2025
+
+#### Afwezigheid:
+* Fiona – Geblesseerd
+* Lino – Pakketje
 
