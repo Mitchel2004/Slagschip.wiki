@@ -1,7 +1,7 @@
 # Functioneel Ontwerpen
 Onze game wordt een digitale versie van het bordspel zeeslag. 2 spelers spelen tegen elkaar om zoveel van hun boten te laten zinken. Iedere speler krijgt een 10x10 grid in de wereld waar ze hun boten op kunnen plaatsen en een ander 10x10 UI grid waar ze hun aanval op kunnen plannen en kunnen zien welke cellen ze gemist of geraakt hebben. Iedere speler krijgt 5 boten 1 van 2 cellen, 2 van 3 cellen, 1 van 4 cellen en 1 van 5 cellen.  Als een speler een boot geraakt heeft mag hij nog een keer aanvallen dit mag hij totdat hij mist dan wordt het de beurt van de andere speler .De speler die het eerst alle booten van zijn tegenstander heeft laten zinken wint.
 
-Ook hebben we 2 nieuwe features verzonnen zeemijnen en torpedo's. Iedere speler krijgt 2 zeemijnen die ze voordat het spel begint op hun aanval scherm kunenen plaatsen, als een van de spelers een boot op een mijn cel zet word die cel meteen beschadigd. Als een boot zinkt krijgt de eigenaar van de boot een torpedo, deze kan gebruikt worden om een hele rij van het grid te zoeken tot de eerste boot cel die dan beschadigt wordt.
+Ook hebben we 2 nieuwe features verzonnen zeemijnen en torpedo's. Iedere speler krijgt 2 zeemijnen die ze voordat het spel begint op hun aanval scherm kunen plaatsen, als een van de spelers een boot op een mijn cel zet word die cel meteen beschadigd. Als een boot zinkt krijgt de eigenaar van de boot een torpedo, deze kan gebruikt worden om een hele rij van het grid te zoeken tot de eerste boot cel die dan beschadigt wordt.
 
 ---
 
