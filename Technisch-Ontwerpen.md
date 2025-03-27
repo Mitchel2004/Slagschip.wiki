@@ -53,7 +53,7 @@ Andere scripts kunnen functies aanroepen bij een verandering als ze geabonneerd 
 Voor het neerzetten van je eigen schepen en het doorgeven van de positie van je schepen aan de server hebben we een grid nodig die dit regelt. Het moet een 10x10 veld zijn waar je schepen met verschillende maten op kan zetten en kijken of ze op het grid gezet mogen worden, als een soort Tetris veld.
 
 ### Onderzoek
-Ik wou graag uitzoeken hoe ik het beste de verschillende boten hun "cells" kan rond draaien op het grid. Mijn eerste idee was om per boot een eigen `n x n` matrix te geven en die te draaien in de berkeningen:
+Ik wou graag uitzoeken hoe ik het beste de verschillende boten hun "cells" kan rond draaien op het grid. Mijn eerste idee was om per boot een eigen `n * n` matrix te geven en die te draaien in de berekeningen:
 
 Met de klok mee:
 ```math
