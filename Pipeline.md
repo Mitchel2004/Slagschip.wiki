@@ -10,6 +10,9 @@ Engine:
    * iOS Build Support
    * Windows Build Support
 
+IDE:
+* Visual Studio Community 2022
+
 Versiebeheer:
 * GitHub Desktop
 * Sourcetree
