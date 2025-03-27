@@ -146,6 +146,16 @@ public void DoThis()
 
 }
 ```
+
+[Remote Procedure Calls (RPCs)](https://docs-multiplayer.unity3d.com/netcode/current/advanced-topics/message-system/rpc/) zijn ook `PascalCased` met een `Rpc` navoegsel.
+```cs
+[Rpc(SendTo.Server)]
+public void DoOnServerRpc()
+{
+
+}
+```
+
 Method parameters namen zijn `camelCased` met een `_` voorvoegsel.
 ```cs
 public void DoThat(int _number)
