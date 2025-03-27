@@ -77,7 +77,7 @@ Function CounterClockWise(matrix):
           rotation[size - 1 - j, i] = matrix[i,j]
    Return rotation
 ```
-Het probleem met deze oplossing is dat elke vorm een vierkante matrix moet zijn om te kunnen draaien. Dit zorgt voor teveel ongebruikte vakjes in de berekening vooral voor de grotere schepen waar we uiteindelijk maar 1/5 van de matrix gebruiken.
+Het probleem met deze oplossing is dat elke vorm een vierkante matrix moet zijn om te kunnen draaien. Dit zorgt voor teveel ongebruikte vakjes in de berekening vooral voor de grotere schepen waar we uiteindelijk maar ⅕ van de matrix gebruiken.
 
 #### Oplossing
 De oplossing waar ik uiteindelijk op ben gekomen gebruikt in plaats van matrixen een lijst met offsets en een middelpunt. Deze posities noem ik `cells` en de lijst de `shape`. om de gehele `shape` te draaien gebruik ik deze berekeningen:
