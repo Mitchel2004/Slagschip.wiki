@@ -113,3 +113,12 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 #### Afwezigheid:
 * Levy – Ziek
 
+**Fiona:** Vorige week begonnen met UV's van de Schiedam. Vandaag UV's exporteren en oefenen mondeling examen Nederlands.
+
+**Romy:** Vorige week verder gewerkt aan blockouts en schetsen van De Amstel. Vandaag verder aan een ander schip.
+
+**Lino:** Vorige week meer concepten gemaakt voor icoontjes. Vandaag verder uitwerken en in Unity zetten.
+
+**Mitchel:** Vorige week multiplayer networking afgemaakt. Vandaag nog puntjes op de 'i' zetten en documentatie maken. Ook Nederlands examen.
+
+**Daan:** Vorige week begin gemaakt aan speler grid. Vandaag daarmee verder.
