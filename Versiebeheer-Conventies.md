@@ -36,7 +36,7 @@ Het type beschrijft wat het punt van de commit is.
 |Type|Betekenis|
 |----|---------|
 |Art|Veranderingen aan assets, textures, materials, etc.|
-|Feat|Veranderingen aan een feature|
+|Feature|Veranderingen aan een feature|
 |Fix|Bug fixes en andere probleem oplossingen|
 |Project|Veranderingen aan het project settings/plugins|
 |Refactor|Optimalisatie en herstructureren|
