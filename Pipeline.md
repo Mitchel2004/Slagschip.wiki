@@ -111,8 +111,11 @@ flowchart TB
     scriptsui-->uxml@{shape: docs, label: "UXML Files"}
     scripts-->scriptsonderdeel@{shape: procs, label: "Onderdeel Namen"}
     scriptsonderdeel-->data[Data]
-    data-->ScriptableObjects@{shape: docs}
+    data-->ScriptableObjectScripts@{shape: docs}
     scriptsonderdeel-->MonoBehaviours@{shape: docs}
+    assets{{Assets}}-->scriptableobjects[ScriptableObjects]
+    scriptableobjects-->scriptableobjectsonderdelen@{shape: procs, label: "Onderdeel Namen"}
+    scriptableobjectsonderdelen-->ScriptableObjects@{shape: docs}
 ```
 </details>
 
