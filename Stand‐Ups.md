@@ -98,3 +98,18 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 * Fiona – Geblesseerd
 * Lino – Pakketje
 
+**Mitchel:** Gisteren verder met multiplayer networking. Vandaag dat proberen af te maken.
+
+**Levy:** Gisteren schetsen opnieuw gemaakt en aan blockout begonnen. Vandaag verder aan de blockout en verbeteren van feedback.
+
+**Romy:** Gisteren schetsen afgemaakt. Vandaag model sheets afmaken.
+
+**Daan:** Gisteren gewerkt aan speler grid technisch ontwerp. Vandaag aan functioneel ontwerp beginnen en grid prototype verder maken.
+
+---
+
+### 31-03-2025
+
+#### Afwezigheid:
+* Levy – Ziek
+
