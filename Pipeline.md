@@ -143,3 +143,133 @@ _Omschrijving_
 ---
 
 ## Art
+# **Pipeline**
+
+## group 9 
+
+**Pipeline**  
+**/ˈpīpˌlīn/**  
+**verb**  
+**verb: pipeline 3rd person present: pipelines past tense: pipelined past participle: pipelined gerund or present participle: pipelining**
+
+1. **convey (a substance) by a pipeline.: "oil and gas were pipelined to refineries in Toronto".**  
+2. **design or execute (a computer or instruction) using the technique of pipelining.: "chip designers pipeline the instructions given to the hardware".**
+
+# **Inhoud**
+
+# **Concept.**
+
+Genre.
+
+Core game mechanics.
+
+# **Overeenkomsten**
+
+Uitbesteding
+
+General agreements
+
+Environment artists
+
+Character artists
+
+# **Productie**
+
+Gameplay.
+
+Art and/or sketches.
+
+Level and wererld design.
+
+# **Ons concept**
+
+.
+
+## Genre
+
+Actie, strategisch, Multiplayer,
+
+## Doel
+
+Doel is dat beide spelers zo door gericht te raden proberen als eerste de volledige locaties van alle schepen van de tegenstander te raden en zo de vloot van de tegenstander "tot zinken" te brengen. Wanneer alle coördinaten van een schip zijn geraakt, is het schip gezonken.
+
+## Core game mechanics
+
+- Grid \- UI  
+- Explosie schip \-VFX  
+- Zeemijn \-3D Art  
+- Torpedo \- 3D Art  
+- 5 schepen \- 3D Art  
+- Multiplayer \-Dev  
+- Knop explosie \- UI   
+- Hit or miss \-\> UI
+
+VFX lijst
+
+- Explosie  
+- Rook  
+- Water shader  
+- Waterspetters 
+
+SFX lijst
+
+- Achtergrondgeluid  
+- Ui selecteer geluiden  
+- Explosie  
+- Miss geluid (je raakt water)  
+- Hit geluid   
+- Verlies geluid  
+- Win geluid
+
+# **Overeenkomsten**
+
+## Uitbesteding
+
+| Department | Verantwoordelijk voor | Medewerkers |
+| ----- | ----- | ----- |
+| **Development** | Het spel speelbaar maken en de gebruikersinterface laten werken door code te gebruiken in de Unity | Daan en Mitchel |
+| **2D**  | Verantwoordelijk voor UI | Lino |
+| **3D models** | Het maken van de schepen en de omgeving | Fiona, Levi |
+| **Animatie** | Het animeren van de beweging schepen | Romy |
+| **Licht/post productie** | Verantwoordelijk voor de juiste belichting en atmosphere  | ? |
+| **Vfx** | Het maken van de explosie, rook en de water shader | Levi, Fiona en Romy |
+| **Sound design** | Elk geluid in het spel: bijvoorbeeld een goed explosie geluid | ? |
+| **Marketing** | poster en logo voor onze game  |  |
+
+## General agreements
+
+(Dit zijn afspraken voor iedereen in het team over hoe we werken,hoe we exporteren en wat je doet als je ziek bent.)
+
+Als je ziek bent, laat het team op Discord in het algemene tabblad weten dat je ziek bent en meld jezelf vervolgens ziek in Magister.
+
+| Game engine | Unity |
+| :---- | :---- |
+| Exporteren | GitHub en Sourcetree |
+| 2D design  | Photoshop en Clip Studio paint |
+| 3D modellen | Blender |
+| Texturen | Substance Painter |
+| Communicatie | Discord |
+
+## 3D artists:
+
+Levy en Fiona gebruiken Photoshop om een ​​ontwerp te maken van de schepen, zodat we dat later in Blender als model kunnen uitwerken.  
+Als je een ontwerp of model af hebt, vraag je eerst feedback voordat je het in GitHub zet of zegt dat het af is.
+
+## 
+
+## UI artist:
+
+Lino werkt aan de UI  
+Lino gebruikt PS
+
+## 
+
+# Productie
+
+# 
+
+## gameplay
+
+## level world design
+
+## art and or sketches
