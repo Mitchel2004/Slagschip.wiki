@@ -245,7 +245,7 @@ Als je ziek bent, laat het team op Discord in het algemene tabblad weten dat je 
 
 ## 3D artists:
 
-Levy en Fiona gebruiken Photoshop om een ​​ontwerp te maken van de schepen, zodat we dat later in Blender als model kunnen uitwerken.  
+3D artisten gebruiken Photoshop om een ​​ontwerp te maken van de schepen, zodat we dat later in Blender als model kunnen uitwerken.  
 Als je een ontwerp of model af hebt, vraag je eerst feedback voordat je het in GitHub zet of zegt dat het af is.
 
 ## 
