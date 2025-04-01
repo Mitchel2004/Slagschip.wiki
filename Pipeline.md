@@ -222,12 +222,12 @@ SFX lijst
 | ----- | ----- | ----- |
 | **Development** | Het spel speelbaar maken en de gebruikersinterface laten werken door code te gebruiken in de Unity | Daan en Mitchel |
 | **2D**  | Verantwoordelijk voor UI | Lino |
-| **3D models** | Het maken van de schepen en de omgeving | Fiona, Levi |
-| **Animatie** | Het animeren van de beweging schepen | Romy |
-| **Licht/post productie** | Verantwoordelijk voor de juiste belichting en atmosphere  | ? |
-| **Vfx** | Het maken van de explosie, rook en de water shader | Levi, Fiona en Romy |
-| **Sound design** | Elk geluid in het spel: bijvoorbeeld een goed explosie geluid | ? |
-| **Marketing** | poster en logo voor onze game  |  |
+| **3D models** | Het maken van de schepen en de omgeving | Fiona, Levi, Romy en Lino |
+| **Animatie** | Het animeren van de beweging schepen en UI animaties | Romy |
+| **Licht/post productie** | Verantwoordelijk voor de juiste belichting en atmosphere  | Fiona |
+| **Vfx** | Het maken van de explosie, rook en de water shader | Levi, Romy |
+| **Sound design** | Elk geluid in het spel: bijvoorbeeld een goed explosie geluid | Romy en/of Fiona |
+| **Marketing** | poster, logo en trailer voor onze game Dit doen we als laatste   | Lino, Romy en Fiona |
 
 ## General agreements
 
