@@ -199,6 +199,9 @@ public interface IDamageable
 ### UI Toolkit
 Voor UI gebruiken we Unity's nieuwe UI systeem de [UI Toolkit](https://docs.unity3d.com/Manual/UIElements.html). Dit nieuwe systeem werkt als een soort website layout met HTML en CSS. Je kan de UI builder tool gebruiken maar ook zelf de UXML en USS schrijven.
 
+#### Multiplayer Widgets
+Omdat de Multiplayer Widgets plugin met het oude [uGUI](https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/index.html) systeem en alle classes ontoegankelijk zijn voor ons, kunnen we deze widgets niet gebruiken met de UI Toolkit. Hierdoor hebben wij besloten om voor alleen deze UI elementen [uGUI](https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/index.html) te gebruiken.
+
 #### UXML
 [UXML](https://docs.unity3d.com/Manual/UIE-UXML.html) is als een soort HTML en geeft de layout aan van alle elementen. Elk [UXML element](https://docs.unity3d.com/Manual/UIE-ElementRef.html) heeft zijn eigen C# class, je kan dus ook zelf je eigen UXML elementen maken.
 Elk UXML document begint met een root uxml element:
