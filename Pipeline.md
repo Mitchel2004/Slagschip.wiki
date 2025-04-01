@@ -220,7 +220,7 @@ SFX lijst
 
 | Department | Verantwoordelijk voor | Medewerkers |
 | ----- | ----- | ----- |
-| **Development** | Het spel speelbaar maken en de gebruikersinterface laten werken door code te gebruiken in Unity | Daan en Mitchel |
+| **Development** | Multiplayer, UI interactiviteit, VFX en SFX goed laten werken en het spel speelbaar maken door de game mechanics te maken. Hiervoor maken we de code | Daan en Mitchel |
 | **2D**  | Verantwoordelijk voor UI | Lino |
 | **3D models** | Het maken van de schepen en de omgeving | Fiona, Levi, Romy en Lino |
 | **Animatie** | Het animeren van de beweging schepen en UI animaties | Romy |
