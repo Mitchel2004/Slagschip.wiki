@@ -67,3 +67,33 @@ public class NetworkedClassName : NetworkBehaviour
     }
 }
 ```
+
+### Remote Procedure Calls (RPC's)
+
+Scripts kunnen communiceren met andere clients en de server door [RPC's](https://docs-multiplayer.unity3d.com/netcode/current/advanced-topics/message-system/rpc/) aan te roepen. Dat zijn functies die over het netwerk gestuurd worden om op een andere plek uitgevoerd te worden.
+
+RPC's worden gemaakt door een `[Rpc()]` attribute boven een functie te zetten, en door een `Rpc` navoegsel toe te voegen aan de method naam. In de attribute specificeer je waar de functie uitgevoerd moet worden:
+* `SendTo.Server`
+* `SendTo.NotServer`
+* `SendTo.Authority`
+* `SendTo.NotAuthority`
+* `SendTo.Owner`
+* `SendTo.NotOwner`
+* `SendTo.Me`
+* `SendTo.NotMe`
+* `SendTo.Everyone`
+* `SendTo.ClientsAndHost`
+* `SendTo.SpecifiedInParams`
+
+```cs
+using Unity.Netcode;
+
+public class NetworkedClassName : NetworkBehaviour
+{
+    [Rpc(SendTo.Server)]
+    private void RunOnServerRpc()
+    {
+
+    }
+}
+```
