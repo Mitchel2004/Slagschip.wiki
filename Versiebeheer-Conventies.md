@@ -23,7 +23,7 @@ Voorbeelden: `feature/PlayerMovement`, `feature/EnemyAI`
 #### Art
 In de `art` folder staan alle branches waarin gewerkt word aan een art onderdeel (models, textures, etc). Na het maken van een feature wordt er een [pull request](https://github.com/Mitchel2004/Slagschip/wiki/Versiebeheer-Conventies#pull-requests) naar `develop` aangemaakt.
 
-Voorbeelden: `art/Enemy`, `Art/MainMenu`
+Voorbeelden: `art/Enemy`, `art/MainMenu`
 
 #### Demo
 In de `demo` folder komen alle demo builds. Er word in deze branch **niet** gewerkt. Met een demo branch komt ook een beta release in [releases](https://github.com/Mitchel2004/Slagschip/releases).
