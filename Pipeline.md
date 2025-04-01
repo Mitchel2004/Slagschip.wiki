@@ -264,12 +264,3 @@ Lino gebruikt PS
 
 ## 
 
-# Productie
-
-# 
-
-## gameplay
-
-## level world design
-
-## art and or sketches
