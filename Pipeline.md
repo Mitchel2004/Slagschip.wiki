@@ -147,13 +147,6 @@ _Omschrijving_
 
 ## group 9 
 
-**Pipeline**  
-**/ˈpīpˌlīn/**  
-**verb**  
-**verb: pipeline 3rd person present: pipelines past tense: pipelined past participle: pipelined gerund or present participle: pipelining**
-
-1. **convey (a substance) by a pipeline.: "oil and gas were pipelined to refineries in Toronto".**  
-2. **design or execute (a computer or instruction) using the technique of pipelining.: "chip designers pipeline the instructions given to the hardware".**
 
 # **Inhoud**
 
