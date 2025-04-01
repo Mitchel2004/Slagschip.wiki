@@ -122,3 +122,11 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 **Mitchel:** Vorige week multiplayer networking afgemaakt. Vandaag nog puntjes op de 'i' zetten en documentatie maken. Ook Nederlands examen.
 
 **Daan:** Vorige week begin gemaakt aan speler grid. Vandaag daarmee verder.
+
+---
+
+### 01-04-2025
+
+#### Afwezigheid:
+* Levy – Ziek
+
