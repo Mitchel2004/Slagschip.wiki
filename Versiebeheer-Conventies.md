@@ -70,3 +70,16 @@ Nadat er feedback is gegeven en alle feedback is geïmplementeerd mag de branch 
 * Code is non-repetetive en decoupled.
 * Code volgt de [code conventies](https://github.com/Mitchel2004/Slagschip/wiki/Code-Conventies).
 * Assets volgen de [asset naamgeving](https://github.com/Mitchel2004/Slagschip/wiki/Code-Conventies#asset-naamgeving).
+
+#### Reviews
+Als er een pull request aangemaakt is gaat iemand die reviewen in review doe je door alle aangepaste bestanden te controleren in de engine. Dan kan je een review comment maken. 
+
+![image](https://github.com/user-attachments/assets/2273a962-48ea-4c75-8ad6-ec41f0a92b71)
+Onder `Files Changed` staat een knopje `Review changes`.
+
+![image](https://github.com/user-attachments/assets/0b251f11-950b-4650-a5af-2e944064b936)
+Hier kan je een comment schrijven voor de hele pull request en heb je een keuze uit 3 opties `Comment`, `Approved` en `Request changes`. De `Comment` gaan we het minst gebruiken en is alleen voor extra info meestal op een specifiek bestand. De `Approved` is voor wanneer alle aanpassingen goed zijn, hierna mag je gelijk mergen deze comment heeft geen beschrijving nodig. De `Request changes` is voor wanneer er verschillende dingen aangepast moeten worden zet alle comments onder het juiste bestand en dan een lege comment met de `Request changes` check.
+
+![image](https://github.com/user-attachments/assets/f5020399-1aae-48a7-b09e-71e33d2ad8ef)
+Rechst boven elk bestand staat een spraak bubbel icoontje hier kan je voor dit specifieke bestand een comment schrijven.
+
