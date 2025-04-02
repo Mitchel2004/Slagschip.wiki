@@ -28,10 +28,120 @@ _Maakt een nieuwe GridCell met de gegeven positie_
 ---
 
 # GridHandler
+```cs
+namespace PlayerGrid
+```
+```cs
+public class GridHandler : MonoBehaviour
+```
+
+## Fields
+```cs
+public static GridHandler instance
+```
+_De singleton instance van de GridHandler_
+
+---
+
+```cs
+public UnityEvent<bool> onValidate
+```
+_Een event voor het doorgeven wanneer er een validation check wordt gedaan_
+
+---
+
+```cs
+public UnityEvent<Vector2> onMove;
+```
+_Een event dat doorgeeft waar het schip naartoe wordt verplaatst_
+
+---
+
+```cs
+public UnityEvent<bool> onHit
+```
+_Een event dat wordt aangeroepen wanneer de raycast het raster raakt_
+
+---
+
+```cs
+private const byte _gridSize
+```
+Constante waarde: 10
+_Een integer dat aangeeft hoe hoog en breed het raster is_
+
+---
+
+```cs
+private GridCell[,] _grid
+```
+_Het raster van cellen waarop de schepen worden berekent_
+
+---
+
+```cs
+private GridCell _current
+```
+_De huidige cell waar het schip op wordt berekent_
+
+---
+
+```cs
+private InputAction _rotateLeft
+```
+_De InputAction voor het naar links draaien van het schip_
+
+---
+
+```cs
+private InputAction _rotateRight
+```
+_De InputAction voor het naar rechts draaien van het schip_
+
+---
+
+```cs
+private ShipBehaviour _ship
+```
+_Het schip wat nu wordt geplaatst_
+
+---
+
+```cs
+[SerializeField] private LayerMask interactionLayers
+```
+_De layers die de raycast kan raken_
+
+## Properties
 
 ---
 
 # GridShape
+```cs
+namespace PlayerGrid
+```
+```cs
+public class GridShape
+```
+
+## Fields
+```cs
+public Vector2Int[] offsets
+```
+_De vorm van de GridShape gebaseerd op 1 middelpunt_
+
+## Methods
+```cs
+public void RotateClockwise()
+```
+_Draait de offsets met de klom mee_
+
+---
+
+```cs
+public void RotateClockwise()
+```
+_Draait de offsets tegen de klok in_
 
 ---
 
