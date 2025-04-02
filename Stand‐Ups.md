@@ -115,7 +115,7 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 **Fiona:** Vorige week begonnen met UV's van de Schiedam. Vandaag UV's exporteren en oefenen mondeling examen Nederlands.
 
-**Romy:** Vorige week verder gewerkt aan blockouts en schetsen van De Amstel. Vandaag verder aan een ander schip.
+**Romy:** Vorige week verder gewerkt aan blockouts en schetsen van de Van Amstel. Vandaag verder aan een ander schip.
 
 **Lino:** Vorige week meer concepten gemaakt voor icoontjes. Vandaag verder uitwerken en in Unity zetten.
 
@@ -129,4 +129,18 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 #### Afwezigheid:
 * Levy – Ziek
+
+**Fiona:** Gisteren gekeken naar de beoordeling, 2 examens gedaan en UV's van de Schiedam afgemaakt. Vandaag schip in Unity zetten, verder met beoordeling feedback verwerken en Romy helpen met haar schepen.
+
+**Romy:** Gisteren gekeken naar beoordeling proef proeve. Vandaag daarmee verder en verder werken aan de Van Amstel.
+
+**Lino:** Gisteren documentatie, grid en icoontjes afgerond. Vandaag schetsen en blockout van De Ruyter maken en beoordeling proef proeve bekijken.
+
+**Mitchel:** Gisteren multiplayer afgerond en daarna aan de documentatie begonnen. Vandaag de documentatie afmaken en aan de opponent grid beginnen.
+
+**Daan:** Gisteren gewerkt aan de player grid en kijken hoe het drijft en selecteren werkt. Vandaag daarmee verder.
+
+---
+
+### 02-04-2025
 
