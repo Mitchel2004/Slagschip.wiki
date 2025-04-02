@@ -45,7 +45,7 @@ De scope geeft aan wat er wordt veranderd door de commit.
 Bijvoorbeeld: `<Art> [Player]` betekent dat de art van de speler is aangepast.
 
 De beschrijving is een korte samenvatting van wat er veranderd is.
-Bijvoorbeeld: `<Art> [Player]: Added eyes to character material` maakt duidelijk wat er in de commit is gebeurd.
+Bijvoorbeeld: `<Art> [Player Character]: Added eyes to character material` maakt duidelijk wat er in de commit is gebeurd.
 
 # Pull Requests
 Wanneer een taak af is kan er van de branch een [pull request](https://github.com/Mitchel2004/Slagschip/pulls) gemaakt worden. Dit doen we zodat andere teamleden de veranderingen kunnen testen en reviewen voordat het in een andere branch terecht komt.
