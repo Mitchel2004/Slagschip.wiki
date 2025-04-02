@@ -142,3 +142,14 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 ## 02-04-2025
 
+**Levy:** Gisteren water shader golven geprobeerd toegevoegd. Vandaag golven anders maken en als afzijn in review zetten.
+
+**Mitchel:** Gisteren Multiplayer documentatie afgemaakt opponent- grid begonnen. Vandaag afmaken.
+
+**Daan:** Gisteren gewerkt aan player grid. Vandaag wachten op feedback en kijken naar ander werk.
+
+**Romy:** Gisteren gewerkt aan dcumentatie Vandaag model Amstel uitwerken.
+
+**Fiona:** Gisteren aan documentatie gewerkt en model/blockout van Schiedam gexpoteerd. Vandaag veder in unity met schiedam en kijken naar trello.
+
+**Lino:** Gisteren de ui voor enemy grid afgemaakt en begonnen met schetsen Ruither. Vandaag veder met schetsen en blockout maken.
