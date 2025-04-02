@@ -48,7 +48,7 @@ Wanneer het spel is afgelopen, krijg je in beeld of je hebt gewonnen of niet met
 
 ---
 
-# Speler raster
+# Speler Raster
 
 ## Inleiding
 Om de speler de mogelijkheid te geven zijn boten te plaatsen op een raster hebben we een raster systeem nodig.
