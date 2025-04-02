@@ -1,6 +1,4 @@
-# GitHub Desktop
-
-## Clonen
+# Clonen
 Om te beginnen met werken aan een GitHub project, moet je het clonen. Ga naar het project op de GitHub website, en vind de groene Code knop op de hoofdpagina. Hier kan je de URL van de repository kopiëren.
 
 ![Copy](https://github.com/user-attachments/assets/87428400-5bf1-4267-8252-3d6abc1639fa)
@@ -17,7 +15,7 @@ Dan onder URL plak de URL en kies een **lege** map waar je jouw project wilt. Dr
 
 ![image](https://github.com/user-attachments/assets/0870bc38-a981-42ec-aa78-68f0e9d09edf)
 
-## Fetchen
+# Fetchen
 
 Het eerste wat je moet doen als je GitHub Desktop opent is fetchen, fetchen in GitHub Desktop vraagt Git for updates die jij nog niet lokaal binnen hebt. Als je nog niet up-to-date bent zal er [`Pull`](https://github.com/Mitchel2004/Slagschip/wiki/GitHub-Desktop#pullen) op de knop staan.
 **Let op:** Fetch altijd for het committen of wanneer je een nieuwe branch op gaat.
@@ -26,13 +24,13 @@ Het eerste wat je moet doen als je GitHub Desktop opent is fetchen, fetchen in G
 
 ![image](https://github.com/user-attachments/assets/b68aafae-5294-41d1-bc20-593d32471af0)
 
-## Branches
+# Branches
 
 Wanneer je op jouw huidige branch drukt, zal er een dropdown tevoorschijn komen met alle branches. Alle branches die beginnen met `origin/` zijn remote branches. Als je op een branch drukt switch je naar die branch, als de branch remote is wordt het een lokale branch.
 
 ![image](https://github.com/user-attachments/assets/fbb73984-97ed-4dd2-9f6e-8de965b03652)
 
-### Aanmaken
+## Aanmaken
 
 Wanneer je begint met werken aan een nieuwe user story, moet je een nieuwe branch aanmaken. Alle nieuwe branches moeten afstammen van de `develop` branch. Dus let goed op dat je op deze branch zit wanneer je een nieuwe branch aanmaakt.
 <br>
@@ -45,14 +43,14 @@ Let goed op dat je `develop` en niet `main` geselecteerd hebt (`develop` moet bl
 
 ![image](https://github.com/user-attachments/assets/a71c0fa2-84f4-4074-8f35-9ab84de4bf36)
 
-## Pullen
+# Pullen
 
 Als er een update is op de branch waar je op werkt moet je de nieuwe veranderingen pullen naar jouw lokale branch van de remote branch. Dit doe je door gewoon pull in te drukken.
 **Let op:** Pull altijd voor committen als het er staat na het fetchen.
 
 ![image](https://github.com/user-attachments/assets/b68aafae-5294-41d1-bc20-593d32471af0)
 
-## Stashen
+# Stashen
 
 Wanneer je switched van branches maar je nog veranderingen hebt op de originele branch kan je of de veranderingen stashen of ze overzetten naar de branch waar je naartoe switched.
 
@@ -70,20 +68,20 @@ Het zou er ongeveer zo uit moeten zien:
 Here you can either `restore` or `discard`. By restoring you get everything from the stash back on your local branch. By discarding everything in the stash will be reverted back to the latest remote commit.
 Hier kan je kiezen voor een `restore` of `discard`. Door op `restore` te drukken breng je alle veranderingen uit de stash terug naar de lokale branch. Door op `discard` te drukken wordt alles in de stash terug gezet naar de laatste remote commit.
 
-## Commiten
+# Commiten
 
 Wanneer je klaar bent met een een taak of als het het einde van de dag is, moet je al jouw nodige veranderingen committen. Door te committen maak je de veranderingen die je hebt gemaakt gereed voor de remote branch. In GitHub Desktop kan je een samenvatting en beschrijving schrijven. Wij schrijven alleen een samenvatting die de [commit conventies](https://github.com/Mitchel2004/Slagschip/wiki/Versiebeheer-Conventies#commit-berichten) volgen. Daarna druk je op `commit to [branch name]`.
 
 ![image](https://github.com/user-attachments/assets/c263a301-201d-4174-9ca2-03ac2cdafd32)
 
-## Pushen
+# Pushen
 
 When you have commited your changes, at the top of the screen the `fetch` button will become a `push` button. By clicking `push` all changes are pushed to the remote branch.
 Als je jouw verandering hebt gecommit wordt de `fetch` knop boven in het scherm een `push` knop. door op `push` te drukken worden alle gecommitte veranderingen naar de remote branch over gebracht.
 
 ![afbeelding](https://github.com/user-attachments/assets/57c53f04-4aac-4bc4-8ae5-d7fb29713d34)
 
-## Mergen
+# Mergen
 
 Onderaan de branch lijst druk je op `choose a branch to merge into BRANCH NAME`. 
 
@@ -97,7 +95,7 @@ Dan [`push`](https://github.com/Mitchel2004/Slagschip/wiki/GitHub-Desktop#pushen
 
 ![afbeelding](https://github.com/user-attachments/assets/5fd80b46-2a31-4c25-a044-35d0988472f0)
 
-### Merge Conflicts
+## Merge Conflicts
 
 Als er een merge conflict is geeft GitHub deze melding.
 
@@ -109,7 +107,7 @@ Je kan een merge conflict oplossen door te kiezen of je het `modified` bestand v
 
 **Let op:** Je moet waarschijnlijk een paar dingen opnieuw aanpassen in de bestanden die merge conflicten hadden.
 
-## Pull Requests
+# Pull Requests
 
 Als je klaar bent met de user story moet je een `pull request` aanmaken door `preview pull request` in te drukken.
 
