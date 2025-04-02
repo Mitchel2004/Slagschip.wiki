@@ -135,7 +135,7 @@ Na het maken van een [functioneel ontwerp]() maken we een [technisch ontwerp]().
 Tijdens het programmeren volgen we de [code conventies](). Als we ergens tegenaan lopen tijdens het programmeren wat niet goed uitgelegd is. Bedenken we samen een goede conventie en voegen we het toe aan de [code conventies]().
 
 ### Documentatie
-Als de feature af is documenteren we hoe deze feature werkt. Per systeem documenteren we elke class, waarvan we elke field, property en method met een omschrijving neerzetten. Daarna geven we voorbeelden van hoe je de methods kan gebruiken.
+Als de feature af is documenteren we hoe deze feature werkt. Per systeem documenteren we elke class, waarvan we elke field, property en method met een omschrijving neerzetten. Daarna geven we voorbeelden van hoe je de methods kan gebruiken. [Voorbeeld documentatie wiki](https://www.studiominus.nl/ppg-modding/internalReference.html)
 
 ```cs
  private static type naam
