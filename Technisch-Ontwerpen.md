@@ -47,7 +47,7 @@ Andere scripts kunnen functies aanroepen bij een verandering als ze geabonneerd 
 
 ---
 
-## Spelerraster
+## Speler raster
 
 ### Inleiding
 Voor het neerzetten van je eigen schepen en het doorgeven van de positie van je schepen aan de server hebben we een raster nodig die dit regelt. Het moet een 10x10 veld zijn waar je schepen met verschillende maten op kan zetten en kijken of ze op het raster gezet mogen worden, als een soort Tetris veld.
