@@ -1,17 +1,15 @@
-# Stand-Ups
+## 18-03-2025
 
-### 18-03-2025
-
-#### Afwezigheid:
+### Afwezigheid:
 * Romy – Ziek
 
 Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstormen, game mechanics bedenken en referentie materiaal verzamelen.
 
 ---
 
-### 19-03-2025
+## 19-03-2025
 
-#### Afwezigheid:
+### Afwezigheid:
 * Romy – Ziek
 
 **Lino:** Gisteren aan eigen documentatie gewerkt en schetsen en reference board gemaakt voor UI. Vandaag de art style bepalen en concepten maken.
@@ -26,9 +24,9 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 ---
 
-### 20-03-2025
+## 20-03-2025
 
-#### Afwezigheid:
+### Afwezigheid:
 * Romy – Playgrounds
 * Fiona – Playgrounds
 
@@ -42,7 +40,7 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 ---
 
-### 24-03-2025
+## 24-03-2025
 
 **Levy:** Donderdag de schetsen gemaakt blockout van Johan de Witt, vandaag verder met compleet model.
 
@@ -58,9 +56,9 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 ---
 
-### 25-03-2025
+## 25-03-2025
 
-#### Afwezigheid:
+### Afwezigheid:
 * Levy – OV storing
 
 **Daan:** Gisteren gewerkt aan wiki en code conventies. Vandaag aan functioneel ontwerp van multiplayer en verder met code conventies.
@@ -75,9 +73,9 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 ---
 
-### 26-03-2025
+## 26-03-2025
 
-#### Afwezigheid:
+### Afwezigheid:
 * Fiona – Geblesseerd
 
 **Levy:** Gisteren feedback model verwerkt en documentatie. Vandaag opnieuw schetsen en verder met model.
@@ -92,9 +90,9 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 ---
 
-### 27-03-2025
+## 27-03-2025
 
-#### Afwezigheid:
+### Afwezigheid:
 * Fiona – Geblesseerd
 * Lino – Pakketje
 
@@ -108,9 +106,9 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 ---
 
-### 31-03-2025
+## 31-03-2025
 
-#### Afwezigheid:
+### Afwezigheid:
 * Levy – Ziek
 
 **Fiona:** Vorige week begonnen met UV's van de Schiedam. Vandaag UV's exporteren en oefenen mondeling examen Nederlands.
@@ -125,9 +123,9 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 ---
 
-### 01-04-2025
+## 01-04-2025
 
-#### Afwezigheid:
+### Afwezigheid:
 * Levy – Ziek
 
 **Fiona:** Gisteren gekeken naar de beoordeling, 2 examens gedaan en UV's van de Schiedam afgemaakt. Vandaag schip in Unity zetten, verder met beoordeling feedback verwerken en Romy helpen met haar schepen.
@@ -142,5 +140,5 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 ---
 
-### 02-04-2025
+## 02-04-2025
 
