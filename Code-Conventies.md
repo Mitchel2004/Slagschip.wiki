@@ -1,21 +1,19 @@
-# Code Conventies
-
-## Asset Naamgeving
+# Asset Naamgeving
 
 **Alle** assets moeten de naamgeving volgen om samenhang te behouden.
 <details open>
 <summary>Naamgeving Conventies</summary>
 
-### Pascal Casing
+## Pascal Casing
 
 Alle assets gebruiken `PascalCasing` in de naam dit betekent dat elke eerste letter van **Elk** woord een hoofdletter is. Voor spaties vermijden we `_` en worden worden dus aan elkaar gezet.
 Bijvoorbeeld: `PlayerMaterial`
 
-### Iteraties
+## Iteraties
 Voor assets met verschillende iteraties (bijv high poly en low poly modellen) gebruiken we `_Low` waar "Low" het type van de iteratie is.
 **Let op**: zorg ervoor dat modellen ook de juiste naam hebben in de 3D software.
 
-### Textures
+## Textures
 Verschillende soorten textures (BaseColor, Normal, ORM, Alpha, etc.) krijgen verschillende navoegsels. Als ze [genummerd](https://github.com/Mitchel2004/Slagschip/wiki/Code-Conventies#nummering) zijn komt de navoegsel hierna.
 
 |Navoegsel|Type|
@@ -26,7 +24,7 @@ Verschillende soorten textures (BaseColor, Normal, ORM, Alpha, etc.) krijgen ver
 |_A|Alpha|
 |_H|Height|
 
-### Nummering
+## Nummering
 Voor assets met meerdere varianten gebruiken we een `_01` waar het getal de index van de asset is. 
 **Let op**: Assets die geen nummering nodig hebben, hebben ook geen getallen in de naam.
 
@@ -34,12 +32,12 @@ Voor assets met meerdere varianten gebruiken we een `_01` waar het getal de inde
 
 ---
 
-## Code Conventies
+# Code Conventies
 
 <details>
 <summary>Code Stijl & Naamgeving</summary>
 
-### Scopes
+## Scopes
 Scopes worden met de [Allman brace style](https://en.wikipedia.org/wiki/Indentation_style#Allman_style) gedefinieerd.
 Bij if met 1 lijn hebben geen scope als er geen ander else of if else statements bij staan.
 ```cs
@@ -57,7 +55,7 @@ else
 }
 ```
 
-### Namespaces
+## Namespaces
 Elk script heeft een namespace de namespace naam is de folder hiërarchie vanaf de `scripts` folder.
 Bijvoorbeeld:
 ```cs
@@ -67,10 +65,10 @@ namespace Player.PlayerMovement
 }
 ```
 
-### Classes
+## Classes
 Classes worden in losse bestanden aangemaakt.
 
-#### Singletons
+### Singletons
 Singletons zijn classes waar maar 1 instantie van kan zijn. Dit wordt gedaan door een static field/property.
 ```cs
 public class Player
@@ -89,7 +87,7 @@ public class Player
 }
 ```
 
-#### Managers
+### Managers
 Managers zijn classes die meerdere objecten bij moeten houden. En wordt zo aangegeven:
 ```cs
 public class GridManager
@@ -98,7 +96,7 @@ public class GridManager
 }
 ```
 
-#### Handlers
+### Handlers
 Handlers zijn classes die 1 specifiek ding regelen. En wordt zo aangegeven.
 ```cs
 public class GridHandler
@@ -107,9 +105,9 @@ public class GridHandler
 }
 ```
 
-### Variabelen
+## Variabelen
 
-#### Fields
+### Fields
 Private inspector fields worden gedefinieerd met de `[SerializeField]` attribute. De naam is `camelCased`.
 ```cs
 [SerializeField] private string name;
@@ -127,7 +125,7 @@ Protected fields zijn `camelCased` net als public fields.
 protected string name;
 ```
 
-#### Properties
+### Properties
 Als je een public field aanmaakt die **niet** door de inspector gezien te hoeven worden gebruiken we **niet** de `[HideInInspector]` attribute. In plaats daarvan gebruiken we properties. Met properties kunnen we namelijk nog beter aangeven hoe het variabel geaccessed kan worden en meer functionaliteit toevoegen wanneer de property geset of geget wordt. Een property word zo gedefinieerd:
 ```cs
 public int Number
@@ -138,7 +136,7 @@ public int Number
 ```
 Properties zijn altijd `PascalCased`. 
 
-### Methods
+## Methods
 Method namen zijn altijd `PascalCased`.
 ```cs
 public void DoThis()
@@ -164,7 +162,7 @@ public void DoThat(int _number)
 }
 ```
 
-### Structs
+## Structs
 Structs staan altijd in een los C# bestand. De naam van een struct is altijd `PascalCased`. Structs gebruiken we als een soort data object die door meerdere classes gebruikt moet worden, als er voor de data inheritence nodig is gebruiken we een class.
 ```cs
 public struct MoveData
@@ -173,7 +171,7 @@ public struct MoveData
 }
 ```
 
-### Enums
+## Enums
 Enums staan in een los C# bestand als het door meer objecten gebruikt moet worden en nested in een class als alleen die class de enum gebruikt. De naam van een enum is altijd `PascalCased` met een `E` voorvoegsel.
 ```cs
 public enum EBoatType
@@ -182,7 +180,7 @@ public enum EBoatType
 }
 ```
 
-### Interfaces
+## Interfaces
 Interfaces staan atijd in een los C# bestand. De naam van een Interface is altijd `PascalCased` met een `I` voorvoegsel.
 ```cs
 public interface IDamageable
@@ -196,13 +194,13 @@ public interface IDamageable
 <details>
 <summary>Unity UI Toolkit</summary>
 
-### UI Toolkit
+## UI Toolkit
 Voor UI gebruiken we Unity's nieuwe UI systeem de [UI Toolkit](https://docs.unity3d.com/Manual/UIElements.html). Dit nieuwe systeem werkt als een soort website layout met HTML en CSS. Je kan de UI builder tool gebruiken maar ook zelf de UXML en USS schrijven.
 
-#### Multiplayer Widgets
+### Multiplayer Widgets
 Omdat de Multiplayer Widgets plugin met het oude [uGUI](https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/index.html) systeem en alle classes ontoegankelijk zijn voor ons, kunnen we deze widgets niet gebruiken met de UI Toolkit. Hierdoor hebben wij besloten om voor alleen deze UI elementen [uGUI](https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/index.html) te gebruiken.
 
-#### UXML
+### UXML
 [UXML](https://docs.unity3d.com/Manual/UIE-UXML.html) is als een soort HTML en geeft de layout aan van alle elementen. Elk [UXML element](https://docs.unity3d.com/Manual/UIE-ElementRef.html) heeft zijn eigen C# class, je kan dus ook zelf je eigen UXML elementen maken.
 Elk UXML document begint met een root uxml element:
 ```xml
@@ -224,7 +222,7 @@ In een element definiëren we eerst de `name` dan de `class` en dan de `text`. A
 ```
 
 
-#### USS
+### USS
 [USS](https://docs.unity3d.com/Manual/UIE-USS.html) is als een soort CSS en geeft de stijl van de UXML aan. `class` worden aangegeven met een `.` voorvoegsel en `name` worden aangegeven met een `#` voorvoegsel.
 ```css
 #title {
@@ -255,7 +253,7 @@ root {
 }
 ```
 
-#### C# Functionaliteit
+### C# Functionaliteit
 Een van de nadelen van de ui toolkit is dat het geven van functionaliteit aan dingen zoals knoppen erg lastig is omdat we geen `UnityEvent` voor de knoppen meer hebben. Hier hebben wij een oplossing voor bedacht. Elk `GameObject` wat de `UIDocument` heeft geven we losse `MonoBehaviour`s die de `UIDocument`'s functionaliteit beheren.
 ```cs
 [RequireComponent(typeof(UIDocument))]
