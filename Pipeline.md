@@ -81,6 +81,8 @@ flowchart TB
     art-->shaders[Shaders]
     shaders-->shaderonderdeel@{shape: procs, label: "Onderdeel Namen"}
     shaderonderdeel-->Shaders@{shape: docs}
+    shaderonderdeel-->subshaders[SubGraphs]
+    subshaders-->SubGraphs@{shape: docs}
     art-->ui[UI]
     ui-->uionderdeel@{shape: procs, label: "Onderdeel Namen"}
     uionderdeel-->Sprites@{shape: docs}
