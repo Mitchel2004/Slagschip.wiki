@@ -1,58 +1,56 @@
-# Technisch Ontwerpen
+# Multiplayer
 
-## Multiplayer
-
-### Inleiding
+## Inleiding
 Onze opdrachtgever wilde graag een Zeeslag game hebben dat je met andere mensen kan spelen op een apart apparaat. Daarvoor hebben we multiplayer functionaliteit nodig in Unity. Gelukkig zijn er veel plugins om uit te kiezen, maar we moesten wel uitzoeken welke we het beste konden gebruiken en hoe we dat moesten doen.
 
-### Onderzoek
+## Onderzoek
 We hebben eerst opgezocht welke plugins Unity ondersteund. Ook hebben we gefilterd op onze specifieke benodigdheden, zoals een server-client systeem i.p.v. distributed authority, cheating prevention functies en optimalisatie voor hoeveelheid clients.
 
-#### Mirror Networking
+### Mirror Networking
 In eerste instantie kwamen we uit op [Mirror Networking](https://mirror-networking.gitbook.io/docs). Deze plugin was namelijk al bekend bij ons, dus we gingen meteen kijken of deze ook bij ons project past. Helaas was het maken van een lobby systeem zoals we in gedachten hadden niet mogelijk en zou het joinen van specifieke mensen niet makkelijk worden.
 
-#### Fish-Net
+### Fish-Net
 Daarna vonden we [Fish-Net](https://fish-networking.gitbook.io/docs). Deze plugin heeft veel goede reviews en zag er op het eerste gezicht veel belovend uit. Echter kwamen we er snel achter dat de manier die ze gebruiken best ingewikkeld is en de documentatie niet heel duidelijk was voor ons.
 
-#### Netcode for GameObjects
+### Netcode for GameObjects
 Uiteindelijk zijn we gekomen op [Netcode for GameObjects](https://docs-multiplayer.unity3d.com/netcode/current/about/). Dit is de standaard aangeraden multiplayer plugin in de Unity Multiplayer Center. Dit betekend dat er veel meer duidelijke documentatie te vinden was en het simpeler gebruikt kan worden. Dit is de plugin die we gebruiken om GameObjects te netwerken.
 
-#### Multiplayer Widgets, Services, Play Mode & Tools
+### Multiplayer Widgets, Services, Play Mode & Tools
 Er waren ook nog extra plugins die Unity aanraadde om het testen, debuggen en het maken van lobby's makkelijker te maken.
 
-##### Widgets
+#### Widgets
 [Multiplayer Widgets](https://docs.unity3d.com/Packages/com.unity.multiplayer.widgets@1.0/manual/index.html) maakt het ons makkelijker om sessies aan te maken met UI en om een lijst te krijgen met gevonden sessies op andere apparaten.
 
-##### Services
+#### Services
 Multiplayer Widgets maakt gebruik van [Multiplayer Services](https://docs.unity3d.com/Packages/com.unity.services.multiplayer@1.2/manual/index.html) om ook daadwerkelijk sessies op de achtergrond te maken en te beheren.
 
-##### Play Mode
+#### Play Mode
 [Multiplayer Play Mode](https://docs.unity3d.com/Packages/com.unity.multiplayer.playmode@1.5/manual/index.html) geeft in de editor de mogelijkheid om virtuele spelers op te starten, zodat we multiplayer kunnen simuleren op één apparaat en het netwerken kunnen testen.
 
-##### Tools
+#### Tools
 [Multiplayer Tools](https://docs.unity3d.com/Packages/com.unity.multiplayer.tools@2.2/manual/index.html) geeft ons functies om het netwerk te profilen en te debuggen. Het laat ons ook zien wat de status van het netwerk is.
 
-### NetworkManager
+## NetworkManager
 In de game hierarchy komt een leeg GameObject te staan met een `NetworkManager` component waarin alle instellingen voor het netwerk aangepast kunnen worden. Dit is een built-in script van de plugin. Dit object zorgt uiteindelijk voor de connecties tussen clients.
 
 ![NetworkManager](https://github.com/user-attachments/assets/7d1ff5a9-4ec1-4e83-8bc0-12b3ba28b24d)
 
-### DataHandler
+## DataHandler
 Er komt ook een DataHandler, wat een leeg GameObject is met een `NetworkObject` component van de plugin wat er voor zorgt dat het genetwerkt wordt voor alle clients. Ook komt er een `NetworkBehaviour` script op te staan waarin alle variabelen met spelerdata bijgehouden worden over het netwerk.
 
-#### NetworkVariables
+### NetworkVariables
 De variabelen in dat script zijn een speciaal type genaamt `NetworkVariable`. Dit type komt van de plugin en heeft de extra functionaliteit om data te synchroniseren over alle clients en de server. Ook wanneer er een nieuwe speler joint, worden alle variabelen in dat script gesynchroniseerd op de lokale client.
 
 Andere scripts kunnen functies aanroepen bij een verandering als ze geabonneerd zijn op de `OnValueChanged` van de variabelen. Zo kan data gemakkelijk gestuurd worden naar alle clients en kan de server alles beheren.
 
 ---
 
-## Speler raster
+# Speler raster
 
-### Inleiding
+## Inleiding
 Voor het neerzetten van je eigen schepen en het doorgeven van de positie van je schepen aan de server hebben we een raster nodig die dit regelt. Het moet een 10x10 veld zijn waar je schepen met verschillende maten op kan zetten en kijken of ze op het raster gezet mogen worden, als een soort Tetris veld.
 
-### Onderzoek
+## Onderzoek
 Ik wou graag uitzoeken hoe ik het beste de verschillende boten hun "cells" kan rond draaien op het raster. Mijn eerste idee was om per boot een eigen `n * n` matrix te geven en die te draaien in de berekeningen:
 
 Met de klok mee:
@@ -79,7 +77,7 @@ Function CounterClockWise(matrix):
 ```
 Het probleem met deze oplossing is dat elke vorm een vierkante matrix moet zijn om te kunnen draaien. Dit zorgt voor teveel ongebruikte vakjes in de berekening vooral voor de grotere schepen waar we uiteindelijk maar ⅕ van de matrix gebruiken.
 
-#### Oplossing
+### Oplossing
 De oplossing waar ik uiteindelijk op ben gekomen gebruikt in plaats van matrixen een lijst met offsets en een middelpunt. Deze posities noem ik `cells` en de lijst de `shape`. om de gehele `shape` te draaien gebruik ik deze berekeningen:
 
 Met de klok mee:
@@ -102,16 +100,16 @@ Function CounterClockWise(shape):
 ```
 Deze manier van rotatie is veel meer data efficiënt voor wat wij proberen te bereiken en maakt het ook makkelijker voor het checken van de raster wanneer je een boot plaatst. Omdat we vanaf het middelpunt elke offset toevoegen en dan controleren of het past.
 
-### GridHandler
+## GridHandler
 De `GridHandler` class is een `MonoBehaviour` class, dit script regelt welke cellen van de raster een boot bevatten en berekend of boten op een "legale" plek worden gezet. 
 
-### GridVisualizer
+## GridVisualizer
 De `GridVisualizer` class is een `MonoBehaviour` class, dit script visualiseert wat er op de raster gebeurt zoals de cellen aangeven waar een boot geplaatst kan worden en of een van jouw boten is aangevallen/gezonken.
 
-### GridShape
+## GridShape
 De `GridShape` struct is het object wat de boot zijn grootte, vorm en rotatie definieert.
 
-### GridCell 
+## GridCell 
 De `GridCell` struct is het object dat de `GridHandler` gebruikt voor het berekenen van alles op het raster.
 
 ````mermaid
