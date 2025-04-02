@@ -166,9 +166,7 @@ Environment artists
 
 Character artists
 
-# **Productie**
 
-Gameplay.
 
 Art and/or sketches.
 
