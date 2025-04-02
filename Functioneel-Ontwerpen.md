@@ -1,7 +1,7 @@
 # Functioneel Ontwerpen
-Onze game wordt een digitale versie van het bordspel zeeslag. 2 spelers spelen tegen elkaar om zoveel van hun boten te laten zinken. Iedere speler krijgt een 10x10 grid in de wereld waar ze hun boten op kunnen plaatsen en een ander 10x10 UI grid waar ze hun aanval op kunnen plannen en kunnen zien welke cellen ze gemist of geraakt hebben. Iedere speler krijgt 5 boten 1 van 2 cellen, 2 van 3 cellen, 1 van 4 cellen en 1 van 5 cellen.  Als een speler een boot geraakt heeft mag hij nog een keer aanvallen dit mag hij totdat hij mist dan wordt het de beurt van de andere speler .De speler die het eerst alle booten van zijn tegenstander heeft laten zinken wint.
+Onze game wordt een digitale versie van het bordspel zeeslag. 2 spelers spelen tegen elkaar om zoveel van hun boten te laten zinken. Iedere speler krijgt een 10x10 raster in de wereld waar ze hun boten op kunnen plaatsen en een ander 10x10 UI raster waar ze hun aanval op kunnen plannen en kunnen zien welke cellen ze gemist of geraakt hebben. Iedere speler krijgt 5 boten 1 van 2 cellen, 2 van 3 cellen, 1 van 4 cellen en 1 van 5 cellen.  Als een speler een boot geraakt heeft mag hij nog een keer aanvallen dit mag hij totdat hij mist dan wordt het de beurt van de andere speler .De speler die het eerst alle booten van zijn tegenstander heeft laten zinken wint.
 
-Ook hebben we 2 nieuwe features verzonnen zeemijnen en torpedo's. Iedere speler krijgt 2 zeemijnen die ze voordat het spel begint op hun aanval scherm kunen plaatsen, als een van de spelers een boot op een mijn cel zet word die cel meteen beschadigd. Als een boot zinkt krijgt de eigenaar van de boot een torpedo, deze kan gebruikt worden om een hele rij van het grid te zoeken tot de eerste boot cel die dan beschadigt wordt.
+Ook hebben we 2 nieuwe features verzonnen zeemijnen en torpedo's. Iedere speler krijgt 2 zeemijnen die ze voordat het spel begint op hun aanval scherm kunen plaatsen, als een van de spelers een boot op een mijn cel zet word die cel meteen beschadigd. Als een boot zinkt krijgt de eigenaar van de boot een torpedo, deze kan gebruikt worden om een hele rij van het raster te zoeken tot de eerste boot cel die dan beschadigt wordt.
 
 ---
 
@@ -49,10 +49,10 @@ Wanneer het spel is afgelopen, krijg je in beeld of je hebt gewonnen of niet met
 
 ---
 
-## Speler Grid
+## Speler raster
 
 ### Inleiding
-Om de speler de mogelijkheid te geven zijn boten te plaatsen op een grid hebben we een grid systeem nodig.
+Om de speler de mogelijkheid te geven zijn boten te plaatsen op een raster hebben we een raster systeem nodig.
 
 ### Boten Plaatsen
-Voordat het spel begint staan er nog geen boten op het grid. De speler kan kiezen welke boot hij wilt plaatsen via UI icoontjes naast het grid. Als de speler een boot heeft gekozen verschijnt die boots "geest" waar de muis staat vanaf het middelpunt van de boot. De speler kan de boot draaien door `Q` en `E` of `R` in te drukken de boot zal dan 90° draaien. Als de speler een plek op het veld heeft gekozen en de boot compleet op het grid staat kan hij de rechtermuisknop indrukken om de boot daar te plaatsen. De speler kan altijd **voordat** het spel begint op één van de al geplaatste boten drukken met rechtermuisknop om de boot van positie of rotatie te veranderen.
+Voordat het spel begint staan er nog geen boten op het raster. De speler kan kiezen welke boot hij wilt plaatsen via UI icoontjes naast het raster. Als de speler een boot heeft gekozen verschijnt die boots "geest" waar de muis staat vanaf het middelpunt van de boot. De speler kan de boot draaien door `Q` en `E` of `R` in te drukken de boot zal dan 90° draaien. Als de speler een plek op het veld heeft gekozen en de boot compleet op het raster staat kan hij de rechtermuisknop indrukken om de boot daar te plaatsen. De speler kan altijd **voordat** het spel begint op één van de al geplaatste boten drukken met rechtermuisknop om de boot van positie of rotatie te veranderen.
