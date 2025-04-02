@@ -1,8 +1,6 @@
-# Pipeline
+# Algemeen
 
-## Algemeen
-
-### Software
+## Software
 
 Engine:
 * Unity 6000.0.42f1
@@ -33,22 +31,22 @@ Scrum:
 * Microsoft Word
 * Google Docs
 
-### Scrum
+## Scrum
 
-#### Stand-Ups
+### Stand-Ups
 Wij maken gebruik van een gecombineerde SCRUM methode. Aan het begin van de dag vertellen we omstebeurt wat we de vorige dag/keer hebben gedaan (i.p.v. stand-down) en daarna meteen wat de vandaag gaan doen. In onze ervaring van onze stageperiodes bleek dit veel efficiënter te zijn, aangezien iedereen aan het einde van de dag een beetje op is.
 
-#### Sprints
+### Sprints
 We werken in sprints van 3 weken, aan het eind van een sprint hebben we een sprint review met een presentatie. Na de presentatie houden we een retrospective waarin we reflecteren op de sprint/het project en maken we afspraken. Na de retrospective doen we een [sprint refinement](https://github.com/Mitchel2004/Slagschip/wiki/Scrum-Conventies#sprint-refinement).
 
-#### Planning
+### Planning
 Voor het plannen volgen we de [Trello scrum conventies](https://github.com/Mitchel2004/Slagschip/wiki/Scrum-Conventies).
 
-### Taal
+## Taal
 Alles op de wiki, trello en in issues en pull requests word geschreven in het Nederlands.
 Alle Git commits zijn geschreven in het Engels.
 
-### Mappenstructuur
+## Mappenstructuur
 In Unity splitsen we alle bestanden op in mappen. Dit behoudt de overzichtelijkheid en maakt het zoeken van bestanden makkelijker.
 
 <details>
@@ -123,18 +121,18 @@ flowchart TB
 
 ---
 
-## Development
+# Development
 
-### Functioneel Ontwerpen
+## Functioneel Ontwerpen
 Voordat we beginnen met het maken van een feature maken we een [functioneel ontwerp](). Hierin leggen we uit wat onze feature doet vanaf het perspectief van de speler. Dit doen we voor **elke** feature.
 
-### Technisch Ontwerpen
+## Technisch Ontwerpen
 Na het maken van een [functioneel ontwerp]() maken we een [technisch ontwerp](). Hierin laten we zien hoe onze feature gaat werken vanaf een developers perspectief. Dit doen we alleen voor features die veel functionaliteit toevoegen.
 
-### Code Conventies
+## Code Conventies
 Tijdens het programmeren volgen we de [code conventies](). Als we ergens tegenaan lopen tijdens het programmeren wat niet goed uitgelegd is. Bedenken we samen een goede conventie en voegen we het toe aan de [code conventies]().
 
-### Documentatie
+## Documentatie
 Als de feature af is documenteren we hoe deze feature werkt. Per systeem documenteren we elke class, waarvan we elke field, property en method met een omschrijving neerzetten. Daarna geven we voorbeelden van hoe je de methods kan gebruiken. [Voorbeeld documentatie wiki](https://www.studiominus.nl/ppg-modding/internalReference.html)
 
 ```cs
@@ -144,21 +142,20 @@ _Omschrijving_
 
 ---
 
-## Art
-# **Pipeline**
+# Art
 
-## group 9 
+**group 9** 
 
 
-# **Inhoud**
+## Inhoud
 
-# **Concept.**
+### Concept
 
-Genre.
+Genre
 
-Core game mechanics.
+Core game mechanics
 
-# **Overeenkomsten**
+### Overeenkomsten
 
 Uitbesteding
 
@@ -168,25 +165,20 @@ Environment artists
 
 Character artists
 
+Art and/or sketches
 
+Level and wererld design
 
-Art and/or sketches.
-
-Level and wererld design.
-
-# **Ons concept**
-
-.
-
-## Genre
+## Ons concept
+### Genre
 
 Actie, strategisch, Multiplayer,
 
-## Doel
+### Doel
 
 Doel is dat beide spelers zo door gericht te raden proberen als eerste de volledige locaties van alle schepen van de tegenstander te raden en zo de vloot van de tegenstander "tot zinken" te brengen. Wanneer alle coördinaten van een schip zijn geraakt, is het schip gezonken.
 
-## Core game mechanics
+### Core game mechanics
 
 - Grid \- UI  
 - Explosie schip \-VFX  
@@ -214,9 +206,9 @@ SFX lijst
 - Verlies geluid  
 - Win geluid
 
-# **Overeenkomsten**
+## Overeenkomsten
 
-## Uitbesteding
+### Uitbesteding
 
 | Department | Verantwoordelijk voor | Medewerkers |
 | ----- | ----- | ----- |
@@ -229,7 +221,7 @@ SFX lijst
 | **Sound design** | Elk geluid in het spel: bijvoorbeeld een goed explosie geluid | Romy en/of Fiona |
 | **Marketing** | poster, logo en trailer voor onze game   | Lino, Romy en Fiona |
 
-## General agreements
+### General agreements
 
 (Dit zijn afspraken voor iedereen in het team over hoe we werken,hoe we exporteren en wat je doet als je ziek bent.)
 
@@ -243,17 +235,13 @@ Als je ziek bent, laat het team op Discord in het algemene tabblad weten dat je 
 | Texturen | Substance Painter |
 | Communicatie | Discord |
 
-## 3D artists:
+### 3D artists:
 
 3D artisten gebruiken Photoshop om een ​​ontwerp te maken van de schepen, zodat we dat later in Blender als model kunnen uitwerken.  
 Als je een ontwerp of model af hebt, vraag je eerst feedback voordat je het in GitHub zet of zegt dat het af is.
 
-## 
-
-## UI artist:
+### UI artist:
 
 Lino werkt aan de UI  
 Lino gebruikt PS
-
-## 
 
