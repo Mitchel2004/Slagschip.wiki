@@ -47,13 +47,13 @@ Andere scripts kunnen functies aanroepen bij een verandering als ze geabonneerd 
 
 ---
 
-## Speler Grid
+## Spelerraster
 
 ### Inleiding
-Voor het neerzetten van je eigen schepen en het doorgeven van de positie van je schepen aan de server hebben we een grid nodig die dit regelt. Het moet een 10x10 veld zijn waar je schepen met verschillende maten op kan zetten en kijken of ze op het grid gezet mogen worden, als een soort Tetris veld.
+Voor het neerzetten van je eigen schepen en het doorgeven van de positie van je schepen aan de server hebben we een raster nodig die dit regelt. Het moet een 10x10 veld zijn waar je schepen met verschillende maten op kan zetten en kijken of ze op het raster gezet mogen worden, als een soort Tetris veld.
 
 ### Onderzoek
-Ik wou graag uitzoeken hoe ik het beste de verschillende boten hun "cells" kan rond draaien op het grid. Mijn eerste idee was om per boot een eigen `n * n` matrix te geven en die te draaien in de berekeningen:
+Ik wou graag uitzoeken hoe ik het beste de verschillende boten hun "cells" kan rond draaien op het raster. Mijn eerste idee was om per boot een eigen `n * n` matrix te geven en die te draaien in de berekeningen:
 
 Met de klok mee:
 ```math
@@ -100,23 +100,23 @@ Function CounterClockWise(shape):
    For i = 0 to size
        shape[i] = (-y, x)
 ```
-Deze manier van rotatie is veel meer data efficiënt voor wat wij proberen te bereiken en maakt het ook makkelijker voor het checken van de grid wanneer je een boot plaatst. Omdat we vanaf het middelpunt elke offset toevoegen en dan controleren of het past.
+Deze manier van rotatie is veel meer data efficiënt voor wat wij proberen te bereiken en maakt het ook makkelijker voor het checken van de raster wanneer je een boot plaatst. Omdat we vanaf het middelpunt elke offset toevoegen en dan controleren of het past.
 
 ### GridHandler
-De `GridHandler` class is een `MonoBehaviour` class, dit script regelt welke cellen van de grid een boot bevatten en berekend of boten op een "legale" plek worden gezet. 
+De `GridHandler` class is een `MonoBehaviour` class, dit script regelt welke cellen van de raster een boot bevatten en berekend of boten op een "legale" plek worden gezet. 
 
 ### GridVisualizer
-De `GridVisualizer` class is een `MonoBehaviour` class, dit script visualiseert wat er op de grid gebeurt zoals de cellen aangeven waar een boot geplaatst kan worden en of een van jouw boten is aangevallen/gezonken.
+De `GridVisualizer` class is een `MonoBehaviour` class, dit script visualiseert wat er op de raster gebeurt zoals de cellen aangeven waar een boot geplaatst kan worden en of een van jouw boten is aangevallen/gezonken.
 
 ### GridShape
 De `GridShape` struct is het object wat de boot zijn grootte, vorm en rotatie definieert.
 
 ### GridCell 
-De `GridCell` struct is het object dat de `GridHandler` gebruikt voor het berekenen van alles op het grid.
+De `GridCell` struct is het object dat de `GridHandler` gebruikt voor het berekenen van alles op het raster.
 
 ````mermaid
 ---
-title: Speler Grid Systeem
+title: Spelerraster Systeem
 ---
 classDiagram
     class MonoBehaviour
