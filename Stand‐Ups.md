@@ -153,3 +153,19 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 **Fiona:** Gisteren aan documentatie gewerkt en model/blockout van Schiedam gexpoteerd. Vandaag veder in unity met schiedam en kijken naar trello.
 
 **Lino:** Gisteren de ui voor enemy grid afgemaakt en begonnen met schetsen Ruither. Vandaag veder met schetsen en blockout maken.
+
+---
+
+## 03-04-2025
+
+**Lino:** Gisteren UI taken afgerond en blockout afgemaakt van de Ruyter. Vandaag wachten op een review en daarna aanpassen.
+
+**Levy:** Gisteren gewerkt aan water shader. Vandaag verder werken aan water shader en verder schip en water shader in unity zetten.
+
+**Mitchel:** Gisteren verder gegaan aan vopponent- grid. Vandaag dat samen voegen met multiplayer en dan alles wat we nu hebben bij elkaar gooien een build maken en werken aan de presentatie.
+
+**Daan:** Gisteren gewerkt aan de player grid en documentatie. Vandaag werken aan de pres en werken aan Engels mondeling.
+
+**Fiona:** Gisteren feedback verwerkt en Romy geholpen met git. Vandaag review afwachten.
+
+**Romy:** Gisteren blockout in unity gezet, model Van Amstel niet aan kunnen werken. Vandaag feedback verwerken en helpen met het maken van de presentatie.
