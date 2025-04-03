@@ -64,7 +64,6 @@ Het zou er ongeveer zo uit moeten zien:
 
 ![image](https://github.com/user-attachments/assets/db454b75-c2f4-4a64-9534-8b81a9c930e3)
 
-Here you can either `restore` or `discard`. By restoring you get everything from the stash back on your local branch. By discarding everything in the stash will be reverted back to the latest remote commit.
 Hier kan je kiezen voor een `restore` of `discard`. Door op `restore` te drukken breng je alle veranderingen uit de stash terug naar de lokale branch. Door op `discard` te drukken wordt alles in de stash terug gezet naar de laatste remote commit.
 
 # Commiten
@@ -75,7 +74,6 @@ Wanneer je klaar bent met een een taak of als het het einde van de dag is, moet 
 
 # Pushen
 
-When you have commited your changes, at the top of the screen the `fetch` button will become a `push` button. By clicking `push` all changes are pushed to the remote branch.
 Als je jouw verandering hebt gecommit wordt de `fetch` knop boven in het scherm een `push` knop. door op `push` te drukken worden alle gecommitte veranderingen naar de remote branch over gebracht.
 
 ![afbeelding](https://github.com/user-attachments/assets/57c53f04-4aac-4bc4-8ae5-d7fb29713d34)
