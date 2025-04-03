@@ -56,7 +56,6 @@ Wanneer je switched van branches maar je nog veranderingen hebt op de originele 
 
 ![image](https://github.com/user-attachments/assets/f6dc38d6-e158-4d86-807e-e66877151e19)
 
-Stashing means that the changes will be kept on the original branch but not locally or remotely, but in the `stash`. If you want see what's in the stash you have to press `view stash`.
 Stashen betekent dat de veranderingen op de originele branch blijven maar niet remote of lokaal, maar in de `stash`. Als je wilt zien wat er in de stash staat druk je op `view stash`.
 
 ![image](https://github.com/user-attachments/assets/925153f6-0cf8-4524-870c-f0309bc49a6a)
