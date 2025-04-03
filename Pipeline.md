@@ -7,6 +7,12 @@ Engine:
    * Android Build Support
    * iOS Build Support
    * Windows Build Support
+* Plugins
+   * Netcode for GameObjects
+   * Multiplayer Widgets
+   * Multiplayer Services
+   * Multiplayer Play Mode
+   * Multiplayer Tools
 
 IDE:
 * Visual Studio Community 2022
