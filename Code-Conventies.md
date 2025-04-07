@@ -126,7 +126,21 @@ protected string name;
 ```
 
 ### Properties
-Als je een public field aanmaakt die **niet** door de inspector gezien te hoeven worden gebruiken we **niet** de `[HideInInspector]` attribute. In plaats daarvan gebruiken we properties. Met properties kunnen we namelijk nog beter aangeven hoe het variabel geaccessed kan worden en meer functionaliteit toevoegen wanneer de property geset of geget wordt. Een property word zo gedefinieerd:
+Als je een public field aanmaakt die **niet** door de inspector gezien te hoeven worden gebruiken we **niet** de `[HideInInspector]` attribute. In plaats daarvan gebruiken we properties. Met properties kunnen we namelijk ook nog extra functionaliteit toevoegen via de getters en setters. Als we de property nog in het script willen aanpassen gebruiken we een private association field. Dit wordt dan zo gedefinieerd:
+```cs
+private int _number;
+
+public int Number
+{
+   get {
+      _number = value;
+   }
+   set {
+      return _number:
+   }
+}
+```
+Als we de value van de property niet veel nodig hebben gebruiken we de default `get` en `set`.
 ```cs
 public int Number
 {
