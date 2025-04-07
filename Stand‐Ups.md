@@ -160,12 +160,36 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 **Lino:** Gisteren UI taken afgerond en blockout afgemaakt van de Ruyter. Vandaag wachten op een review en daarna aanpassen.
 
-**Levy:** Gisteren gewerkt aan water shader. Vandaag verder werken aan water shader en verder schip en water shader in unity zetten.
+**Levy:** Gisteren gewerkt aan de water shader. Vandaag verder werken aan de water shader en verder met het schip. Ook water shader in Unity zetten.
 
-**Mitchel:** Gisteren verder gegaan aan vopponent- grid. Vandaag dat samen voegen met multiplayer en dan alles wat we nu hebben bij elkaar gooien een build maken en werken aan de presentatie.
+**Mitchel:** Gisteren verder gegaan aan de opponent grid. Vandaag dat samenvoegen met multiplayer en dan alles wat we nu hebben bij elkaar gooien en een build maken. Voor de rest werken aan de presentatie.
 
-**Daan:** Gisteren gewerkt aan de player grid en documentatie. Vandaag werken aan de pres en werken aan Engels mondeling.
+**Daan:** Gisteren gewerkt aan de player grid en documentatie. Vandaag werken aan de presentatie en werken aan Engels mondeling.
 
-**Fiona:** Gisteren feedback verwerkt en Romy geholpen met git. Vandaag review afwachten.
+**Fiona:** Gisteren feedback verwerkt en Romy geholpen met Git. Vandaag review afwachten.
 
-**Romy:** Gisteren blockout in unity gezet, model Van Amstel niet aan kunnen werken. Vandaag feedback verwerken en helpen met het maken van de presentatie.
+**Romy:** Gisteren blockout in Unity gezet, model Van Amstel niet aan kunnen werken. Vandaag feedback verwerken en helpen met het maken van de presentatie.
+
+---
+
+## 04-04-2025
+
+**Levy:** Gisteren water shader afgerond. Vandaag nieuwste versie van water shader in Unity zetten en aan presentatie van sprint review werken.
+
+**Mitchel:** Gisteren opponent grid verder afgemaakt en samengevoegd met multiplayer. Build gemaakt voor sprint review. Vandaag verder aan presentatie en sprint review en details in build zetten.
+
+**Daan:** Gisteren bezig geweest met documentatie en geholpen met multiplayer. Vandaan aan de presentatie en de sprint review.
+
+**Romy:** Gisteren nieuwe blockout in Unity gezet, reviews gedaan. Vandaag werken aan presentatie en sprint review.
+
+**Fiona:** Gisteren feedback verwerkt en reviews gedaan en gewerkt aan de presentatie. Vandaag verder aan de presentatie en aan de sprint review.
+
+**Lino:** Gisteren pull request gereviewd en gewerkt aan presentatie en schetsen van het logo. Vandaag verder aan presentatie en de sprint review.
+
+---
+
+## 07-04-2025
+
+### Afwezigheid:
+* Fiona – Ziek
+
