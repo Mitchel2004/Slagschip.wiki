@@ -112,7 +112,7 @@ De `GridShape` struct is het object wat de boot zijn grootte, vorm en rotatie de
 ## GridCell 
 De `GridCell` struct is het object dat de `GridHandler` gebruikt voor het berekenen van alles op het raster.
 
-````mermaid
+```mermaid
 ---
 title: Spelerraster Systeem
 ---
@@ -140,3 +140,18 @@ classDiagram
         +RotateCounterClockWise()
     }
 ```
+
+---
+
+# Raketaanval
+Voor het visualiseren van de raketaanval willen we een raket een animatie over een boog laten volgen. Dit kunnen we doen via door de positie op een parabool of op Unity's AnimationCurve te berekenen.
+
+## Parabool
+Met een parabool kunnen we een mooie symmetrische boog maken die de raket kan volgen de formule hiervoor is: 
+
+```math
+f(x) = a(x-h)^2+bx+c
+```
+Een tegendeel van deze oplossing is dat het alleen de vorm van een boog kan zijn.
+
+## AnimationCurve
