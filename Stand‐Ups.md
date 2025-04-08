@@ -193,3 +193,20 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 ### Afwezigheid:
 * Fiona – Ziek
 
+**Mitchel:** Vorige week presentatie gemaakt en sprint review gehad, daarna retrospective en sprint refinement besproken. Vandaag opponent grid afmaken en dan nieuwe taak zoeken.
+
+**Daan:** Vorige week presentatie gemaakt en sprint review gehad, daarna retrospective en sprint refinement besproken. Vandaag werken aan een bug fix voor speler grid.
+
+**Romy:** Vorige week presentatie gemaakt en sprint review gehad, daarna retrospective en sprint refinement besproken. Vandaag verder met modellen van Amstel en voorbereiden examen.
+
+**Lino:** Vorige week presentatie gemaakt en sprint review gehad, daarna retrospective en sprint refinement besproken. Vandaag verder met UI knoppen.
+
+**Levy:** Vorige week presentatie gemaakt en sprint review gehad, daarna retrospective en sprint refinement besproken. Vandaag verder met modellen van Johan de Witt.
+
+---
+
+## 08-04-2025
+
+### Afwezigheid:
+* Levy – OV storing
+
