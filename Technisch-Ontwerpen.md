@@ -150,8 +150,13 @@ Voor het visualiseren van de raketaanval willen we een raket een animatie over e
 Met een parabool kunnen we een mooie symmetrische boog maken die de raket kan volgen de formule hiervoor is: 
 
 ```math
-f(x) = a(x-h)^2+bx+c
+f(x) = a(x)^2+bx+c
 ```
-Een tegendeel van deze oplossing is dat het alleen de vorm van een boog kan zijn.
+Een probleem met deze oplossing is dat je niet kan weten hoe de parabool eruit moet zien tussen 2 punten (er zijn oneindig mogelijkheden), en dus door moet geven waar het middelpunt zit. Dit moet dan voor elke cel gebeuren wat best lastig maakt om het schaalbaar te houden.
 
 ## AnimationCurve
+Unity's AnimationCurve is een object waar je meerdere punten in kan aangeven om daar uiteindelijk een grafiek op een tijdlijn van te krijgen. Dit betekent dat we heel simpel verschillende vormen kunnen geven aan de boog van de raket. Het probleem met deze oplossing is dat je niet goed hoogte verschil kan bijhouden.
+
+## Oplossing
+
+
