@@ -210,3 +210,12 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 ### Afwezigheid:
 * Levy – OV storing
 
+**Fiona:** Vorige week presentatie voor review gedaan en retrospective. Vandaag verder  met model Schiedam en kijken of ik Romy's schip verder kan uitwerken.
+
+**Lino:** Gisteren UI pull request gemaakt en Trello doorgekeken en begonnen met model van de Ruyter. Vandaag daarmee verder.
+
+**Daan:** Gisteren gewerkt aan de raket technisch ontwerp. Onderzoek gedaan naar parabolen en de Unity curves. Vandaag beslissen wat ik ga gebruiken.
+
+**Mitchel:** Gisteren opponent grid afgemaakt en gemerged, toen begonnen aan het startscherm en multiplayer UI. Vandaag daarmee verder.
+
+**Romy:** 
