@@ -218,4 +218,4 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 **Mitchel:** Gisteren opponent grid afgemaakt en gemerged, toen begonnen aan het startscherm en multiplayer UI. Vandaag daarmee verder.
 
-**Romy:** 
+**Romy:** Gisteren gewerkt aan het model van de Van Amstel en voorbereiding voor Nederlands mondeling examen. Vandaag ga ik beginnen met schetsen voor het laadscherm character.
