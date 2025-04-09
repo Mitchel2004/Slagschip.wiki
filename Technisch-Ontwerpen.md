@@ -152,11 +152,25 @@ Met een parabool kunnen we een mooie symmetrische boog maken die de raket kan vo
 ```math
 f(x) = a(x)^2+bx+c
 ```
-Een probleem met deze oplossing is dat je niet kan weten hoe de parabool eruit moet zien tussen 2 punten (er zijn oneindig mogelijkheden), en dus door moet geven waar het middelpunt zit. Dit moet dan voor elke cel gebeuren wat best lastig maakt om het schaalbaar te houden.
+Een probleem met deze oplossing is dat je niet kan weten hoe de parabool eruit moet zien tussen 2 punten (er zijn oneindig mogelijkheden), en dus door moet geven (of berekenen) waar het middelpunt (de parabool zijn vertex) zit. Dit moet dan voor elke cel gebeuren wat het best lastig/zwaar maakt om het schaalbaar te houden.
 
 ## AnimationCurve
-Unity's AnimationCurve is een object waar je meerdere punten in kan aangeven om daar uiteindelijk een grafiek op een tijdlijn van te krijgen. Dit betekent dat we heel simpel verschillende vormen kunnen geven aan de boog van de raket. Het probleem met deze oplossing is dat je niet goed hoogte verschil kan bijhouden.
+Unity's AnimationCurve is een object waar je meerdere punten in kan aangeven om daar uiteindelijk een grafiek op een tijdlijn van te krijgen. Dit betekent dat we heel simpel verschillende vormen kunnen geven aan de boog van de raket. Het probleem met deze oplossing is dat er om de boog goed te laten zien de 2 punten op dezelfde hoogte moeten zitten.
+
+## 3D Bogen
+Voor beide oplossingen wordt een 2D boog gebruikt, maar omdat de cellen in 3D zijn moet er een manier zijn om een 2D boog naar de 3D punten te mappen. We kunnen de normal tussen het start en eindpunt bereken. 
+```math
+\hat{\mathbf{N}} = \frac{\mathbf{B} - \mathbf{A}}{\|\mathbf{B} - \mathbf{A}\|}
+```
+De lengte van het startpunt x en z en eindpunt x en z. 
+```math
+\mathbf{M} = \|\mathbf{B}_{xz} - \mathbf{A}_{xz}\|
+```
+Hiermee kunnen we een nieuw punt op de boog berekenen en in 3D zetten. Waarbij **P** het punt op de boog is (x zit tussen 0 en **M**).
+```math
+\mathbf{R} = \begin{pmatrix} \mathbf{P}_{x} \hat{\mathbf{N}}_{x} \\ \mathbf{P}_{y} \\ \mathbf{P}_{x} \hat{\mathbf{N}}_{z}\end{pmatrix} + \mathbf{A}
+```
 
 ## Oplossing
-
+Wij gaan de oplossing met de AnimationCurve gebruiken zodat het makkelijker is alle variabelen aan te passen en te kunnen spelen met verschillende vormen.
 
