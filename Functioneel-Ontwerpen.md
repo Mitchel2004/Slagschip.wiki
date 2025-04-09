@@ -55,3 +55,13 @@ Om de speler de mogelijkheid te geven zijn boten te plaatsen op een raster hebbe
 
 ## Boten Plaatsen
 Voordat het spel begint staan er nog geen boten op het raster. De speler kan kiezen welke boot hij wilt plaatsen via UI icoontjes naast het raster. Als de speler een boot heeft gekozen verschijnt die boots "geest" waar de muis staat vanaf het middelpunt van de boot. De speler kan de boot draaien door `Q` en `E` of `R` in te drukken de boot zal dan 90° draaien. Als de speler een plek op het veld heeft gekozen en de boot compleet op het raster staat kan hij de rechtermuisknop indrukken om de boot daar te plaatsen. De speler kan altijd **voordat** het spel begint op één van de al geplaatste boten drukken met rechtermuisknop om de boot van positie of rotatie te veranderen.
+
+---
+
+# Raketaanval
+
+## Inleiding
+Om door te geven dat de speler wordt aangevallen willen we een raketaanval visualiseren die van buiten het scherm in een boog naar de cel die aangevallen wordt.
+
+## Aanvallen
+Wanneer de tegenspeler zijn aanval heeft afgemaakt wordt de aanval naar de speler gestuurd. Die vervolgens een raket ziet vliegen naar de door de tegenspeler gekozen cel. Als de raket een schip raakt ontploft hij waardoor het schip begint te roken, zo niet ontploft hij in het water met een plons effect.
