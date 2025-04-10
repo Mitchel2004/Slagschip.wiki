@@ -9,7 +9,7 @@
      * [Stand-Ups](https://github.com/Mitchel2004/Slagschip/wiki/Stand%E2%80%90Ups)
      * [Sprint Reviews](https://github.com/Mitchel2004/Slagschip/wiki/Sprint-Reviews)
      * [Sprint Retrospectives](https://github.com/Mitchel2004/Slagschip/wiki/Sprint-Retrospectives)
-     * [Sprint Refinements]()
+     * [Sprint Refinements](https://github.com/Mitchel2004/Slagschip/wiki/Sprint-Refinements)
 * [Versiebeheer Conventies](https://github.com/Mitchel2004/Slagschip/wiki/Versiebeheer-Conventies)
     * [GitHub Desktop](https://github.com/Mitchel2004/Slagschip/wiki/GitHub-Desktop)
     * [Sourcetree](https://github.com/Mitchel2004/ProefProeve/wiki/Sourcetree)
