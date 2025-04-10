@@ -2,10 +2,14 @@
 
 ### Userstories klaar:
 
+Deze userstories hebben we deze sprint volledig afgerond.
+
 * [#001](https://trello.com/c/Wz9QtxxE)
 * [#002](https://trello.com/c/azFlXs96)
 
-### Userstories overgezet naar sprint 2:
+### Userstories overgezet:
+
+Deze userstories zijn deels afgerond en worden overgezet naar de volgende sprint. Dit kan zijn omdat we hebben overschat wat we af konden krijgen.
 
 * [#003](https://trello.com/c/jdZk3DYR)
 * [#004](https://trello.com/c/qHxlkgvy)
@@ -16,7 +20,9 @@
 * [#009](https://trello.com/c/vTsdn54o)
 * [#014](https://trello.com/c/x9qAW56B)
 
-### Nieuwe userstories voor sprint 2:
+### Nieuwe userstories voor volgende sprint:
+
+Deze userstories komen uit de Product Backlog en zijn ingepland voor de volgende sprint.
 
 * [#010](https://trello.com/c/huax6cOn)
 * [#011](https://trello.com/c/2JNmQGTU)
@@ -25,10 +31,14 @@
 
 ### Nieuw aangemaakte optimalisatie userstories:
 
+Deze userstories zijn nieuw aangemaakt en zijn afgeleid uit vorige userstories om die te verbeteren en/of optimaliseren.
+
 * [#026](https://trello.com/c/1Abv1Zw2)
 * [#027](https://trello.com/c/3vmlzeHO)
 
-### Nieuw aangemaakte userstories op basis van sprint review:
+### Nieuw aangemaakte sprint review userstories:
+
+Deze userstories zijn nieuw aangemaakt op basis van de sprint review. Dit kunnen dus ideeën zijn van de klant of complete veranderingen.
 
 * [#028](https://trello.com/c/pELWnauY)
 
