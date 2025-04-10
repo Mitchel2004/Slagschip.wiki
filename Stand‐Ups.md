@@ -224,3 +224,19 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 ## 09-04-2025
 
+**Levy:** Gisteren UV's van de Johan de Witt gedaan. Vandaag instellingen water shader pushen en verder aan het schip.
+
+**Mitchel:** Gisteren verder aan startscherm gewerkt met multiplayer UI. Vandaag dat proberen af te maken.
+
+**Daan:** Gisteren begonnen met technisch ontwerp van de raketaanval. Vandaag daarmee verder.
+
+**Romy:** Gisteren schetsen van de meeuw gemaakt. Vandaag verder schetsen en thumbnails en modelsheets maken.
+
+**Fiona:** Gisteren verder de Van Amstel uitwerken. Vandaag daarmee verder.
+
+**Lino:** Gisteren De Ruyter uitgewerkt. Vandaag ermee verder.
+
+---
+
+## 10-04-2025
+
