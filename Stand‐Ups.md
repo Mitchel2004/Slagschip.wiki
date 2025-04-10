@@ -240,3 +240,14 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 ## 10-04-2025
 
+**Daan 🤓:** Gisteren gewerkt aan de raketboog, vandaag daarmee verder.
+
+**Romy:** Gisteren gewerkt aan de modelsheet. Vandaag dat afmaken en beginnen met de blockout van de meeuw.
+
+**Fiona:** Gisteren aan model van de Van Amstel gewerkt. Vandaag daarmee verder.
+
+**Lino:** Gisteren model van De Ruyter afgemaakt en de UV's. Vandaag ga ik texturen.
+
+**Levy:** Gisteren UV's gedaan en water shader gepushed. Begonnen aan explosie VFX. Vandaag daarmee verder en verder een de Johan de Witt.
+
+**Mitchel:** Gisteren multiplayer UI bijna afgemaakt. Vandaag dat afronden en pull request aanmaken
