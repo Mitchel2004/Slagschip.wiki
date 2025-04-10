@@ -7,7 +7,7 @@
 * [Code Conventies](https://github.com/Mitchel2004/Slagschip/wiki/Code-Conventies)
 * [Scrum Conventies](https://github.com/Mitchel2004/Slagschip/wiki/Scrum-Conventies)
      * [Stand-Ups](https://github.com/Mitchel2004/Slagschip/wiki/Stand%E2%80%90Ups)
-     * [Sprint Reviews]()
+     * [Sprint Reviews](https://github.com/Mitchel2004/Slagschip/wiki/Sprint-Reviews)
      * [Sprint Retrospectives]()
      * [Sprint Refinements]()
 * [Versiebeheer Conventies](https://github.com/Mitchel2004/Slagschip/wiki/Versiebeheer-Conventies)
