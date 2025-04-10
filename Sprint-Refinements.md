@@ -31,3 +31,7 @@
 ### Nieuw aangemaakte userstories op basis van sprint review:
 
 * [#028](https://trello.com/c/pELWnauY)
+
+---
+
+# Sprint 2 – 25-04-2025
