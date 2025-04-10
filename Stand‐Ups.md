@@ -240,7 +240,7 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 ## 10-04-2025
 
-**Daan 🤓:** Gisteren gewerkt aan de raketboog, vandaag daarmee verder.
+**Daan:** Gisteren gewerkt aan de raketboog, vandaag daarmee verder.
 
 **Romy:** Gisteren gewerkt aan de modelsheet. Vandaag dat afmaken en beginnen met de blockout van de meeuw.
 
