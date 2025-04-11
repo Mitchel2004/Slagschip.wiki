@@ -251,3 +251,12 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 **Levy:** Gisteren UV's gedaan en water shader gepushed. Begonnen aan explosie VFX. Vandaag daarmee verder en verder een de Johan de Witt.
 
 **Mitchel:** Gisteren multiplayer UI bijna afgemaakt. Vandaag dat afronden en pull request aanmaken
+
+---
+
+## 11-04-2025
+
+### Afwezigheid:
+* Levy – Ziek
+* Daan – Kapper
+
