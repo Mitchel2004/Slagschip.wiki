@@ -258,5 +258,33 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 ### Afwezigheid:
 * Levy – Ziek
-* Daan – Kapper
+* Daan – Kappersafspraak
+
+**Mitchel:** Gisteren multiplayer UI afgemaakt en pull request aangemaakt. Vandaag feedback pull request verwerken.
+
+**Romy:** Gisteren modelsheet afgemaakt van blockout en begonnen met modellen. Vandaag verder daarmee en hopelijk beginnen met UV's.
+
+**Fiona:** Gisteren UV's van de Van Amstel gedaan. Vandaag UV's afmaken en beginnen met de textures.
+
+**Lino:** Gisteren UV's en texturen gemaakt. Vandaag pull request aanmaken en verder met UI.
+
+---
+
+## 14-04-2025
+
+### Afwezigheid:
+* Mitchel – Ziek
+* Fiona – Hondenoppas
+
+**Levy:** Vorige week explosie gemaakt, model schip gemaakt en base colors gegeven. Vandaag schip in substance afmaken en rookeffect maken.
+
+**Daan:** Vorige week missile pull request gemaakt. Vandaag naar nieuwe taken kijken en Mitchel's werk reviewen.
+
+**Romy:** Vorige week UV's en textures gemaakt van Steve. Vandaag riggen en werken aan gezamenlijk document.
+
+**Lino:** Vorige week De Ruyter texture afgerond en UI werk gemaakt. Vandaag verder aan UI werk en De Ruyter pull request maken.
+
+---
+
+## 15-04-2025
 
