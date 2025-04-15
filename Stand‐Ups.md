@@ -288,3 +288,15 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 ## 15-04-2025
 
+### Afwezigheid:
+* Fiona – Ziek
+
+**Daan:** Gisteren gewerkt aan het grid systeem omgooien. Vandaag aan het VFX systeem werken.
+
+**Romy:** Gisteren de rig gemaakt van Steve. Vandaag beginnen aan de animaties van Steve.
+
+**Lino:** Gisteren aan de UI gewerkt en getextured en UI pull request gemaakt. Vandaag pull request schip maken en die van Levy nakijken. Daarna kijken naar andere taken.
+
+**Levy:** Gisteren het schip getextured en geëxporteerd, daarna naamgevingen goed gezet. Vandaag een pull request maken van het schip en de VFX.
+
+**Mitchel:** Vorige week feedback verwerkt van de pull request. Vandaag nieuwe feedback verwerken, en daarna de informatie op het dashboard maken.
