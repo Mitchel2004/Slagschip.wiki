@@ -174,3 +174,62 @@ Hiermee kunnen we een nieuw punt op de boog berekenen en in 3D zetten. Waarbij *
 ## Oplossing
 Wij gaan de oplossing met de AnimationCurve gebruiken zodat het makkelijker is alle variabelen aan te passen en te kunnen spelen met verschillende vormen.
 
+---
+
+# FX Systeem
+Voor het afspelen van verschillende particle en audio effecten hebben we een los FX systeem nodig waarin we kunnen aangeven wanneer een particle of audio effect afgespeeld moet worden.
+
+## Concept
+We willen een simpel maar alsnog effectief systeem dat beide audio en particle effecten kan afspelen. We hebben een lijst van effecten waarvan de eerste in de lijst aan het begin van het effect wordt gestaan. Alle effecten daaronder geven aan of ze na of tegelijk met het vorige effect afgespeeld willen worden. Ook heeft elk effect een timer die regelt hoelang het duurt totdat het effect afgespeeld wordt. 
+
+```mermaid
+---
+title: FX Systeem
+---
+classDiagram
+    class MonoBehaviour
+    class ScriptableObject
+    ScriptableObject <|-- Effect
+    MonoBehaviour <|-- TimerHandler
+    MonoBehaviour <|-- EffectSystem
+    class ETiming {
+        <<Enumeration>>
+        StartWithPrevious
+        StartAfterPrevious
+    }
+    class EEffectType {
+        <<Enumeration>>
+        Particle
+        Audio
+    }
+    
+    class Effect {
+        +EEffectType type
+        +ETiming timing
+        +Timer timer
+        +ParticleSystem effect
+        +AudioClip audio
+    }
+    class EffectSystem {
+        -List<Effect> effects 
+        +Play()
+    }
+
+    class TimerHandler {
+        +TimerHandler instance$
+        +UnityAction<float> onTick
+        -Start()
+        -Update()
+    }
+    class Timer {
+        <<Abstract>>
+        #float initialTime
+        #float Time
+        +Start()
+        +Stop()
+        +Tick(float deltaTime)*
+    }
+    class CountdownTimer {
+        +Tick(float deltaTime)
+    }
+```
