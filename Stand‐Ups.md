@@ -300,3 +300,19 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 **Levy:** Gisteren het schip getextured en geëxporteerd, daarna naamgevingen goed gezet. Vandaag een pull request maken van het schip en de VFX.
 
 **Mitchel:** Vorige week feedback verwerkt van de pull request. Vandaag nieuwe feedback verwerken, en daarna de informatie op het dashboard maken.
+
+---
+
+## 16-04-2025
+
+### Afwezigheid:
+* Fiona – Ziek
+* Levy – OV storing
+
+**Lino:** Gisteren pull requests gereviewed en schip textures afgerond. Vandaag verder aan UI.
+
+**Mitchel:** Gisteren feedback van startscherm verwerkt en begin gemaakt aan dashboard. Vandaag verder aan dashboard.
+
+**Romy:** Gisteren gewerkt aan laadscherm. Vandaag schetsen van de raket maken.
+
+**Daan:** Gisteren begonnen aan ontwerp FX systeem. Vandaag beginnen met FX systeem.
