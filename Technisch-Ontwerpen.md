@@ -179,6 +179,9 @@ Wij gaan de oplossing met de AnimationCurve gebruiken zodat het makkelijker is a
 # FX Systeem
 Voor het afspelen van verschillende particle en audio effecten hebben we een los FX systeem nodig waarin we kunnen aangeven wanneer een particle of audio effect afgespeeld moet worden.
 
+## Onderzoek
+Er zijn 2 mogelijkheden die we kunnen gebruiken voor een simpel FX systeem in Unity. De eerste is Unity's ingebouwde animatie systeem gebruiken waarin we de verschillende effecten op een tijdlijn kunnen zetten wanneer ze afgespeeld moeten worden. Maar een beter idee lijkt ons om een eigen systeem te maken die loopt op zelf gemaakte timers zodat het makkelijker is om in de editor snel iets aan te passen.
+
 ## Concept
 We willen een simpel maar alsnog effectief systeem dat beide audio en particle effecten kan afspelen. We hebben een lijst van effecten waarvan de eerste in de lijst aan het begin van het effect wordt gestaan. Alle effecten daaronder geven aan of ze na of tegelijk met het vorige effect afgespeeld willen worden. Ook heeft elk effect een timer die regelt hoelang het duurt totdat het effect afgespeeld wordt. 
 
@@ -211,13 +214,13 @@ classDiagram
         +AudioClip audio
     }
     class EffectSystem {
-        -List<Effect> effects 
+        -List~Effect~ effects 
         +Play()
     }
 
     class TimerHandler {
         +TimerHandler instance$
-        +UnityAction<float> onTick
+        +UnityAction~float~ onTick
         -Start()
         -Update()
     }
