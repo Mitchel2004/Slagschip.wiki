@@ -191,10 +191,8 @@ title: FX Systeem
 ---
 classDiagram
     class MonoBehaviour
-    class ScriptableObject
-    ScriptableObject <|-- Effect
     MonoBehaviour <|-- TimerHandler
-    MonoBehaviour <|-- EffectSystem
+    MonoBehaviour <|-- FXSystem
     class ETiming {
         <<Enumeration>>
         StartWithPrevious
@@ -213,7 +211,7 @@ classDiagram
         +ParticleSystem effect
         +AudioClip audio
     }
-    class EffectSystem {
+    class FXSystem {
         -List~Effect~ effects 
         +Play()
     }
