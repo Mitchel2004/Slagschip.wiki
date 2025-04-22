@@ -316,3 +316,8 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 **Romy:** Gisteren gewerkt aan laadscherm. Vandaag schetsen van de raket maken.
 
 **Daan:** Gisteren begonnen aan ontwerp FX systeem. Vandaag beginnen met FX systeem.
+
+---
+
+## 22-04-2025
+
