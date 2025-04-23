@@ -3,7 +3,7 @@
 * [Backlog & Planning](https://trello.com/b/JuEv1hpb/slagschip)
 * [Moodboard](https://miro.com/app/board/uXjVIPck4JA=/?share_link_id=501939666959)
 * [Pipeline](https://github.com/Mitchel2004/Slagschip/wiki/Pipeline)
-* [Styleguide]()
+* [Style guide]()
 * [Code Conventies](https://github.com/Mitchel2004/Slagschip/wiki/Code-Conventies)
 * [Scrum Conventies](https://github.com/Mitchel2004/Slagschip/wiki/Scrum-Conventies)
      * [Stand-Ups](https://github.com/Mitchel2004/Slagschip/wiki/Stand%E2%80%90Ups)
