@@ -28,7 +28,7 @@ Om van branch te wisselen, dubbelklik op de branchnaam. Wanneer je dubbelklikt o
 
 **Wanneer je van branch wisselt, zorg ervoor dat Unity volledig is afgesloten! (Uitgezonderd Unity Hub)**
 <br/>
-Als je nog niet-gecommitted veranderingen hebt, zal het wisselen falen. In dat geval, als je echt moet wisselen zonder te committen, kan je je veranderingen [Stashen]().
+Als je nog niet-gecommitted veranderingen hebt, zal het wisselen falen. In dat geval, als je echt moet wisselen zonder te committen, kan je je veranderingen [Stashen](https://github.com/Mitchel2004/Slagschip/wiki/Sourcetree#stashen).
 
 # Aanmaken
 
