@@ -321,3 +321,19 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 ## 22-04-2025
 
+**Mitchel:** Vorige week verder gegaan aan dashboard UI, vandaag verder daaraan.
+
+**Daan:** Vorige week gewerkt aan FX systeem, vandaag werken aan game loop.
+
+**Romy:** Vorige week schetsen gemaakt voor de raket en model gemaakt. Vandaag aan UV's en textures van de raket.
+
+**Lino:** Vorige week UI gemaakt voor speelcode input en credits concept. Vandaag verder aan speelcode input en credits.
+
+**Levy:** Vorige week fouten in water shader bekeken en gewerkt aan water splash effect. Vandaag verder daaraan.
+
+**Fiona:** Vandaag textures en scheppen in Unity zetten.
+
+---
+
+## 23-04-2025
+
