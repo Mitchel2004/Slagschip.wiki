@@ -73,3 +73,25 @@ Wanneer je klaar bent met iets of je wilt je huidige werk op de remote branch ze
 Stagen betekent het selecteren van bestanden die je wilt committen en pushen. Meestal wil je dat voor alle bestanden, en dan kan je op "Stage All" drukken. Je kan ook bestanden in het onderste vlak selecteren en op "Stage Selected" drukken om alleen die bestanden te stagen. De bestanden die zijn gestaged (dus die je gaat committen) komen in het bovenste vlak te staan.
 
 ![Stage](https://github.com/user-attachments/assets/ae5897a3-32ed-4cf5-a480-a2b9d764d951)
+
+Daarna kan je een commit bericht volgens de [commit conventies](https://github.com/Mitchel2004/Slagschip/wiki/Versiebeheer-Conventies#commit-berichten) in de tekstinvoer onderaan invoeren. Je kan ook de checkbox aanvinken om automatisch te pushen.
+
+![Commit Message](https://github.com/user-attachments/assets/a8c578b2-fc15-47c4-874e-b0db994add01)
+
+# Pushen
+
+Nadat je je bestanden hebt gecommitted, kan je ze pushen naar de remote branch. Dit zal de bestanden online op GitHub veranderen naar die van jou.
+
+![Push](https://github.com/user-attachments/assets/2955b612-e752-4055-a24d-e0121d5e7320)
+
+# Mergen
+
+Wanneer je bestanden van een andere branch nodig hebt of je moet de laatste versie van `develop` pullen naar jouw huidige branch, dan kan je branches mergen. Om een branch naar jouw huidige branch te mergen, druk op "Merge" in het menu.
+
+![Merge](https://github.com/user-attachments/assets/43dbd73a-974e-48e4-81f6-744a46d3e8f5)
+
+Daarna krijg je een scherm waar je de branch/commit kan selecteren die je wilt mergen naar jouw branch. De nieuwste versie van `develop` is altijd `origin/develop`. Als je een branch hebt geselecteerd, druk dan op "OK".
+
+![Merge Branch](https://github.com/user-attachments/assets/f75839ea-6075-4b34-9bd5-829020f8d06d)
+
+## Merge Conflicts
