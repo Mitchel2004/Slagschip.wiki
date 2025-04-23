@@ -32,3 +32,21 @@ Als je nog niet-gecommitted veranderingen hebt, zal het wisselen falen. In dat g
 
 # Aanmaken
 
+Wanneer je begint met werken aan een nieuwe user story, moet je een nieuwe branch aanmaken. Alle nieuwe branches moeten afstammen van de `develop` branch. Dus let goed op dat je op deze branch zit wanneer je een nieuwe branch aanmaakt.
+
+Dus wanneer je op `develop` zit, druk op "Branch" in het menu.
+
+![Branch](https://github.com/user-attachments/assets/27f2926f-f331-4f92-995b-f62294cfeb69)
+
+Daarna kan je een naam geven voor de branch. Zorg ervoor dat het aan de [naamgeving](https://github.com/Mitchel2004/Slagschip/wiki/Versiebeheer-Conventies#branches) voldoet.
+
+![Create](https://github.com/user-attachments/assets/85ff27f6-9ce1-46b5-8e90-912463817435)
+
+# Pullen
+
+Wanneer er een nieuwe versie van jouw branch beschikbaar is, wat betekent dat er nieuwe/veranderde bestanden staan op GitHub, dan kan je die veranderingen binnenhalen naar je lokale branch. Nadat je gefetched hebt, kan je zien of er iets te pullen is door te kijken of er een nummer staat op de "Pull" knop. Druk op "Pull" en dan "OK" om de veranderingen binnen te halen.
+
+![Pull](https://github.com/user-attachments/assets/7b2ed3df-a6c0-4cf5-9acd-8254558d1e18)
+
+# Stashen
+
