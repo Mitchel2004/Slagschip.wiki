@@ -95,3 +95,15 @@ Daarna krijg je een scherm waar je de branch/commit kan selecteren die je wilt m
 ![Merge Branch](https://github.com/user-attachments/assets/f75839ea-6075-4b34-9bd5-829020f8d06d)
 
 ## Merge Conflicts
+
+Bij een merge conflict zijn er problemen met het samenvoegen van twee verschillende versies van hetzelfde bestand. Dit kan gebeuren en is niet erg. Nadat je geprobeerd hebt om iets te mergen, krijg je dan deze error in beeld.
+
+![Merge Error](https://github.com/user-attachments/assets/b9ef05ec-23ff-482b-a170-886ed17126d8)
+
+Druk op "Sluiten" en ga weer naar "File Status". Daar in het onderste vlak staan nu de bestanden die een conflict hebben.
+
+![Conflicted Files](https://github.com/user-attachments/assets/1eb53b1f-7066-496b-ab86-11837a164c75)
+
+Om een conflict op te lossen, druk met de rechtermuisknop op een bestand en ga naar "Resolve Conflicts". Daar kan je kiezen tussen "Resolve Using 'Mine'" en "Resolve Using 'Theirs'". Dat betekent dat je het bestand kan overschrijven met jouw versie (Mine) of die van de branch die je aan het mergen bent (Theirs).
+
+![Resolve Conflicts](https://github.com/user-attachments/assets/34a4dc9a-c943-4865-be46-f2b8a573f816)
