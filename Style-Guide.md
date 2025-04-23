@@ -47,7 +47,7 @@ We gaan werken in een low to mid-polly style, we willen graag de schepen er simp
 
 ![image](https://github.com/user-attachments/assets/1647d33a-6c58-40ab-8b39-8ae78f6918f4)
 
-# Style Guide
+# Style
 
 ## Style 3D Models
 We gaan een cartoony stijl creëren die een deel gebaseerd is op de game Dredge als het gaat om Models wel gaan we gedetailed werken met de textures (zie meer info in textures). De modellen zelf zullen een hogere polycount hebben. Denk aan low to mid polly count .In tegenstelling tot Dredge geven we meer polly's aan een curve. Rondingen zijn rond en de hoeken zijn scherp
