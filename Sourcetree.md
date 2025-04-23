@@ -107,3 +107,5 @@ Druk op "Sluiten" en ga weer naar "File Status". Daar in het onderste vlak staan
 Om een conflict op te lossen, druk met de rechtermuisknop op een bestand en ga naar "Resolve Conflicts". Daar kan je kiezen tussen "Resolve Using 'Mine'" en "Resolve Using 'Theirs'". Dat betekent dat je het bestand kan overschrijven met jouw versie (Mine) of die van de branch die je aan het mergen bent (Theirs).
 
 ![Resolve Conflicts](https://github.com/user-attachments/assets/34a4dc9a-c943-4865-be46-f2b8a573f816)
+
+Wanneer alles is opgelost kan je het meteen committen, het standaard commit bericht kan je zo laten staan.
