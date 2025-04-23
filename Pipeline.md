@@ -220,10 +220,10 @@ SFX lijst
 | ----- | ----- | ----- |
 | **Development** | Multiplayer, UI interactiviteit, VFX en SFX goed laten werken en het spel speelbaar maken door de game mechanics te maken. Hiervoor maken we de code | Daan en Mitchel |
 | **2D**  | Verantwoordelijk voor UI | Lino |
-| **3D models** | Het maken van de schepen en de omgeving | Fiona, Levi, Romy en Lino |
+| **3D models** | Het maken van de schepen en de omgeving | Fiona, Levy, Romy en Lino |
 | **Animatie** | Het animeren van de beweging schepen en UI animaties | Romy |
 | **Licht/post productie** | Verantwoordelijk voor de juiste belichting en atmosphere  | Fiona |
-| **VfX** | Het maken van de explosie, rook en de water shader | Levi, Romy |
+| **VfX** | Het maken van de explosie, rook en de water shader | Levy, Romy |
 | **Sound design** | Elk geluid in het spel: bijvoorbeeld een goed explosie geluid | Romy en/of Fiona |
 | **Marketing** | poster, logo en trailer voor onze game   | Lino, Romy en Fiona |
 
