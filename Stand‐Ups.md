@@ -331,7 +331,7 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 **Levy:** Vorige week fouten in water shader bekeken en gewerkt aan water splash effect. Vandaag verder daaraan.
 
-**Fiona:** Vandaag textures en scheppen in Unity zetten.
+**Fiona:** Vandaag textures en schepen in Unity zetten.
 
 ---
 
