@@ -50,3 +50,19 @@ Wanneer er een nieuwe versie van jouw branch beschikbaar is, wat betekent dat er
 
 # Stashen
 
+Stashen is niet aangeraden, maar kan nuttig zijn wanneer het echt nodig is. Stashen is wanneer je je bestanden waar je aan werkt aan de kant zet en bewaard voor later, in plaats van ze te committen.
+
+Wanneer je "Stash" indrukt kan je een naam voor je stash geven. Dit kan een korte naam zijn over waar je mee bezig was.
+
+![Stash](https://github.com/user-attachments/assets/ef99bac2-9d56-4c68-afa5-52a6a905cf99)
+
+![Stash Name](https://github.com/user-attachments/assets/53e8c71f-557b-402b-b705-5b75fc94cb8c)
+
+Je opgeslagen stashes komen onder "Stashes" te staan aan de linkerkant. Druk op rechtermuisknop op de stashnaam om de bestanden toe te voegen aan je huidige branch of verwijder de stash en alle veranderingen die erin staan.
+
+![Stash Example](https://github.com/user-attachments/assets/467c2e1e-8e77-412c-9df9-483c85fda2d6)
+
+![Apply Stash](https://github.com/user-attachments/assets/bc356831-aa88-4f25-8bf6-6e251222d0c5)
+
+# Committen
+
