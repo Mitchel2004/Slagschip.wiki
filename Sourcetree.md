@@ -66,3 +66,10 @@ Je opgeslagen stashes komen onder "Stashes" te staan aan de linkerkant. Druk op 
 
 # Committen
 
+Wanneer je klaar bent met iets of je wilt je huidige werk op de remote branch zetten, dan moet je je werk committen. Aan de linkerkant onder "Workspace" kan je naar "File Status" gaan. Daar kan je je veranderde bestanden zien en ze stagen/committen.
+
+![Workspace](https://github.com/user-attachments/assets/2c136662-a325-4b46-b6ce-8d2cc9a42731)
+
+Stagen betekent het selecteren van bestanden die je wilt committen en pushen. Meestal wil je dat voor alle bestanden, en dan kan je op "Stage All" drukken. Je kan ook bestanden in het onderste vlak selecteren en op "Stage Selected" drukken om alleen die bestanden te stagen. De bestanden die zijn gestaged (dus die je gaat committen) komen in het bovenste vlak te staan.
+
+![Stage](https://github.com/user-attachments/assets/ae5897a3-32ed-4cf5-a480-a2b9d764d951)
