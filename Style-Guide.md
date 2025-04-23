@@ -70,7 +70,7 @@ We willen de sfeer van daglicht maken zodat de schepen makkelijker te zien zijn 
 ## Textures
 Voor de textures gebruiken wij een stylized look, waarbij we bewust kiezen voor meer nadruk op highlights langs edges dan bijvoorbeeld te zien is in games zoals *Dredge(dit is ook ons main uitgangspunt van onze stijl)*. op deze manier blijven de modellen meer uniek en helpt het vormen beter tot leven te komen binnen een kleurrijke en stylized wereld.
 
-##UI
+## UI
 We gaan voor een nette en duidelijke UI. We gebruiken een combinatie van niet gesatureerde en felle kleuren waardoor sommige elementen eruit springen en sommige juist op de achtergrond blijven. De felle kleuren zullen vooral op de enemy radar zitten zodat de aandacht daar naartoe wordt getrokken. De UI zal een cyber-vibe hebben. Het is belangrijk dat de UI past bij de stijl van de omgeving.   Alle knoppen zullen een neutrale en  ingedrukte sprite hebben. Dit maakt de UI wat meer interactief en interessant. De knoppen zullen over het algemeen ook meer hoekige vormen hebben zoals rechthoeken en vierkanten, om een schattige look te vermijden.   Voor de text gebruik ik de XXII-Army font (Zie bij kopje Lettertype) 
 
 ## VFX 
