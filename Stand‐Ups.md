@@ -337,3 +337,14 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 ## 23-04-2025
 
+**Mitchel:** Gisteren dashboard UI afgemaakt en pull request gemaakt. Vandaag kijken wat er nog meer gedaan moet worden.
+
+**Lino:** Gisteren pull request nagekeken, credits gemaakt en laptop opnieuw geïnstalleerd. Vandaag status beurt en credits pagina maken.
+
+**Fiona:** Gisteren pull request voor Schiedam, Van Speijk en Van Amstel gemaakt. Vandaag in Trello nieuwe taken zoeken.
+
+**Romy:** Gisteren raket afgemaakt. Vandaag de VFX van de raket afmaken en beginnen aan de animatie van de schepen.
+
+**Daan:** Gisteren bezig geweest met refactoren van code en de mappenstructuur voor artists. Vandaag verder de Trello en Wiki updaten.
+
+**Levy:** Gisteren de coördinaten van VFX en watershader gefixt. Vandaag aan de slag met pull requests maken en feedback verwerken of nieuwe taken zoeken.
