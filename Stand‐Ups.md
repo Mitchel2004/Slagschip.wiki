@@ -353,3 +353,14 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 ## 24-04-2025
 
+**Daan:** Gisteren bezig geweest met refactored en fixen van bugs. Vandaag verder met bugs fixen.
+
+**Romy:** Gisteren raket afgemaakt. Vandaag werken aan documentatie en de presentatie voor morgen.
+
+**Fiona:** Gisteren pull requests afgemaakt en begonnen met logo van de game. Vandaag daarmee verder en aan de presentatie.
+
+**Lino:** Gisteren grid indicatie afgemaakt en documentatie gemaakt. Vandaag pull request maken, documentatie en de presentatie.
+
+**Levy:** Gisteren pull request gemaakt van effecten en feedback verwerkt. Vandaag kijken of ik watershader kan fixen.
+
+**Mitchel:** Gisteren documentatie geschreven en begonnen aan het fixen van het opponent grid klikbaar maken. Vandaag dat afmaken, werk van Lino implementeren en build maken voor morgen.
