@@ -348,3 +348,8 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 **Daan:** Gisteren bezig geweest met refactoren van code en de mappenstructuur voor artists. Vandaag verder de Trello en Wiki updaten.
 
 **Levy:** Gisteren de coördinaten van VFX en watershader gefixt. Vandaag aan de slag met pull requests maken en feedback verwerken of nieuwe taken zoeken.
+
+---
+
+## 24-04-2025
+
