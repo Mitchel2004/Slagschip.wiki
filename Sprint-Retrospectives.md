@@ -33,3 +33,14 @@ Meer en vaker om hulp vragen als iets niet gaat. Blijf niet hangen op een proble
 ---
 
 # Sprint 2 – 25-04-2025
+
+### Wat ging er goed?:
+
+
+
+### Wat kan er beter?:
+
+
+
+### Voor de volgende keer:
+
