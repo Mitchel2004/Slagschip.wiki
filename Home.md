@@ -17,3 +17,4 @@
     * [Plugin Documentatie](https://github.com/Mitchel2004/Slagschip/wiki/Plugin-Documentatie)
     * [Functioneel Ontwerpen](https://github.com/Mitchel2004/Slagschip/wiki/Functioneel-Ontwerpen)
     * [Technisch Ontwerpen](https://github.com/Mitchel2004/Slagschip/wiki/Technisch-Ontwerpen)
+    * [User Tests]()
