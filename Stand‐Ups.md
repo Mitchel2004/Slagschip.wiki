@@ -369,3 +369,14 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 ## 25-04-2025
 
+**Fiona:** Gisteren gewerkt aan vector art van het logo en de presentatie. Vandaag verder met presentatie en splash screen maken.
+
+**Lino:** Gisteren alle UI taken afgerond behalve credits en pull requests nagekeken. Vandaag verder aan presentatie en sprint review.
+
+**Levy:** Gisteren VFX afgemaakt en water shader opgelost met een backup. Vandaag kijken wat er gedaan kan worden.
+
+**Daan:** Gisteren bugs gefixed en alles playable gemaakt. Vandaag sprint review.
+
+**Romy:** Gisteren gewerkt aan presentatie en renders gemaakt van Steve. Vandaag sprint review en presentatie afmaken.
+
+**Mitchel:** Gisteren opponent grid afgemaakt, build gemaakt en user test gedaan. Vandaag splash screen nog toevoegen en post processing op de camera fixen, en dan de sprint review.
