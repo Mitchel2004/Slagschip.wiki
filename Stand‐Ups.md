@@ -364,3 +364,8 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 **Levy:** Gisteren pull request gemaakt van effecten en feedback verwerkt. Vandaag kijken of ik watershader kan fixen.
 
 **Mitchel:** Gisteren documentatie geschreven en begonnen aan het fixen van het opponent grid klikbaar maken. Vandaag dat afmaken, werk van Lino implementeren en build maken voor morgen.
+
+---
+
+## 25-04-2025
+
