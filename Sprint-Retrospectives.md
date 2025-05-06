@@ -36,11 +36,39 @@ Meer en vaker om hulp vragen als iets niet gaat. Blijf niet hangen op een proble
 
 ### Wat ging er goed?:
 
-
+* Veel gemaakt
+* Werk tempo
+* Realistische planning
+* Aanwezigheid
+* Git
+* Communicatie tussen artists en developers
+* Pull requests
+* Trello bijhouden
+* Stijl aanhouden
+* Naamconventies
 
 ### Wat kan er beter?:
 
-
+* Vragen stellen
+* User tests
+* Wiki sneller updaten
 
 ### Voor de volgende keer:
 
+Wiki eerder updaten. Het werd nu wel meer gedaan, maar later dan gewild.
+
+Vragen "forceren". Er bleek bij sommige taken toch nog wat vertraging te zijn omdat er niet om hulp werd gevraagd, dus we moeten meer pushen hiervoor.
+
+Bij thuiswerken, zoveel mogelijk updates sturen. Wanneer iemand écht niet kan komen en dus thuis werkt, komen er weinig tot geen updates binnen en dat moet anders.
+
+### Wat hebben we verbeterd ten opzichte van vorige sprint?:
+
+Bij ziek zijn, niks doen. Er wordt nu niet meer geprobeerd te werken met zieke mensen.
+
+Schetsen zijn sneller afgemaakt. Er werd nu minder tijd besteed aan schetsen waardoor we sneller door konden werken.
+
+Wiki is meer (laat) geüpdatet. Het moet nu alleen nog iets sneller gedaan worden.
+
+### Wat hebben we niet verbeterd ten opzichte van vorige sprint?:
+
+Meer vragen stellen. Als iets niet lukt, moet er echt meer gevraagd worden.
