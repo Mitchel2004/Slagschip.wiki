@@ -380,3 +380,19 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 **Romy:** Gisteren gewerkt aan presentatie en renders gemaakt van Steve. Vandaag sprint review en presentatie afmaken.
 
 **Mitchel:** Gisteren opponent grid afgemaakt, build gemaakt en user test gedaan. Vandaag splash screen nog toevoegen en post processing op de camera fixen, en dan de sprint review.
+
+---
+
+## 06-05-2025
+
+**Levy:** Vorige keer aan de presentatie en sprint review gewerkt. Vandaag aan de smoke en splash werken (VFX).
+
+**Mitchel:** Vorige keer splashscreen en post processing gefixed, een build gemaakt en de sprint review gedaan. Vandaag dashboard en startscherm fixen.
+
+**Daan:** Vorige keer sprint review gedaan, feedback verwerkt en Trello kaarten aangemaakt. Vandaag proberen decal op het water te laten renderen.
+
+**Romy:** Vorige keer presentatie en sprint review gedaan. Vandaag werken aan de drijfanimatie van de schepen.
+
+**Fiona:** Vorige keer logo van de game afgemaakt, de presentatie gemaakt en de sprint review gedaan. Vandaag beginnen met de zeemijn, de schetsen en het model maken.
+
+**Lino:** Vorige keer pull requests en presentatie gedaan. Vandaag verder met UI werk.
