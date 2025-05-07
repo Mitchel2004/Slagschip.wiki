@@ -65,3 +65,16 @@ Om door te geven dat de speler wordt aangevallen willen we een raketaanval visua
 
 ## Aanvallen
 Wanneer de tegenspeler zijn aanval heeft afgemaakt wordt de aanval naar de speler gestuurd. Die vervolgens een raket ziet vliegen naar de door de tegenspeler gekozen cel. Als de raket een schip raakt ontploft hij waardoor het schip begint te roken, zo niet ontploft hij in het water met een plons effect.
+
+---
+
+# Zeemijn
+
+## Inleiding
+Een van onze nieuwe mechanics is de zeemijn. Aan het begin van het spel krijg je standaard 2 mijnen, deze moet je plaatsen als je ook je schepen plaatst alleen dan als een aanval op het dashboard. Wanneer het spel start detecteren de mijnen of ze een schip aan kunnen vallen.
+
+## Plaatsen
+Tijdens het begin van het spel kan je de 2 mijnen via het dashboard plaatsen als je op de `Mijn` knop drukt deze kan je dan net als een aanval op een van de cellen op het dashboard. Om het plaatsen te bevestigen druk je op de `Vuur` knop.
+
+## Aanvallen
+Nadat elke speler zijn/haar schepen en mijnen heeft geplaatst en op `Klaar` heeft gedrukt begint het spel. Alle mijnen verschijnen op het veld van hun tegenstander. hierna controleren ze of er een schip in een 3x3 vak is, zo ja dan ontploft de mijn op 1 vakje van het 3x3 vak. Als de Schiedam (het 2 punt schip) in het 3x3 vak bevindt wordt de mijn ontmanteld.
