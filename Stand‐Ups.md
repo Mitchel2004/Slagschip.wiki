@@ -396,3 +396,20 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 **Fiona:** Vorige keer logo van de game afgemaakt, de presentatie gemaakt en de sprint review gedaan. Vandaag beginnen met de zeemijn, de schetsen en het model maken.
 
 **Lino:** Vorige keer pull requests en presentatie gedaan. Vandaag verder met UI werk.
+
+---
+
+## 07-05-2025
+
+### Afwezigheid:
+* Levy – Ziek
+
+**Fiona:** Gisteren begonnen met zeemijn schetsen en het model maken en UV's gedaan. Vandaag textures en nieuwe taak zoeken.
+
+**Romy:** Gisteren animation schepen begonnen. Vandaag animatie problemen oplossen.
+
+**Daan:** Gisteren gewerkt aan pregame. Vandaag kijken wat ik gaat doen (pregame of zeemijn mechanic).
+
+**Mitchel:** Gisteren startscherm gefixed en pull request gemaakt, begonnen aan dashboard fixen en speelcode laten zien. Vandaag dat afronden en op de cleanup branch alles opschonen.
+
+**Lino:** Gisteren game mechanic infoscherm concept gemaakt en uitwerking en UI voor devs. Vandaag dat afronden en pull requests aanmaken. Nieuwe UI taak zoeken.
