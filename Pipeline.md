@@ -150,7 +150,7 @@ _Omschrijving_
 
 # Art
 
-**group 9** 
+**groep 9** 
 
 
 ## Inhoud
@@ -173,7 +173,7 @@ Character artists
 
 Art and/or sketches
 
-Level and wererld design
+Level en wererld design
 
 ## Ons concept
 ### Genre
