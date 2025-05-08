@@ -177,6 +177,8 @@ Wij gaan de oplossing met de AnimationCurve gebruiken zodat het makkelijker is a
 ---
 
 # FX Systeem
+
+## Inleiding
 Voor het afspelen van verschillende particle en audio effecten hebben we een los FX systeem nodig waarin we kunnen aangeven wanneer een particle of audio effect afgespeeld moet worden.
 
 ## Onderzoek
@@ -233,4 +235,33 @@ classDiagram
     class CountdownTimer {
         +Tick(float deltaTime)
     }
+```
+
+---
+
+# Zeemijn
+
+## Inleiding
+Voor de zeemijn mechanic hebben we een systeem nodig dat de speler zeemijnen kan plaatsen op het veld van de tegenspeler, en wanneer het spel begint de zeemijn ontploft als er een schip te dichtbij is in een 3x3 raster op het spel raster. Maar als de Schiedam (2 cel schip) zich in het 3x3 raster bevindt wordt de mijn ontmanteld.
+
+## Plaatsen
+Tijdens de voorbereiding van het spel (`pregame`) moet de mijn knop zichtbaar zijn wanneer de mijn wordt geplaatst moet je een cel kunnen selecteren op het dashboard. Als er een keuze is gemaakt veranderd de mijn knop in een vuur knop om het plaatsen te bevestigen dit wordt dan met een RPC naar de andere speler gestuurd om als het spel begint de mijnen op de juiste plek te spawnen.
+
+## Aanvallen
+Wanneer het spel begonnen is en de mijnen tevoorschijn zijn gekomen checken ze een 3x3 raster om zich heen voor een schip. Deze check begint op de plaats van de mijn en gaat dan vanaf links met de klok mee. Als er een schip op het midden van het raster staat (waar de mijn zit) dan ontploft die cel, anders wordt er uit alle cellen een willekeurige cel gekozen die wordt aangevallen. als er geen aanval was of als de mijn niet ontmanteld is blijft het mijn logo op het dashboard zodat die cel niet geselecteerd kan worden.
+
+## Ontmantelen
+Voordat de mijn aanvalt wordt er gecontroleerd of de Schiedam in het 3x3 raster zit zo ja wordt de zeemijn ontmanteld en verdwijnt het mijn icoontje van het dashboard van de eigenaar van de mijn om aan te geven dat er geen aanval is gebeurd op die mijn.
+
+```mermaid
+timeline
+   title Zeemijn tijdlijn
+   Pregame : Plaatsen
+   : Schepen plaatsen
+   : Ready
+   Game: Ontmanteling check
+   : Aanval check midden
+   : Aanval check buiten
+   : Aanval
+   : UI bijwerken 
 ```
