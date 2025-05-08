@@ -413,3 +413,19 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 **Mitchel:** Gisteren startscherm gefixed en pull request gemaakt, begonnen aan dashboard fixen en speelcode laten zien. Vandaag dat afronden en op de cleanup branch alles opschonen.
 
 **Lino:** Gisteren game mechanic infoscherm concept gemaakt en uitwerking en UI voor devs. Vandaag dat afronden en pull requests aanmaken. Nieuwe UI taak zoeken.
+
+---
+
+## 08-05-2025
+
+### Afwezigheid:
+* Levy – Ziek
+* Fiona – Thuis
+
+**Romy:** Gisteren de animatie problemen opgelost. Vandaag verder met drijfanimaties.
+
+**Lino:** Gisteren de infoscherm afgemaakt, pull request afgemaakt, readyknop afgemaakt en begonnen met scheepselectieknoppen. Vandaag dat afmaken.
+
+**Daan:** Gisteren begonnen met technisch ontwerp zeemijn. Vandaag daarmee verder.
+
+**Mitchel:** Gisteren speelcode laten zien afgemaakt, toen op de cleanup branch alles opgeschoond. Vandaag dat afronden en dan kijken wat ik nog kan doen.
