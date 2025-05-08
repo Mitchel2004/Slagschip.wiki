@@ -256,9 +256,8 @@ Voordat de mijn aanvalt wordt er gecontroleerd of de Schiedam in het 3x3 raster 
 ```mermaid
 timeline
    title Zeemijn tijdlijn
-   Pregame : Plaatsen
-   : Schepen plaatsen
-   : Ready
+   Pregame : Mijnen en Schepen plaatsen
+   Ready : Wachten tot alle spelers klaar zijn
    Game: Ontmanteling check
    : Aanval check midden
    : Aanval check buiten
