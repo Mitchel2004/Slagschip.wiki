@@ -429,3 +429,9 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 **Daan:** Gisteren begonnen met technisch ontwerp zeemijn. Vandaag daarmee verder.
 
 **Mitchel:** Gisteren speelcode laten zien afgemaakt, toen op de cleanup branch alles opgeschoond. Vandaag dat afronden en dan kijken wat ik nog kan doen.
+
+## 12-05-2025
+
+### Afwezigheid:
+* Romy – Ziek
+
