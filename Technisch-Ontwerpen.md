@@ -264,3 +264,10 @@ timeline
    : Aanval
    : UI bijwerken 
 ```
+
+---
+
+# Torpedo
+
+## Inleiding
+Voor de torpedo mechanic 
