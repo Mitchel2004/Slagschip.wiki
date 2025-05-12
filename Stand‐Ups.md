@@ -435,3 +435,12 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 ### Afwezigheid:
 * Romy – Ziek
 
+**Daan:** Vorige week functioneel ontwerp en technisch ontwerp zeemijn gemaakt, rest van de dag Mitchel geholpen. Vandaag verder met zeemijn.
+
+**Fiona:** Vorige keer begonnen met torpedo VFX. Vandaag daarmee verder.
+
+**Lino:** Vorige week pull request gemaakt voor UI werk. Daarna begonnen met water grid. Vandaag water grid afmaken en daarna aan radaranimatie.
+
+**Levy:** Vorige keer vuur gemaakt en rook kleiner gemaakt. Vandaag feedback verwerken en pull request maken. Verder nog werken aan water splash VFX.
+
+**Mitchel:** Vorige week bugs gefixed in de cleanup branch, en daarna begonnen aan speelcode bug fixen. Vandaag dat afmaken en UI implementeren.
