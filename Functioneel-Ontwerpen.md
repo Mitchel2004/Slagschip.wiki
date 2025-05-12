@@ -71,10 +71,23 @@ Wanneer de tegenspeler zijn aanval heeft afgemaakt wordt de aanval naar de spele
 # Zeemijn
 
 ## Inleiding
-Een van onze nieuwe mechanics is de zeemijn. Aan het begin van het spel krijg je standaard 2 mijnen, deze moet je plaatsen als je ook je schepen plaatst alleen dan als een aanval op het dashboard. Wanneer het spel start detecteren de mijnen of ze een schip aan kunnen vallen.
+Eén van onze nieuwe mechanics is de zeemijn. Aan het begin van het spel krijg je standaard 2 mijnen, deze moet je plaatsen als je ook je schepen plaatst alleen dan als een aanval op het dashboard. Wanneer het spel start detecteren de mijnen of ze een schip aan kunnen vallen.
 
 ## Plaatsen
 Tijdens het begin van het spel kan je de 2 mijnen via het dashboard plaatsen als je op de `Mijn` knop drukt deze kan je dan net als een aanval op een van de cellen op het dashboard. Om het plaatsen te bevestigen druk je op de `Vuur` knop.
 
 ## Aanvallen
 Nadat elke speler zijn/haar schepen en mijnen heeft geplaatst en op `Klaar` heeft gedrukt begint het spel. Alle mijnen verschijnen op het veld van hun tegenstander. hierna controleren ze of er een schip in een 3x3 vak is, zo ja dan ontploft de mijn op 1 vakje van het 3x3 vak. Als de Schiedam (het 2 punt schip) in het 3x3 vak bevindt wordt de mijn ontmanteld.
+
+---
+
+# Torpedo
+
+## Inleiding
+De torpedo is één van de unieke mechanics in de game. Wanneer één van jouw schepen zinkt, krijg je 1 torpedo. Die torpedo mag je gebruiken in plaats van een normale aanval wanneer het jouw beurt is.
+
+## Plaatsen
+Je kan op het dashboard in een "Torpedo Modus" gaan door op de torpedo knop te drukken. Wanneer die actief is, kan je op de radar een richting voor de torpedo's aangeven. Door op `R` te drukken kan je wisselen tussen rijen en kolommen. De richting van de torpedo (links-rechts, rechts-links, boven-beneden, beneden-boven) kan bepaald worden door de muis aan de linker of rechterkant (voor rijen) of boven of onderkant (voor kolommen) te plaatsen. Je kan ook weer uit de "Torpedo Modus" gaan door nog een keer op de torpedo knop te drukken.
+
+## Aanvallen
+Wanneer een rij of kolom in een bepaalde richting is geselecteerd, kan je op de aanval knop drukken. Dit vuurt de torpedo af en de beurten wisselen.
