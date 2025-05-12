@@ -23,6 +23,7 @@ Verschillende soorten textures (BaseColor, Normal, ORM, Alpha, etc.) krijgen ver
 |_ORM|Oclussion Rougness Metallic|
 |_A|Alpha|
 |_H|Height|
+|_M|Mask|
 
 ## Nummering
 Voor assets met meerdere varianten gebruiken we een `_01` waar het getal de index van de asset is. 
