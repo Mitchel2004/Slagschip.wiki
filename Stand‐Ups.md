@@ -430,6 +430,8 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 
 **Mitchel:** Gisteren speelcode laten zien afgemaakt, toen op de cleanup branch alles opgeschoond. Vandaag dat afronden en dan kijken wat ik nog kan doen.
 
+---
+
 ## 12-05-2025
 
 ### Afwezigheid:
@@ -444,3 +446,19 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 **Levy:** Vorige keer vuur gemaakt en rook kleiner gemaakt. Vandaag feedback verwerken en pull request maken. Verder nog werken aan water splash VFX.
 
 **Mitchel:** Vorige week bugs gefixed in de cleanup branch, en daarna begonnen aan speelcode bug fixen. Vandaag dat afmaken en UI implementeren.
+
+---
+
+## 13-05-2025
+
+**Levy:** Gisteren pull request rook en vuur afgemaakt. Vandaag water effect en documentatie maken.
+
+**Fiona:** Gisteren begonnen aan torpedo VFX. Vandaag verder met torpedo VFX en documentatie.
+
+**Romy:** Gisteren drijfanimaties afgemaakt. Vandaag Armature van de animaties fixen.
+
+**Daan:** Gisteren begonnen aan zeemijn en bugs fixen. Vandaag verder met bugs fixen en zeemijn.
+
+**Mitchel:** Gisteren speelcode gefixed en begonnen aan pop-up screens. Torpedo functioneel ontwerp afgemaakt en begonnen aan technische ontwerp. Vandaag netwerk bug fixen en verder aan pop-up screens.
+
+**Lino:** Gisteren pull request voor de water grid gemaakt en begonnen met de zeemijn. Vandaag zeemijn afronden en beginnen met radaranimatie.
