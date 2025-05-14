@@ -462,3 +462,20 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 **Mitchel:** Gisteren speelcode gefixed en begonnen aan pop-up screens. Torpedo functioneel ontwerp afgemaakt en begonnen aan technische ontwerp. Vandaag netwerk bug fixen en verder aan pop-up screens.
 
 **Lino:** Gisteren pull request voor de water grid gemaakt en begonnen met de zeemijn. Vandaag zeemijn afronden en beginnen met radaranimatie.
+
+---
+
+## 14-05-2025
+
+### Afwezigheid:
+* Levy – OV uitval
+
+**Romy:** Gisteren nieuwe rig gemaakt, geprobeerd animatie te fixen. Vandaag een alternatief vinden.
+
+**Fiona:** Gisteren torpedo VFX werkend gemaakt. Vandaag feedback vragen en dat verwerken.
+
+**Lino:** Gisteren zeemijn icon afgemaakt, pull request Levy nagekeken en begonnen met radaranimatie. Vandaag daarmee verder.
+
+**Daan:** Gisteren bezig geweest met zeemijn. Vandaag daarmee verder en alles refactoren.
+
+**Mitchel:** Gisteren netwerk bug gefixed en verder aan pop-up screens. Vandaag dat proberen af te maken.
