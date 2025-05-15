@@ -488,3 +488,10 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 * Romy – Ziek
 * Fiona – Ziek
 
+**Lino:** Gisteren rader animatie afgerond, begonnen met credits en documentatie gemaakt. Vandaag een tweede code widget maken en kijken voor een nieuwe taak.
+
+**Levy:** Gisteren water explosie verder gemaakt en feedback gevraagd. Vandaag feedback verwerken.
+
+**Daan:** Gisteren gewerkt aan de zeemijn mechanic, is nu ontmantelbaar. Vandaag UI toevoegen voor de zeemijn.
+
+**Mitchel:** Gisteren bijna de pop-ups afgemaakt. Vandaag dat afmaken en een pull request maken, daarna aan de torpedo mechanic.
