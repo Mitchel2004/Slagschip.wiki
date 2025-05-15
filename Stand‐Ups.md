@@ -479,3 +479,12 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 **Daan:** Gisteren bezig geweest met zeemijn. Vandaag daarmee verder en alles refactoren.
 
 **Mitchel:** Gisteren netwerk bug gefixed en verder aan pop-up screens. Vandaag dat proberen af te maken.
+
+---
+
+## 15-05-2025
+
+### Afwezigheid:
+* Romy – Ziek
+* Fiona – Ziek
+
