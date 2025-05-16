@@ -495,3 +495,19 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 **Daan:** Gisteren gewerkt aan de zeemijn mechanic, is nu ontmantelbaar. Vandaag UI toevoegen voor de zeemijn.
 
 **Mitchel:** Gisteren bijna de pop-ups afgemaakt. Vandaag dat afmaken en een pull request maken, daarna aan de torpedo mechanic.
+
+---
+
+## 16-05-2025
+
+**Fiona:** Vorige keer torpedo VFX gepushed. Vandaag vandaag beginnen aan cursor, art sheets maken van models en Romy helpen met animaties pushen.
+
+**Lino:** Gisteren UI taken afgerond en begonnen aan SFX. Vandaag laatste SFX maken.
+
+**Levy:** Gisteren feedback verwerkt van water explosie en naar SFX gezocht. Vandaag pull request maken en documentatie maken.
+
+**Daan:** Gisteren zeemijn afgemaakt en gewerkt aan plaats-indicator. Vandaag maken dat schepen met knoppen geplaatst worden i.p.v. in de wereld.
+
+**Romy:** Vorige keer bezig geweest met animatie problemen. Vandaag daarmee verder.
+
+**Mitchel:** Gisteren pop-ups afgemaakt en pull request gemaakt. Vandaag paar bugs fixen van develop, daarna aan torpedo mechanic.
