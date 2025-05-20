@@ -511,3 +511,27 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 **Romy:** Vorige keer bezig geweest met animatie problemen. Vandaag daarmee verder.
 
 **Mitchel:** Gisteren pop-ups afgemaakt en pull request gemaakt. Vandaag paar bugs fixen van develop, daarna aan torpedo mechanic.
+
+---
+
+## 19-05-2025
+
+**Mitchel:** Vrijdag begonnen aan torpedo mechanic, de radar animatie geïmplementeerd en een paar bugs gefixed. Vandaag het startscherm afmaken en verder aan torpedo mechanic.
+
+**Romy:** Vrijdag de animaties in Unity gefixed. Vandaag aan de zink animaties.
+
+**Fiona:** Vrijdag Romy geholpen met animaties en begonnen aan de custom cursor. Vandaag feedback vragen van de cursors en aan documentatie.
+
+**Lino:** Vrijdag een pull request van UI taak en sound effects gevonden. Vandaag meer sound effects zoeken en documentatie.
+
+**Levy:** Vrijdag de water explosie afgemaakt en pull requests nageken. Vandaag aan documentatie.
+
+**Daan:** Vrijdag gewerkt aan plaats indicator en nieuw plaats systeem. Vandaag pull request maken en code refactoren.
+
+---
+
+## 20-05-2025
+
+### Afwezigheid:
+* Levy – Ziek
+
