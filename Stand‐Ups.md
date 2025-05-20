@@ -535,3 +535,12 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 ### Afwezigheid:
 * Levy – Ziek
 
+**Daan:** Gisteren gewerkt aan creditsscherm en wat bug fixes. Vandaag verder aan creditsscherm.
+
+**Romy:** Gisteren nieuwe zinkanimatie gemaakt. Vandaag artsheets maken.
+
+**Fiona:** Gisteren cursor gemaakt en pull request. Vandaag documentatie en artsheets maken.
+
+**Lino:** Gisteren UI taak gemaakt en documentatie. Vandaag verder met documentatie en artsheets.
+
+**Mitchel:** Gisteren startscherm afgemaakt en verder gegaan aan torpedo mechanic. Vandaag daarmee verder en user tests doen.
