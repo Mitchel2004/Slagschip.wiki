@@ -1,314 +1,190 @@
-# GridCell
+# EEffectType
 ```cs
-namespace PlayerGrid
+namespace FX.Enumeration
 ```
 ```cs
-public class GridCell
+public enum EEffectType
 ```
+
+<br>
+
+## Enumerators
+```cs
+Particle, // Een effect gebaseerd op particles, zoals vonken of rook
+Audio     // Een geluidseffect, zoals een explosie of klikgeluid
+```
+
+---
+
+# ETiming
+```cs
+namespace FX.Enumeration
+```
+```cs
+public enum ETiming
+```
+
+<br>
+
+## Enumerators
+```cs
+StartWithPrevious, // Start tegelijkertijd met het vorige effect
+StartAfterPrevious // Start nadat het vorige effect is afgelopen
+```
+
+---
+
+# Effect
+```cs
+namespace FX
+```
+```cs
+public class Effect
+```
+
+<br>
 
 ## Fields
 ```cs
-public Vector2Int position
+// Het moment waarop het effect moet starten (tegelijk of na een ander)
+public ETiming timing;
+
+// Het type effect (particle of audio)
+public EEffectType effectType;
+
+// De ParticleSystem die afgespeeld wordt bij dit effect
+public ParticleSystem particleSystem;
+
+// Het audiobestand dat afgespeeld wordt bij een audio-effect
+public AudioClip audioClip;
+
+// De AudioSource die het audiobestand afspeelt
+public AudioSource audioSource;
+
+// Tijd (in seconden) voordat het effect gestart wordt
+[SerializeField] private float delay;
+
+// Wordt aangeroepen wanneer het effect begint
+public UnityEvent onEffectStart;
+
+// Wordt aangeroepen wanneer het effect eindigt
+public UnityEvent onEffectEnd;
+
+// Timer die de vertraging voor het starten van het effect regelt
+private CountdownTimer _delayTimer;
+
+// Timer die de totale duur van het effect bijhoudt
+private CountdownTimer _timer;
 ```
-_De positie van de cel op een raster_
-
----
-
-```cs
-public bool isTaken
-```
-_Geeft aan of de cel een schip bevat_
-
-## Constructors
-```cs
-public GridCell(Vector2Int position)
-```
-_Maakt een nieuwe GridCell met de gegeven positie_
-
----
-
-# GridHandler
-```cs
-namespace PlayerGrid
-```
-```cs
-public class GridHandler : MonoBehaviour
-```
-
-## Fields
-```cs
-public static GridHandler instance
-```
-_De singleton instance van de GridHandler_
-
----
-
-```cs
-public UnityEvent<bool> onValidate
-```
-_Een event voor het doorgeven wanneer er een validation check wordt gedaan_
-
----
-
-```cs
-public UnityEvent<Vector2> onMove;
-```
-_Een event dat doorgeeft waar het schip naartoe wordt verplaatst_
-
----
-
-```cs
-public UnityEvent<bool> onHit
-```
-_Een event dat wordt aangeroepen wanneer de raycast het raster raakt_
-
----
-
-```cs
-private const byte _gridSize
-```
-Constante waarde: 10
-_Een integer dat aangeeft hoe hoog en breed het raster is_
-
----
-
-```cs
-private GridCell[,] _grid
-```
-_Het raster van cellen waarop de schepen worden berekent_
-
----
-
-```cs
-private GridCell _current
-```
-_De huidige cell waar het schip op wordt berekent_
-
----
-
-```cs
-private InputAction _rotateLeft
-```
-_De InputAction voor het naar links draaien van het schip_
-
----
-
-```cs
-private InputAction _rotateRight
-```
-_De InputAction voor het naar rechts draaien van het schip_
-
----
-
-```cs
-private ShipBehaviour _ship
-```
-_Het schip wat nu wordt geplaatst_
-
----
-
-```cs
-[SerializeField] private LayerMask interactionLayers
-```
-_De layers die de raycast kan raken_
 
 ## Properties
-
----
-
-# GridShape
 ```cs
-namespace PlayerGrid
+// Geeft de lengte (duur) van het effect terug op basis van het type
+public float Length { get; }
 ```
-```cs
-public class GridShape
-```
-
-## Fields
-```cs
-public Vector2Int[] offsets
-```
-_De vorm van de GridShape gebaseerd op 1 middelpunt_
 
 ## Methods
 ```cs
-public void RotateClockwise()
+// Initialiseert de timers en voegt events toe
+public void Initialize();
+
+// Start het effect met vertraging
+public void Play();
+
+// Stopt het effect direct, afhankelijk van het type
+public void Stop();
+
+// Wordt aangeroepen wanneer de delay-timer eindigt, en speelt het effect af
+private void PlayEffect();
 ```
-_Draait de offsets met de klom mee_
 
 ---
 
+# FXSystem
 ```cs
-public void RotateClockwise()
-```
-_Draait de offsets tegen de klok in_
-
----
-
-# ShipBehaviour
-```cs 
-namespace Ships
+namespace FX
 ```
 ```cs
-public class ShipBehaviour : MonoBehaviour
+public class FXSystem : MonoBehaviour
 ```
+
+<br>
 
 ## Fields
 ```cs
-public GridShape shape
+// De lijst van effecten die dit systeem beheert
+[SerializeField] private List<Effect> effects;
+
+// Speel automatisch bij het starten van het spelobject
+[SerializeField] private bool playOnStart;
+
+// Aantal effecten dat momenteel actief is
+private int _effectCount = 0;
+
+// Teller om bij te houden hoeveel effecten zijn beëindigd
+private int _effectItteration = 0;
+
+// Wachtlijst met batches van effecten die na elkaar worden afgespeeld
+private Queue<UnityAction> _queue = new Queue<UnityAction>();
 ```
-_De vorm van het schip_
-
----
-
-```cs
-public UnityEvent onPlace
-```
-_Een event dat wordt aangeroepen wanneer het schip wordt geplaatst_
-
----
-
-```cs
-public UnityEvent onClick
-```
-_Een event dat wordt aangeroepen wanneer er op het schip wordt gedrukt_ 
-
----
-
-```cs
-public UnityEvent onStartMove
-```
-_Een event dat wordt aangeroepen wanneer het schip begint met verplaatst worden_
-
----
-
-```cs
-public Vector2Int position
-```
-_De positie van het middelpunt (offset 0,0 van de shape) op het raster_
-
----
-
-```cs
-private MeshRenderer _renderer
-```
-_De MeshRenderer van het child object_
-
----
-
-```cs
-private Material _material
-```
-_De Material van het child object_
-
----
-
-```cs
-private InputAction _rotateLeft
-```
-_De InputAction voor het naar links draaien van het schip_
-
----
-
-```cs
-private InputAction _rotateRight
-```
-_De InputAction voor het naar rechts draaien van het schip_
-
----
-
-```cs
-private System.Action<InputAction.CallbackContext> _rotateLeftAction
-```
-_De actie die uitgevoerd wordt wanneer het schip naar links moet draaien_
-
----
-
-```cs
-private System.Action<InputAction.CallbackContext> _rotateRightAction
-```
-_De actie die uitgevoerd wordt wanneer het schip naar rechts moet draaien_
-
-## Properties
-
-```cs
-public UnityEvent<ShipBehaviour> OnClear
-```
-_Een event dat wordt aangeroepen wanneer het raster de oude cellen moet terug zetten_
 
 ## Methods
-
 ```cs
-private void Start()
+// Wordt aangeroepen tijdens het aanmaken van het object, vult de queue
+private void Awake();
+
+// Initialiseert alle effecten en voegt listeners toe
+private void Start();
+
+// Speelt het volgende batch van effecten af
+public void Play();
+
+// Stopt alle actieve effecten
+public void Stop();
+
+// Vult de queue met batches effecten op basis van hun timing
+private void FillQueue();
+
+// Initialiseert alle effecten en voegt CheckEnd toe aan hun onEffectEnd event
+private void InitializeEffects();
+
+// Wordt aangeroepen telkens wanneer een effect eindigt en controleert of een nieuwe batch gestart moet worden
+private void CheckEnd();
 ```
-_Start wordt aangeroepen voordat een van de update methods voor de eerste keer is aangeroepen_
 
 ---
 
+# GameData
 ```cs
-private void InitializeEvents()
+namespace Multiplayer
 ```
-_Zet alle input events op de juiste action_
-
----
-
 ```cs
-private void SetEnabled(bool enabled)
+public class GameData : NetworkBehaviour
 ```
-_Zet de \_renderer op de juiste enabled state_
 
----
+<br>
 
+## Fields
 ```cs
-private void MoveTo(Vector2 position)
+// Singleton-instantie van GameData
+public static GameData instance;
+
+// De speler-ID van de speler die momenteel aan de beurt is
+public NetworkVariable<ulong> currentPlayerTurn = new();
 ```
-_Zet de positie van het schip op het raster_
 
----
-
+## Methods
 ```cs
-private void Rotate(Vector3 rotation)
+// Stelt de singleton in of vernietigt duplicaten
+private void Awake();
+
+// Wordt aangeroepen wanneer dit object gespawned wordt via Netcode
+public override void OnNetworkSpawn();
+
+// Zet de speler die als eerste aan de beurt is (alleen op de server)
+private void InitializePlayerTurn();
+
+// Wisselt naar de volgende speler in de lijst (alleen via server RPC)
+[Rpc(SendTo.Server)]
+public void SwitchPlayerTurnRpc();
 ```
-_Zet de rotatie van het schip_
-
----
-
-```cs
-private void ResetRotation()
-```
-_Zet de rotatie van het schip terug naar 0,0,0_
-
----
-
-```cs
-private void Validate(bool _isOnGrid)
-```
-_Controleert of het schip op een legale plek staat_
-
----
-
-```cs
-private void OnMouseDown()
-```
-_Wordt aangeroepen wanneer er met de muis op het object wordt gedrukt_
-
----
-
-```cs
-private void Selectable()
-```
-_Wordt aangeroepen wanneer het schip selecteerbaar is aan het begin van het spel_
-
----
-
-```cs
-private void Moveable()
-```
-_Wordt aangeroepen wanneer het schip rond kan bewegen_
-
----
-
-```cs
-private void Placed()
-```
-_Wordt aangeroepen wanneer het schip neergezet wordt_
