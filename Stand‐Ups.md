@@ -544,3 +544,11 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 **Lino:** Gisteren UI taak gemaakt en documentatie. Vandaag verder met documentatie en artsheets.
 
 **Mitchel:** Gisteren startscherm afgemaakt en verder gegaan aan torpedo mechanic. Vandaag daarmee verder en user tests doen.
+
+---
+
+## 21-05-2025
+
+### Afwezigheid:
+* Fiona – OV uitval
+
