@@ -552,3 +552,12 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 ### Afwezigheid:
 * Fiona – OV uitval
 
+**Romy:** Gisteren gewerkt aan artsheet. Vandaag daarmee verder en dan documentatie.
+
+**Lino:** Gisteren UI details gemaakt en documentatie. Vandaag verder aan documentatie en artsheets. Misschien ook nog user tests.
+
+**Levy:** Maandag documentatie gedaan. Vandaag artsheets maken en verder aan documentatie.
+
+**Daan:** Gisteren gewerkt aan win-lose scherm en schepen laten zinken. Vandaag dashboard refactoren.
+
+**Mitchel:** Gisteren verder gewerkt aan de torpedo mechanic. Vandaag dat afmaken en user tests doen.
