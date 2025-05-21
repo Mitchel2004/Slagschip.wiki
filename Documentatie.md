@@ -188,3 +188,267 @@ private void InitializePlayerTurn();
 [Rpc(SendTo.Server)]
 public void SwitchPlayerTurnRpc();
 ```
+
+---
+
+# PlayerInputHandler
+```cs
+namespace (global namespace)
+```
+```cs
+public class PlayerInputHandler : NetworkBehaviour
+```
+
+<br>
+
+## Methods
+```cs
+// Wordt aangeroepen wanneer het netwerkobject gespawned wordt, schakelt input tijdelijk uit en registreert OnLoadCompleted
+public override void OnNetworkSpawn();
+
+// Wordt aangeroepen bij het voltooien van het laden van een scène (alleen voor de eigenaar)
+[Rpc(SendTo.Owner)]
+private void OnLoadCompletedRpc(ulong _clientId, string _sceneName, LoadSceneMode _loadSceneMode);
+
+// Coroutine die de input van de speler na één frame inschakelt
+private IEnumerator EnablePlayerInput(PlayerInput _playerInput);
+```
+
+---
+
+# GridCell
+```cs
+namespace PlayerGrid
+```
+```cs
+public class GridCell
+```
+
+<br>
+
+## Constructors
+```cs
+// Constructor die de positie en wereldpositie van de cel instelt
+public GridCell(Vector2Int _position, Vector3 _worldPosition);
+```
+
+<br>
+
+## Fields
+```cs
+// De cell-positie binnen het grid (in grid-coördinaten)
+public Vector2Int position;
+
+// De wereldpositie van deze gridcel
+public Vector3 worldPosition;
+
+// Of deze cel al bezet is door een schip
+public bool isTaken;
+```
+
+---
+
+# GridHandler
+```cs
+namespace PlayerGrid
+```
+```cs
+public class GridHandler : NetworkBehaviour
+```
+
+<br>
+
+## Fields
+```cs
+// De singleton-instantie van GridHandler
+public static GridHandler instance
+
+// De DashboardHandler voor het beheren van UI
+[SerializeField] private DashboardHandler _dashboardHandler;
+
+// GameData voor het regelen van game events
+[SerializeField] private GameData gameData;
+
+// De grootte van het grid object
+private float _gridScale => transform.localScale.x;
+
+// De grote van het grid (breedte en hoogte)
+public const byte gridSize; // const waarde: 10
+
+// Het maximaal aantal schepen die geplaatst mogen worden
+private const byte _maxShips; // const waarde: 5
+
+// Het maximaal aantal mijnen die geplaatst mogen worden
+private const byte _maxMines; // const waarde: 2
+
+// Teller voor de hoeveelheid mijnen
+private int _mineCount;
+
+// Teller voor de hoeveelheid gezonken schepen
+private int _sunkenShipsCount;
+
+// Het grid van cellen
+private GridCell[,] _grid;
+
+// De cell waar de muis op staat
+private GridCell _current;
+
+// De acties voor het draaien van schepen
+private InputAction _rotateLeft, _rotateRight;
+
+// Het schip dat nu geplaatst wordt
+private ShipBehaviour _ship;
+
+// Een lijst van alle schepen op het grid
+private UniqueList<ShipBehaviour> _ships = new UniqueList<ShipBehaviour>();
+
+// Of er nu een schip geplaatst wordt
+private bool _placing = false;
+
+// De lagen waar het grid zich op bevindt
+[SerializeField] private LayerMask interactionLayers;
+```
+
+<br>
+
+## Properties
+```cs
+// Een event dat wordt aangeroepen wanneer het schip moet controlleren of de positie correct is
+public UnityEvent<bool> OnValidate { get; private set; }
+
+// Een event dat wordt aangeroepen wanneer de muis naar een nieuwe cell beweegt
+public UnityEvent<Vector3> OnMove { get; private set; }
+
+// Een event dat wordt aangeroepen wanneer de muis boven het grid hangt
+public UnityEvent<bool> OnHover { get; private set; }
+
+// Een event dat wordt aangeroepen om aan te geven of het grid af is
+public UnityEvent<bool> OnIsReady { get; private set; }
+
+// Een event dat wordt aangeroepen wanneer er wordt aangevallen door een raket
+public UnityEvent<GridCell> OnAttacked { get; private set; }
+
+// Een event dat wordt aangeroepen wanneer er een mijn wordt geplaatst
+public UnityEvent<GridCell> OnMineSet { get; private set; }
+
+// Het schip dat de juiste events aangeroepen krijgt wanneer hij geplaatst moet worden
+public ShipBehaviour Ship { private get; set;}
+```
+
+<br>
+
+## Methods
+```cs
+// Initializeer de singleton en het grid
+private void Awake();
+
+// Initializeer de input
+private void Start();
+
+// Zorg ervoor dat alle rotatie input wordt gebonden
+private void InitializeInput();
+
+// Creëer het grid met alle cellen
+private void InitializeGrid();
+
+// Beweeg over het grid met de muis
+private void FixedUpdate();
+
+// Gebruik de muis om op het grid de cell te vinden waar de muis over hangt
+private void MoveOnGrid();
+
+// Controleer of alle schepen en mijnen geplaatst zijn
+private void CheckReadiness();
+
+// Is de positie waar het schip nu staat mogelijk
+private bool IsValidPosition();
+
+// Plaats het huidige schip op het grid
+public void Place();
+
+// Heeft de speler verloren of gewonnen
+private void WinLoseCheck();
+
+// Haal het gevraagde schip van het grid af
+public void Clear(ShipBehaviour _requestedShip);
+
+// Controlleer of de target cell een treffer of misser is
+[Rpc(SendTo.NotMe)]
+public void CheckTargetCellRpc(byte _targetCell);
+
+// Is de cel op de positie geraakt
+public bool Hit(Vector2Int _position);
+
+// Mijn treffer of misser
+public void MineCallback(Vector2Int _target, bool _hit);
+
+// Plaats een mijn op de gegeven target op de andere speler
+[Rpc(SendTo.NotMe)]
+public void PlaceMineRpc(byte _targetCell);
+
+// Tel de mijnen omhoog voor de andere speler
+[Rpc(SendTo.NotMe)]
+private void IncrementMineCountRpc();
+
+// Zorg ervoor dat schepen niet meer verplaatst kunnen worden
+public void LockGrid();
+
+// Krijg het schip op de gegeven cel
+public ShipBehaviour ShipFromCell(GridCell _cell);
+
+// Krijg het schip op de gegeven positie op het grid
+public ShipBehaviour ShipFromPosition(Vector2Int _position);
+
+// Krijg de wereld positie van een grid positie
+public Vector3 CellWorldPosition(Vector2Int _cellPosition);
+
+// Mag er nog een mijn geplaatst worden
+public bool MineAllowed();
+```
+
+---
+
+# GridShape
+```cs
+namespace PlayerGrid
+```
+```cs
+[System.Serializable]
+public class GridShape
+```
+
+<br>
+
+## Fields
+```cs
+// Alle cellen die samen deze vorm maken
+public Vector2Int[] offsets;
+```
+
+<br>
+
+## Properties
+```cs
+// Krijg de index van de gegeven waarde
+public int this[Vector2Int offset] { get; }
+```
+
+<br>
+
+## Methods
+```cs
+// Draai de vorm rechtsom
+public void RotateClockwise();
+
+// Draai de vorm linksom
+public void RotateCounterClockwise();
+
+// bevat de vorm deze cell
+public bool ContainsOffset(Vector2Int _offset);
+```
+
+---
+
+```cs
+
+```
