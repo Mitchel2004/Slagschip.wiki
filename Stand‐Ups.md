@@ -561,3 +561,19 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 **Daan:** Gisteren gewerkt aan win-lose scherm en schepen laten zinken. Vandaag dashboard refactoren.
 
 **Mitchel:** Gisteren verder gewerkt aan de torpedo mechanic. Vandaag dat afmaken en user tests doen.
+
+---
+
+## 22-05-2025
+
+**Romy:** Gisteren Gewerkt aan eigen documentatie en art sheets. Vandaag werken aan presentatie en documentatie.
+
+**Fiona:** Gisteren eigen documentatie. Vandaag werken aan presentatie en documentatie.
+
+**Lino:** Gisteren art sheets afgemaakt en documentatie. Vandaag werken aan presentatie en documentatie.
+
+**Levy:** Gisteren art sheets gemaakt. Vandaag documentatie opmaken.
+
+**Mitchel:** Gisteren gewerkt aan torpedo mechanic. Vandaag laatste beetjes afmaken en aan documentatie.
+
+**Daan:** Gisteren UI gerefactored en code gedocumenteerd. Vandaag audio implementeren en build maken.
