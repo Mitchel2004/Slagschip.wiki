@@ -270,4 +270,6 @@ timeline
 # Torpedo
 
 ## Inleiding
-Voor de torpedo mechanic 
+Voor de torpedo mechanic moeten we op het dashboard een "torpedomodus" in kunnen gaan dat knoppen aan zet waarmee we torpedo's naar de andere speler kunnen afvuren. De afgevuurde torpedo moet dan net zoals de raket inspawnen en bewegen naar de aangegeven richting. De torpedo moet het eerst volgende schip raken of alles missen wanneer het geen schip tegenkomt.
+
+## Aanvallen
