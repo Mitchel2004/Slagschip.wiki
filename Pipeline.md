@@ -153,101 +153,168 @@ _Omschrijving_
 **groep 9** 
 
 
-## Inhoud
 
-### Concept
+# **Inhoud**
+
+# **Concept**
 
 Genre
 
 Core game mechanics
 
-### Overeenkomsten
+# **Overeenkomsten**
 
 Uitbesteding
 
 General agreements
 
-Environment artists
+3D artists
 
 Character artists
 
-Art and/or sketches
+UI artists
 
-Level en wererld design
+Vfx artist
 
-## Ons concept
-### Genre
+# **Software**
 
-Actie, strategisch, Multiplayer,
+3D software
 
-### Doel
+2D software
 
-Doel is dat beide spelers zo door gericht te raden proberen als eerste de volledige locaties van alle schepen van de tegenstander te raden en zo de vloot van de tegenstander "tot zinken" te brengen. Wanneer alle coördinaten van een schip zijn geraakt, is het schip gezonken.
+Engine
 
-### Core game mechanics
+Versiebeheer
 
-- Grid \- UI  
-- Explosie schip \-VFX  
-- Zeemijn \-3D Art  
-- Torpedo \- 3D Art  
-- 5 schepen \- 3D Art  
-- Multiplayer \-Dev  
-- Knop explosie \- UI   
-- Hit or miss \-\> UI
+Scrum
 
-VFX lijst
+Communicatie
+
+# **Ons concept**
+
+## **Genre**
+
+## Actie, strategisch, Multiplayer,
+
+## **Doel**
+
+Doel is dat beide spelers zo door gericht te raden proberen als eerste de volledige locaties van alle schepen van de tegenstander te raden en zo de vloot van de tegenstander *"tot zinken"* te brengen. Wanneer alle coördinaten van een schip zijn geraakt, is het schip gezonken.
+
+## **Core game mechanics**
+
+- Zeemijn(en) plaatsen  
+- Torpedo’s plaatsen en gebruiken  
+- 5 schepen kunnen plaatsen en roteren  
+- Multiplayer (eigen lobbies starten, en andere joinen)  
+- Zeemijnen ontmantelen  
+- Torpedo kunnen gebruiken bij een achterstand
+
+**VFX lijst**
 
 - Explosie  
+- Vuur  
 - Rook  
 - Water shader  
-- Waterspetters 
+- Water Explosie   
+- Torpedo trail
 
-SFX lijst
+**SFX lijst**
 
 - Achtergrondgeluid  
-- Ui selecteer geluiden  
-- Explosie  
-- Miss geluid (je raakt water)  
-- Hit geluid   
+- Explosie (hit geluid)  
+- Water explosie (mis geluid)  
 - Verlies geluid  
-- Win geluid
+- Win geluid  
+- Raket geluid  
+- Title screen
 
-## Overeenkomsten
+# **Overeenkomsten**
 
-### Uitbesteding
+## **Uitbesteding**
 
 | Department | Verantwoordelijk voor | Medewerkers |
-| ----- | ----- | ----- |
-| **Development** | Multiplayer, UI interactiviteit, VFX en SFX goed laten werken en het spel speelbaar maken door de game mechanics te maken. Hiervoor maken we de code | Daan en Mitchel |
-| **2D**  | Verantwoordelijk voor UI | Lino |
-| **3D models** | Het maken van de schepen en de omgeving | Fiona, Levy, Romy en Lino |
-| **Animatie** | Het animeren van de beweging schepen en UI animaties | Romy |
-| **Licht/post productie** | Verantwoordelijk voor de juiste belichting en atmosphere  | Fiona |
-| **VfX** | Het maken van de explosie, rook en de water shader | Levy, Romy |
-| **Sound design** | Elk geluid in het spel: bijvoorbeeld een goed explosie geluid | Romy en/of Fiona |
-| **Marketing** | poster, logo en trailer voor onze game   | Lino, Romy en Fiona |
+| :---- | :---- | :---- |
+| *3D models* | Het maken van alle 3d assets | Fiona, Romy, Lino en Levy |
+| *2D* | Verantwoordelijk voor UI.  | Lino, Fiona |
+| *Animation* | Het animeren van de beweging schepen en steve | Romy |
+| *Development* | Het spel speelbaar maken en de gebruikersinterface laten werken door code te gebruiken in de Unity. | Mitchel en Daan |
+| *Technical art / VFX* | Het maken van de explosie, rook en de water shader en grid shader | Romy, Levy, Fiona en Lino |
+| *Sound design* | Elk geluid in het spel: bijvoorbeeld een goed explosie geluid | Lino en Levy |
+| *Marketing* | Logo voor onze game en een mascotte, Video van het spel | Fiona, Romy  |
+| *Documentatie* | Documentatie van gezamenlijk document en het bijhouden van styleguide en pipeline | Fiona, Romy |
 
-### General agreements
+## 
+
+## **General agreements**
 
 (Dit zijn afspraken voor iedereen in het team over hoe we werken,hoe we exporteren en wat je doet als je ziek bent.)
 
-Als je ziek bent, laat het team op Discord in het algemene tabblad weten dat je ziek bent en meld jezelf vervolgens ziek in Magister.
+1. Als je ziek bent, laat het team op Discord in het algemene tabblad weten dat je ziek bent en meld jezelf vervolgens ziek in Magister.  
+2. Je geeft aan op trello aan welke taak je bezig bent en wat de progress is daarvan.  
+3. Zorg dat wanneer je een file export de naam klopt volgens de name convention. ( Dit vind je op de wiki )
+
+## **3D artists:**
+
+Fiona, Levy, Lino en Romy gebruiken Photoshop of clipstudio paint om een ​​ontwerp te maken van de schepen, zodat we dat later in Blender als model kunnen uitwerken.  
+Als je een ontwerp of model af hebt, vraag je eerst feedback voordat je het in GitHub zet of zegt dat het af is.
+
+## **Character artist**
+
+Voor het maken van een character beginnen we eerst met het maken van concepten. Daarop wordt feedback gegeven door het team. Feedback wordt vervolgens verwerkt en dan kan er gewerkt worden aan een model sheet. Daarmee wordt het model van de character makkelijker, sneller en accuraat naar de model sheet. In blender gaan we het hele proces door, van modellen tot het animeren van de character (Modellen, Uven, Texturen, Riggen en Animatie). Als allerlaatst worden de animaties in unity geïmplementeerd.
+
+## **UI artist:**
+
+Lino gebruikt Photoshop voor de UI. Hij begint met de concepting fase. Na wat verschillende concepten hebben gemaakt. Kiest Lino met behulp van het team het beste uit en werkt hij die uit.
+
+**Vfx artist**
+
+We houden ons aan de styleguide, we gebruiken Unity shader graph om shaders te maken.
+
+# **Software’s**
+
+## **3D software**
+
+Blender
+
+## **2D software**
+
+Adobe Photoshop
+
+Adobe Substance painter
+
+Clip Studio Paint
+
+## **Engine**
+
+Unity 6000.0.42f
+
+## **Versiebeheer**
+
+Sourcetree
+
+Github desktop
+
+## **Scrum**
+
+Miro  
+Trello  
+Google docs  
+Microsoft word
+
+## **Communicatie**
+
+Discord:   
+interne communicatie Examen groep 9   
+Communicatie klant: SCM Examens
+
+Teams: Communicatie met docenten en het team
 
 | Game engine | Unity |
 | :---- | :---- |
-| Exporteren | GitHub en Sourcetree |
-| 2D design  | Photoshop en Clip Studio paint |
+| Versie Beheer | GitHub & Sourcetree |
+| 2D design | Photoshop & Clip Studio paint |
 | 3D modellen | Blender |
 | Texturen | Substance Painter |
-| Communicatie | Discord |
-
-### 3D artists:
-
-3D artisten gebruiken Photoshop om een ​​ontwerp te maken van de schepen, zodat we dat later in Blender als model kunnen uitwerken.  
-Als je een ontwerp of model af hebt, vraag je eerst feedback voordat je het in GitHub zet of zegt dat het af is.
-
-### UI artist:
-
-Lino werkt aan de UI  
-Lino gebruikt PS
+| Communicatie | Discord & Teams |
+| Scrum/Documentatie | Trello, Google docs, Microsoft word, Miro |
 
