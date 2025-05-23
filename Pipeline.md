@@ -29,7 +29,10 @@ Versiebeheer:
 * Adobe Photoshop
 
 Audio:
-* ???
+* [Freesound](https://freesound.org/)
+* [Pixabay](https://pixabay.com/sound-effects/)
+* [Videvo](https://www.videvo.net/royalty-free-sound-effects/torpedo/)
+* [Uppbeat](https://uppbeat.io/sfx/category/occasion/halloween?gad_campaignid=21886258492)
 
 Scrum:
 * [Trello](https://trello.com/b/JuEv1hpb/slagschip)
