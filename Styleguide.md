@@ -28,7 +28,8 @@ We begonnen met het kijken naar de vloot van de marine. Dit deden we met de defe
 
 Moodboard environment
 
-Omdat het spel plaats gaat vinden op het water, wouden we een duidelijke border toevoegen aan het spel, Dit doen we met stenen en kleine eilanden in de verte neer te zetten
+Omdat het spel plaats gaat vinden op het water, wilden we een duidelijke border toevoegen aan het spel. ( Na de eerste sprint hebben we dit losgelaten. Onze klant zij dat het niet logische is als er stenen in de zee staan dat zou beteken dat het ondiep is )  
+![][image2]
 
 ![image](https://github.com/user-attachments/assets/5b6a9e8d-c0c8-45f3-be03-a01f453b4de0)
 
