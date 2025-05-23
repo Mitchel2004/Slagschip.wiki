@@ -272,4 +272,8 @@ timeline
 ## Inleiding
 Voor de torpedo mechanic moeten we op het dashboard een "torpedomodus" in kunnen gaan dat knoppen aan zet waarmee we torpedo's naar de andere speler kunnen afvuren. De afgevuurde torpedo moet dan net zoals de raket inspawnen en bewegen naar de aangegeven richting. De torpedo moet het eerst volgende schip raken of alles missen wanneer het geen schip tegenkomt.
 
+## Richting Kiezen
+Wanneer de speler een richting aanklikt, wordt er een "cell ID" doorgegeven aan de `SetTargetCell` functie met een richting enumerator. Dat ID is hetzelfde als die van de normale cell aan die kant van het raster, maar dan plus 100. Op die manier kan de `CellUnpacker` checken of er een torpedo ID is aangegeven en weet dan aan welke kant de torpedo moet spawnen. De torpedo wordt dan gespawnt door de `TorpedoHandler` met een `GridOffset` dat de afstand tot het raster is waarvan de torpedo moet beginnen.
+
 ## Aanvallen
+Wanneer de torpedo in de wereld zit, `TorpedoBehaviour` zorgt ervoor dat de torpedo in de juiste richting beweegt. Met behulp van een `Lerp`, de torpedo kan zelf checken in welke cell die zich bevindt en kijkt dan of die cell bezet is door een schip. Zo ja, dan ontploft de torpedo en wordt `Attack` aangeroepen. Zo niet, dan gaat de torpedo door tot het einde van de `Lerp` en mist dan.
