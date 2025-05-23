@@ -133,13 +133,13 @@ flowchart TB
 # Development
 
 ## Functioneel Ontwerpen
-Voordat we beginnen met het maken van een feature maken we een [functioneel ontwerp](). Hierin leggen we uit wat onze feature doet vanaf het perspectief van de speler. Dit doen we voor **elke** feature.
+Voordat we beginnen met het maken van een feature maken we een [functioneel ontwerp](https://github.com/Mitchel2004/Slagschip/wiki/Functioneel-Ontwerpen). Hierin leggen we uit wat onze feature doet vanaf het perspectief van de speler. Dit doen we voor **elke** feature.
 
 ## Technisch Ontwerpen
-Na het maken van een [functioneel ontwerp]() maken we een [technisch ontwerp](). Hierin laten we zien hoe onze feature gaat werken vanaf een developers perspectief. Dit doen we alleen voor features die veel functionaliteit toevoegen.
+Na het maken van een [functioneel ontwerp](https://github.com/Mitchel2004/Slagschip/wiki/Functioneel-Ontwerpen) maken we een [technisch ontwerp](https://github.com/Mitchel2004/Slagschip/wiki/Technisch-Ontwerpen). Hierin laten we zien hoe onze feature gaat werken vanaf een developers perspectief. Dit doen we alleen voor features die veel functionaliteit toevoegen.
 
 ## Code Conventies
-Tijdens het programmeren volgen we de [code conventies](). Als we ergens tegenaan lopen tijdens het programmeren wat niet goed uitgelegd is. Bedenken we samen een goede conventie en voegen we het toe aan de [code conventies]().
+Tijdens het programmeren volgen we de [code conventies](https://github.com/Mitchel2004/Slagschip/wiki/Code-Conventies). Als we ergens tegenaan lopen tijdens het programmeren wat niet goed uitgelegd is. Bedenken we samen een goede conventie en voegen we het toe aan de [code conventies](https://github.com/Mitchel2004/Slagschip/wiki/Code-Conventies).
 
 ## Documentatie
 Als de feature af is documenteren we hoe deze feature werkt. Per systeem documenteren we elke class, waarvan we elke field, property en method met een omschrijving neerzetten. Daarna geven we voorbeelden van hoe je de methods kan gebruiken. [Voorbeeld documentatie wiki](https://www.studiominus.nl/ppg-modding/internalReference.html)
@@ -153,7 +153,7 @@ _Omschrijving_
 
 # Art
 
-**groep 9** 
+**Groep 9** 
 
 
 
@@ -177,7 +177,7 @@ Character artists
 
 UI artists
 
-Vfx artist
+VFX artist
 
 # **Software**
 
