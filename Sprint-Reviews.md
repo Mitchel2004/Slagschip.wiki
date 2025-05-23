@@ -37,3 +37,23 @@ Bij de tweede sprint review was iedereen van het team aanwezig en gaven we een p
 * Is het nodig om een custom game te kunnen maken als de game wordt ingezet op beurzen?
 * Om er meer een storyline in te krijgen kan je "Jouw Beurt" en "Hun Beurt" vervangen door teamnamen.
 * User tests mogen ook in de presentatie, zodat we zien welke feedback jullie al hebben.
+
+---
+
+# Sprint 3 – 23-05-2025
+
+Bij de derde sprint review was iedereen van het team aanwezig en gaven we een presentatie aan Joost, Lisa en Michel van de Marine.
+
+### Feedback:
+
+* Het turn systeem is iets te langzaam, maar dat is een kleine fix.
+* De torpedo's leken een beetje te buggen.
+
+### Opmerkingen:
+
+* Visueel ziet het er erg goed uit en het is overzichtelijk.
+* Water shader ziet er goed uit en feedback is duidelijk goed verwerkt.
+* Grid op het water is mooi.
+* UI is erg responsive.
+* Er zijn niet te veel bugs.
+* Het is netjes af, we zijn erg tevreden.
