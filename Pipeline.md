@@ -153,46 +153,6 @@ _Omschrijving_
 
 # Art
 
-**Groep 9** 
-
-
-
-# **Inhoud**
-
-# **Concept**
-
-Genre
-
-Core game mechanics
-
-# **Overeenkomsten**
-
-Uitbesteding
-
-General agreements
-
-3D artists
-
-Character artists
-
-UI artists
-
-VFX artist
-
-# **Software**
-
-3D software
-
-2D software
-
-Engine
-
-Versiebeheer
-
-Scrum
-
-Communicatie
-
 # **Ons concept**
 
 ## **Genre**
@@ -269,11 +229,11 @@ Voor het maken van een character beginnen we eerst met het maken van concepten. 
 
 Lino gebruikt Photoshop voor de UI. Hij begint met de concepting fase. Na wat verschillende concepten hebben gemaakt. Kiest Lino met behulp van het team het beste uit en werkt hij die uit.
 
-**Vfx artist**
+**VFX artist**
 
 We houden ons aan de styleguide, we gebruiken Unity shader graph om shaders te maken.
 
-# **Software’s**
+# **Software's**
 
 ## **3D software**
 
