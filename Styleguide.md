@@ -58,6 +58,7 @@ De game speelt zich af op zee overdag.
 Voor de schepen gaan we verschillende grijstinten gebruiken. om een duidelijk onderscheid te creëren tussen de schepen   
 
 ![image](https://github.com/user-attachments/assets/835cd6cf-18a8-4842-842b-08ab819259e8)
+![image](https://github.com/user-attachments/assets/12667130-c98a-48c6-82ca-1e944df06761)
 
 ## Lettertype
 **Title:** [https://www.dafont.com/xxii-army.font](https://www.dafont.com/xxii-army.font)
