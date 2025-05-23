@@ -73,7 +73,7 @@ Deze userstories zijn deels afgerond en worden overgezet naar de volgende sprint
 
 ### Nieuw aangemaakte userstories:
 
-Deze userstories zijn nieuw aangemaakt, omdat we ze gesplitst hebben van een andere userstory.
+Deze userstories zijn nieuw aangemaakt, omdat we ze gesplitst hebben van een andere userstory of omdat we een ander idee erbij kregen.
 
 * [#029]()
 
@@ -81,24 +81,80 @@ Deze userstories zijn nieuw aangemaakt, omdat we ze gesplitst hebben van een and
 
 Deze userstories komen uit de Product Backlog en zijn ingepland voor de volgende sprint.
 
-* [#]()
-* [#]()
-* [#]()
+* [#013]()
+* [#016]()
+* [#017]()
+* [#018]()
+* [#023]()
+* [#024]()
+* [#028]()
+* [#029]()
+* [#030]()
+* [#031]()
+* [#032]()
+* [#033]()
+* [#034]()
 
 ### Nieuw aangemaakte optimalisatie userstories:
 
 Deze userstories zijn nieuw aangemaakt en zijn afgeleid uit vorige userstories om die te verbeteren en/of optimaliseren.
 
-* [#]()
+* [#030]()
+* [#032]()
+* [#033]()
 
 ### Nieuw aangemaakte sprint review userstories:
 
 Deze userstories zijn nieuw aangemaakt op basis van de sprint review. Dit kunnen dus ideeën zijn van de klant of complete veranderingen.
 
-* [#0]()
+* [#031]()
+* [#034]()
 
 ### Geschrapte userstories:
 
 Deze userstories hebben we geschrapt, omdat ze toch niet gewild zijn of omdat er geen tijd meer voor is.
 
-* []()
+* [#020]()
+* [#022]()
+* [#025]()
+
+---
+
+# Sprint 3 – 23-05-2025
+
+### Userstories klaar:
+
+Deze userstories hebben we deze sprint volledig afgerond.
+
+* [#003]()
+* [#008]()
+* [#010]()
+* [#011]()
+* [#013]()
+* [#016]()
+* [#017]()
+* [#018]()
+* [#023]()
+* [#024]()
+* [#028]()
+* [#029]()
+* [#030]()
+* [#031]()
+* [#032]()
+* [#033]()
+* [#034]()
+* [#035]()
+* [#036]()
+
+### Nieuw aangemaakte userstories:
+
+Deze userstories zijn nieuw aangemaakt, omdat we ze gesplitst hebben van een andere userstory of omdat we een ander idee erbij kregen.
+
+* [#035]()
+* [#036]()
+
+### Geschrapte userstories:
+
+Deze userstories hebben we geschrapt, omdat ze toch niet gewild zijn of omdat er geen tijd meer voor is.
+
+* [#012]()
