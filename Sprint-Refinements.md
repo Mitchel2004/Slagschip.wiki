@@ -126,32 +126,32 @@ Deze userstories hebben we geschrapt, omdat ze toch niet gewild zijn of omdat er
 
 Deze userstories hebben we deze sprint volledig afgerond.
 
-* [#003]()
-* [#008]()
-* [#010]()
-* [#011]()
-* [#013]()
-* [#016]()
-* [#017]()
-* [#018]()
-* [#023]()
-* [#024]()
-* [#028]()
-* [#029]()
-* [#030]()
-* [#031]()
-* [#032]()
-* [#033]()
-* [#034]()
-* [#035]()
-* [#036]()
+* [#003](https://trello.com/c/jdZk3DYR)
+* [#008](https://trello.com/c/towuphsA)
+* [#010](https://trello.com/c/huax6cOn)
+* [#011](https://trello.com/c/2JNmQGTU)
+* [#013](https://trello.com/c/90Hy2EjA)
+* [#016](https://trello.com/c/paO8PRDB)
+* [#017](https://trello.com/c/MYtDYpch)
+* [#018](https://trello.com/c/8JBUszu3)
+* [#023](https://trello.com/c/2s6RHTAw)
+* [#024](https://trello.com/c/NK2pyA6H)
+* [#028](https://trello.com/c/pELWnauY)
+* [#029](https://trello.com/c/hYxIrcJF)
+* [#030](https://trello.com/c/Q8KhwkBk)
+* [#031](https://trello.com/c/L8yT7Tj7)
+* [#032](https://trello.com/c/MSQIu183)
+* [#033](https://trello.com/c/tcl4BNQJ)
+* [#034](https://trello.com/c/igh4LXDU)
+* [#035](https://trello.com/c/0yQyRxJo)
+* [#036](https://trello.com/c/cWE8hoqe)
 
 ### Nieuw aangemaakte userstories:
 
 Deze userstories zijn nieuw aangemaakt, omdat we ze gesplitst hebben van een andere userstory of omdat we een ander idee erbij kregen.
 
-* [#035]()
-* [#036]()
+* [#035](https://trello.com/c/0yQyRxJo)
+* [#036](https://trello.com/c/cWE8hoqe)
 
 ### Geschrapte userstories:
 
