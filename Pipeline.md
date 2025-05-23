@@ -200,8 +200,6 @@ Doel is dat beide spelers zo door gericht te raden proberen als eerste de volled
 | *Marketing* | Logo voor onze game en een mascotte, Video van het spel | Fiona, Romy  |
 | *Documentatie* | Documentatie van gezamenlijk document en het bijhouden van styleguide en pipeline | Fiona, Romy |
 
-## 
-
 ## **General agreements**
 
 (Dit zijn afspraken voor iedereen in het team over hoe we werken,hoe we exporteren en wat je doet als je ziek bent.)
@@ -226,52 +224,3 @@ Lino gebruikt Photoshop voor de UI. Hij begint met de concepting fase. Na wat ve
 **VFX artist**
 
 We houden ons aan de styleguide, we gebruiken Unity shader graph om shaders te maken.
-
-# **Software's**
-
-## **3D software**
-
-Blender
-
-## **2D software**
-
-Adobe Photoshop
-
-Adobe Substance painter
-
-Clip Studio Paint
-
-## **Engine**
-
-Unity 6000.0.42f
-
-## **Versiebeheer**
-
-Sourcetree
-
-Github desktop
-
-## **Scrum**
-
-Miro  
-Trello  
-Google docs  
-Microsoft word
-
-## **Communicatie**
-
-Discord:   
-interne communicatie Examen groep 9   
-Communicatie klant: SCM Examens
-
-Teams: Communicatie met docenten en het team
-
-| Game engine | Unity |
-| :---- | :---- |
-| Versie Beheer | GitHub & Sourcetree |
-| 2D design | Photoshop & Clip Studio paint |
-| 3D modellen | Blender |
-| Texturen | Substance Painter |
-| Communicatie | Discord & Teams |
-| Scrum/Documentatie | Trello, Google docs, Microsoft word, Miro |
-
