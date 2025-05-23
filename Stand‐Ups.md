@@ -577,3 +577,19 @@ Eerste dag van het examen, dus we gaan allemaal een concept uitwerken, brainstor
 **Mitchel:** Gisteren gewerkt aan torpedo mechanic. Vandaag laatste beetjes afmaken en aan documentatie.
 
 **Daan:** Gisteren UI gerefactored en code gedocumenteerd. Vandaag audio implementeren en build maken.
+
+---
+
+## 23-05-2025
+
+**Romy:** Gisteren documentatie. Vandaag voor bereiden sprint review en oplevering.
+
+**Fiona:** Gisteren documentatie. Vandaag voor bereiden sprint review en oplevering.
+
+**Lino:** Gisteren documentatie. Vandaag voor bereiden sprint review en oplevering.
+
+**Levy:** Gisteren documentatie. Vandaag voor bereiden sprint review en oplevering.
+
+**Mitchel:** Gisteren torpedo afgemaakt en user tests gedaan build gemaakt. Vandaag voor bereiden sprint review en oplevering.
+
+**Daan:** Gisteren kleine refactors. Vandaag voor bereiden sprint review en oplevering.
