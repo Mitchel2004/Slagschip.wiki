@@ -45,3 +45,60 @@ Deze userstories zijn nieuw aangemaakt op basis van de sprint review. Dit kunnen
 ---
 
 # Sprint 2 – 25-04-2025
+
+### Userstories klaar:
+
+Deze userstories hebben we deze sprint volledig afgerond.
+
+* [#004]()
+* [#005]()
+* [#006]()
+* [#007]()
+* [#009]()
+* [#014]()
+* [#015]()
+* [#019]()
+* [#021]()
+* [#026]()
+* [#027]()
+
+### Userstories overgezet:
+
+Deze userstories zijn deels afgerond en worden overgezet naar de volgende sprint. Dit kan zijn omdat we hebben overschat wat we af konden krijgen.
+
+* [#003]()
+* [#008]()
+* [#010]()
+* [#011]()
+
+### Nieuw aangemaakte userstories:
+
+Deze userstories zijn nieuw aangemaakt, omdat we ze gesplitst hebben van een andere userstory.
+
+* [#029]()
+
+### Nieuwe userstories voor volgende sprint:
+
+Deze userstories komen uit de Product Backlog en zijn ingepland voor de volgende sprint.
+
+* [#]()
+* [#]()
+* [#]()
+
+### Nieuw aangemaakte optimalisatie userstories:
+
+Deze userstories zijn nieuw aangemaakt en zijn afgeleid uit vorige userstories om die te verbeteren en/of optimaliseren.
+
+* [#]()
+
+### Nieuw aangemaakte sprint review userstories:
+
+Deze userstories zijn nieuw aangemaakt op basis van de sprint review. Dit kunnen dus ideeën zijn van de klant of complete veranderingen.
+
+* [#0]()
+
+### Geschrapte userstories:
+
+Deze userstories hebben we geschrapt, omdat ze toch niet gewild zijn of omdat er geen tijd meer voor is.
+
+* []()
