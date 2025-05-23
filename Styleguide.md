@@ -59,7 +59,14 @@ Voor de schepen gaan we verschillende grijstinten gebruiken. om een duidelijk on
 ![image](https://github.com/user-attachments/assets/835cd6cf-18a8-4842-842b-08ab819259e8)
 
 ## Lettertype
-Title : [https://www.dafont.com/xxii-army.font](https://www.dafont.com/xxii-army.font)
+**Title:** [https://www.dafont.com/xxii-army.font](https://www.dafont.com/xxii-army.font)
+
+## 
+
+**Title:** [https://www.dafont.com/seven-segment.font](https://www.dafont.com/seven-segment.font)
+
+**Title:** [https://www.dafont.com/pulse-rifle.font](https://www.dafont.com/pulse-rifle.font)  
+ A, S, Z, H , W en de Q zijn aangepast door Mitchel Klein om het beter leesbaar te maken.
 
 ![image](https://github.com/user-attachments/assets/4d4e844d-178c-4aa5-aff7-bd8702266fb0)
 
@@ -69,6 +76,18 @@ We willen de sfeer van daglicht maken zodat de schepen makkelijker te zien zijn 
 
 ## Textures
 Voor de textures gebruiken wij een stylized look, waarbij we bewust kiezen voor meer nadruk op highlights langs edges dan bijvoorbeeld te zien is in games zoals *Dredge (dit is ook ons main uitgangspunt van onze stijl)*. op deze manier blijven de modellen meer uniek en helpt het vormen beter tot leven te komen binnen een kleurrijke en stylized wereld.
+
+We gebruiken adobe substance 3d voor de edge highlights 
+
+[https://www.instagram.com/mmackieart/reel/DFFj1HAvA9Q/](https://www.instagram.com/mmackieart/reel/DFFj1HAvA9Q/) Edge highlight tutorial
+
+1. Maak een fill layer aan,  
+2. In de material, laat alleen color en rough aan staan  
+3. Black Mask toevoegen  
+4. In de blackmask een generator toevoegen  
+5. Curvature als generator kiezen
+
+Daarna met de waardes spelen om te kijken wat er goed uit zien
 
 ## UI
 We gaan voor een nette en duidelijke UI. We gebruiken een combinatie van niet verzadigd en felle kleuren waardoor sommige elementen eruit springen en sommige juist op de achtergrond blijven. De felle kleuren zullen vooral op de enemy radar zitten zodat de aandacht daar naartoe wordt getrokken. De UI zal een cyber-vibe hebben. Het is belangrijk dat de UI past bij de stijl van de omgeving.   Alle knoppen zullen een neutrale en  ingedrukte sprite hebben. Dit maakt de UI wat meer interactief en interessant. De knoppen zullen over het algemeen ook meer hoekige vormen hebben zoals rechthoeken en vierkanten, om een schattige look te vermijden.   Voor de text gebruik ik de XXII-Army font (Zie bij kopje Lettertype) 
