@@ -153,12 +153,6 @@ _Omschrijving_
 
 # Art
 
-# **Ons concept**
-
-## **Genre**
-
-## Actie, strategisch, Multiplayer,
-
 ## **Doel**
 
 Doel is dat beide spelers zo door gericht te raden proberen als eerste de volledige locaties van alle schepen van de tegenstander te raden en zo de vloot van de tegenstander *"tot zinken"* te brengen. Wanneer alle coördinaten van een schip zijn geraakt, is het schip gezonken.
