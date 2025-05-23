@@ -28,24 +28,19 @@ Feedback:
 # Algemene Test – 22-05-2025
 
 Testers:
-* [Kitty Klijn-Spits](https://github.com/Mitchel2004/Slagschip/wiki/User-Tests#mikey-clarke)
-* [Robin Klijn](https://github.com/Mitchel2004/Slagschip/wiki/User-Tests#daan-dijkstra)
+* [Kitty Klijn-Spits](https://github.com/Mitchel2004/Slagschip/wiki/User-Tests#kitty-klijn-spits)
+* [Robin Klijn](https://github.com/Mitchel2004/Slagschip/wiki/User-Tests#robin-klijn)
 
 ## Kitty Klijn-Spits
 
 [User Test 2 - Kitty Klijn-Spits, Video](https://youtu.be/dq9n_PqfSFY)
 
 Feedback:
-* Schepen niet laten bewegen na set-up. 
-* uitleg torpedo.
-* Indicator geweld van wiens beurt het is
+* 
 
 ## Robin Klijn
 
 [User Test 2 - Robin Klijn, Video](https://youtu.be/Umq7AcTg5r4)
 
 Feedback: 
-* Indicatie rotatie
-* klik op schepen niet meteen verticaal
-* grid toevoegen
-* veld kleiner maken.
+* 
