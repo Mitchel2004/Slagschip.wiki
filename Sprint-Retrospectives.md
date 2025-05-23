@@ -72,3 +72,33 @@ Wiki is meer (laat) geüpdatet. Het moet nu alleen nog iets sneller gedaan worde
 ### Wat hebben we niet verbeterd ten opzichte van vorige sprint?:
 
 Meer vragen stellen. Als iets niet lukt, moet er echt meer gevraagd worden.
+
+---
+
+# Sprint 3 – 23-05-2025
+
+### Wat ging er goed?:
+
+* Art tempo
+* Feedback verwerken van vorige sprint review
+* Versiebeheer
+* Planning
+* Flexibiliteit
+* Samenwerken
+
+### Wat kan er beter?:
+
+* Aanwezigheid
+* Harde deadlines zetten
+* Eerder playtesten
+* Updates sturen bij thuiswerken
+
+### Wat hebben we verbeterd ten opzichte van vorige sprint?:
+
+De wiki is sneller geüpdatet.
+
+Er zijn meer vragen gesteld wanneer iets niet lukte.
+
+### Wat hebben we niet verbeterd ten opzichte van vorige sprint?:
+
+Meer updates sturen wanneer iemand moest thuiswerken wegens OV problemen.
