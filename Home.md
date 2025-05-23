@@ -18,3 +18,4 @@
     * [Functioneel Ontwerpen](https://github.com/Mitchel2004/Slagschip/wiki/Functioneel-Ontwerpen)
     * [Technisch Ontwerpen](https://github.com/Mitchel2004/Slagschip/wiki/Technisch-Ontwerpen)
     * [User Tests](https://github.com/Mitchel2004/Slagschip/wiki/User-Tests)
+    * [Visual Sheets](https://github.com/Mitchel2004/Slagschip/wiki/Visual-Sheets)
