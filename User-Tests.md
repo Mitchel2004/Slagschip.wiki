@@ -36,11 +36,15 @@ Testers:
 [User Test 2 - Kitty Klijn-Spits, Video](https://youtu.be/dq9n_PqfSFY)
 
 Feedback:
-* 
+* Leuke effecten.
+* Uitleg mag wat langer.
+* Niet duidelijk wanneer je een schip van de ander laat zinken.
 
 ## Robin Klijn
 
 [User Test 2 - Robin Klijn, Video](https://youtu.be/Umq7AcTg5r4)
 
 Feedback: 
-* 
+* Makkelijk te spelen.
+* Torpedo's soms moeilijk te zien.
+* Goede muziek.
